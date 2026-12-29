@@ -64,6 +64,8 @@ button:disabled { opacity: .55; cursor: default; }
 .days span { flex: 1; min-width: 0; height: 46px; display: grid; place-items: center; border-radius: 99px; background: linear-gradient(#fff 50%, #cdd8ff 50%); color: #1c2748; font-weight: 700; font-size: .85rem; font-variant-numeric: tabular-nums; }
 .days span:first-child { outline: 3px solid var(--sun); outline-offset: 1px; }
 .days span:last-child { background: var(--sun); color: var(--on-sun); }
+.ends { display: flex; justify-content: space-between; margin-top: .55rem; font-size: .88rem; color: #fff; }
+.ends span:last-child { color: var(--sun); font-weight: 700; }
 
 .resume { width: 100%; margin-bottom: 1.1rem; background: var(--sun); border-color: var(--sun); color: var(--on-sun); font-weight: 700; box-shadow: 0 4px 0 #b97f10; }
 .subjects { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }

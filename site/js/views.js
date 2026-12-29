@@ -66,7 +66,7 @@ export function questionView(q, st, { reveal, change }) {
       st.showAr ? 'اخفي الترجمة' : 'ترجمة السؤال'),
     st.showAr && h('p', { class: 'trans' }, q.qAr),
     h('div', { class: 'answer' }, body),
-    reveal && q.review && h('p', { class: 'soft' }, 'السؤال ده صياغته محيرة أو فيه اختلاف. الإجابة هنا على حسب المحاضرة، فراجعيها مع الدكتور أو زمايلك.'));
+    reveal && q.review && h('p', { class: 'soft' }, 'السؤال ده صياغته محيرة، أو فيه اختلاف، أو مش في المحاضرة. راجعيه مع الدكتور أو زمايلك.'));
 }
 
 const verdict = (score, ...kids) => h('div', { class: `result ${score === 1 ? 'good-box' : 'bad-box'}`, role: 'status' },

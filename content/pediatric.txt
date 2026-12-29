@@ -23,6 +23,15 @@ T 10 | Coordinator is one of the primary roles of the pediatric nurse. | Coordin
 T 11 | Children have a limited number of coping mechanisms to resolve stressors. | وسائل التكيف عند الطفل محدودة | T
 X 12 | Match the stage with the behavior | وصّلي المرحلة بالسلوك | Protest = Cries and clings to parent | Despair = Inactive, sad and regresses | Detachment = Appears happy, superficial relationships
 E 13 | Nursing interventions for separation anxiety | تدخلات الممرضة لقلق الانفصال | Preserve trust | Reassure the child that parents will return | Provide place for a parent to stay | Leave personal articles with the child | Maintain pre-hospital routines | Provide choices to return control | Use play to ease fears
+C 12 n4 b | Behaviors in the protest stage of separation anxiety: | سلوك الطفل في مرحلة Protest | Cries / Crying | Screams / Screaming | Searches for parents | Clings to parent / Clinging | Avoids and rejects strangers
+C 12 n4 b | Behaviors in the despair stage of separation anxiety: | سلوك الطفل في مرحلة Despair | Inactive | Withdraws from others / Withdrawal | Depressed and sad / Sad | Lacks interest in environment | Uncommunicative | Regresses to earlier behavior / Regression
+C 12 n3 b | Behaviors in the detachment stage: | سلوك الطفل في مرحلة Detachment | Increased interest in surroundings | Interacts with strangers or caregivers | Forms new but superficial relationships | Appears happy
+M 12 b | The behaviors observed during later infancy (protest) include all except: | سلوكيات مرحلة الاحتجاج ما عدا | Cries | Screams | *Inactive | Clings to parents >> الخمول بيظهر في مرحلة Despair.
+M 12 b | The stage of detachment is characterized by: | مرحلة الانفصال العاطفي بتتميز بـ | *Shows interest in surroundings | Forms deep relationships | Cries for the parent | Looks sad >> العلاقات في المرحلة دي بتبقى سطحية.
+M 11 b | Causes of hospitalization include: | من أسباب دخول المستشفى | Illness | Surgery | *Illness and surgery | Exercise and playing
+T 11 b | Separation anxiety refers to excessive fear or anxiety about separation from home. | قلق الانفصال هو خوف زيادة من البعد عن البيت | T
+T 12 b | During the despair stage of separation anxiety, the child appears active and happy. | في مرحلة اليأس الطفل بيبان نشيط ومبسوط | F >> بيبقى خامل وحزين. الشكل المبسوط في Detachment.
+E 13 b | Nursing care of the hospitalized child | رعاية الطفل المحجوز في المستشفى | Preserve trust and reassure the child | Let a parent stay in the hospital | Maintain routines and rituals | Give choices to return control | Developmentally appropriate activities and play | Normalize the hospital environment: schoolwork, friends, self-care | Support family members
 
 # 2 | Growth and Development | النمو والتطور
 ~ Growth: زيادة في الحجم (كمي، بالسم أو الكجم). Development: زيادة في المهارات (نوعي، بالملاحظة).
@@ -95,6 +104,111 @@ E 16 | Principles of growth and development | مبادئ النمو والتطو
 E 18 | Factors affecting growth and development | العوامل المؤثرة على النمو | Hereditary or genetic factors | Maternal: age, nutrition, diabetes, radiation, smoking, infection, drugs | Fetal: malposition and faulty placental implantation | Environmental: socioeconomic status and nutrition | Child's health problems | Exercise and mass media
 E 23 | Nursing care of the newborn infant | رعاية حديث الولادة | Apgar scoring | Clear airway and initiation of respiration | Maintain thermal environment | Clamp the cord | Eye care | Weighing | Identification | Breast feeding | Promote attachment
 E 29 | Needs of the toddler | احتياجات Toddler | Love and security | Graded independence | Control of bodily functions (toilet training) | Learning language
+D 15 b | Define: Physiological growth (how it is assessed) | النمو الفسيولوجي بيتقاس إزاي | Assessed by measuring vital signs | temperature, pulse, respiration and blood pressure
+D 19 b | Define: Newborn stage | عرّفي مرحلة حديث الولادة | The first 4 weeks or first month of life | a transitional period from intrauterine to extrauterine life
+D 23 b | Define: Infant stage | عرّفي مرحلة الرضيع | From the end of the first month up to the end of the first year | growth and development are rapid
+D 26 b | Define: Toddler stage | عرّفي مرحلة Toddler | Between 1 and 3 years of age | growth slows considerably
+D 19 b | Define: Preschool stage | عرّفي مرحلة ما قبل المدرسة | From 3 to less than 6 years
+D 19 b | Define: School stage | عرّفي مرحلة المدرسة | From 6 to less than 12 years
+D 16 b | Define: Cephalocaudal direction | عرّفي اتجاه Cephalocaudal | Growth proceeds from head down to toes
+D 16 b | Define: Proximodistal direction | عرّفي اتجاه Proximodistal | Growth proceeds from the center of the body to the periphery
+D 21 b | Define: Vernix caseosa | عرّفي الطلاء الدهني | Cheese-like, yellowish white substance | covering the newborn's skin
+D 21 b | Define: Mongolian spots | عرّفي البقع المنغولية | Blue-black pigmented areas at the base of the back and buttocks | usually disappear during preschool age without treatment
+D 21 b | Define: Lanugo hair | عرّفي الزغب | Fine hair over the body of the newborn | disappears during the first weeks of life
+D 21 b | Define: Desquamation | عرّفي تقشر الجلد | Peeling of the skin | during the first 2 to 4 weeks of life
+C 15 n2 b | The two types of growth are: | نوعين النمو | Physical | Physiological
+C 25 n4 o b | The infant sits with adequate support at … months, sits alone at … months, walks in few steps at … months, and the child jumps rope at … years. | امتى الطفل بيقعد ويمشي وينط الحبل | 4 | 7 | 12 | 5
+C 25 n2 o b | The infant can sit alone at … months, while crawls at … months. | بيقعد لوحده امتى ويحبي امتى | 7 | 9
+C 27 n1 b | Daytime control of bladder and bowel is by … months. | التحكم في البول والبراز بالنهار بحلول … شهر | 24-30 / 24 to 30
+C 21 n3 b | Characteristics of the newborn's skin include: | صفات جلد حديث الولادة | Red or dark pink color / Red / Pink | Lanugo hair / Lanugo | Vernix caseosa / Vernix | Desquamation / Peeling | Mongolian spots
+C 24 n2 o b | The infant doubles birth weight by … months and triples it by … months. | وزنه بيتضاعف امتى ويبقى 3 أضعاف امتى | 4-5 / 4 to 5 | 10-12 / 10 to 12
+C 38 n2 o b | The child doubles birth length by … years and triples it at about … years. | الطول بيتضاعف امتى ويبقى 3 أضعاف امتى | 4-5 / 4 to 5 | 13 >> التضعيف في صفحة 31، و3 أضعاف في صفحة 37.
+C 26 n4 b | Needs of the infant: | احتياجات الرضيع | Love and security | Feeding | Sucking pleasure / Sucking | Warmth and comfort / Warmth | Sensory stimulation
+C 29 n4 b | Needs of the toddler: | احتياجات Toddler | Love and security | Graded independence / Independence | Elimination control / Toilet training | Learning language
+C 36 n4 b | School age problems: | مشاكل سن المدرسة | School phobia | Learning difficulties | Behavioral problems / Lying / Stealing / Cheating | Nutritional problems / Obesity | Communicable diseases | Dental problems | Skeletal problems
+C 39 n2 o b | If the adolescent fails to develop a sense of … , he will develop a sense of … | لو المراهق فشل في تكوين … هيحس بـ … | Identity | Self-confusion / Confusion
+C 39 n4 b | Health problems of adolescence: | مشاكل صحية في المراهقة | Premenstrual syndrome | Dysmenorrhea | Postural defects | Fatigue | Anemia / Anaemia | Acne vulgaris / Acne | Obesity | Masturbation
+C 39 n4 b | Needs of the adolescent: | احتياجات المراهق | Integration of personality | Emancipation from parents / Independence | Satisfactory relations with the opposite sex | Acceptance of new body image / Body image | Decision about vocation / Vocation
+C 38 n4 b | Secondary sex characteristics in girls: | علامات البلوغ عند البنات | Increase in diameter of the pelvis / Pelvis | Development of the breasts / Breast development | Change in vaginal secretions | Growth of pubic and axillary hair / Pubic hair | Menstruation / Menarche
+C 22 n1 b | Newborn sounds are heard well before … days of life. | حديث الولادة بيسمع كويس قبل … أيام | 10
+C 30 n1 b | A toddler needs about … calories per day. | Toddler محتاج … سعر في اليوم | 1300
+C 31 n2 o b | The child copies a circle at … years and copies a square at … years. | بيرسم دايرة امتى ومربع امتى | 3 | 4
+C 19 n3 b | The newborn loses 5-10% of weight by 3-4 days after birth as a result of: | أسباب نقص وزن حديث الولادة أول أيام | Withdrawal of hormones from the mother | Loss of excessive extracellular fluid / Loss of fluid | Passage of meconium and urine / Meconium | Limited food intake
+C 25 n1 b | The infant walks in few steps (and stands alone) at … months. | الرضيع بيمشي خطوات عند … شهر | 12
+C 26 n2 o b | The infant develops a sense of … versus … | الرضيع بيكتسب إحساس الـ … مقابل … | Trust | Mistrust
+C 28 n2 o b | The toddler develops a sense of … versus … | Toddler بيكتسب … مقابل … | Autonomy | Shame and doubt / Shame
+C 33 n2 o b | The preschooler develops a sense of … versus … | Preschool بيكتسب … مقابل … | Initiative | Guilt
+C 30 n1 b | The toddler sleeps on average … hours out of 24. | Toddler بينام … ساعة | 12-14 / 12 to 14
+C 34 n1 b | The preschool child sleeps … hours per day. | طفل الحضانة بينام … ساعة | 11-13 / 11 to 13
+C 33 n4 b | Problems of the preschool child: | مشاكل طفل ما قبل المدرسة | Thumb sucking | Encopresis | Selfishness | Masturbation | Enuresis | Bad language | Hurting others | Destructiveness
+C 34 n1 b | The weight of the child at 6 years is … kg. | وزن الطفل عند 6 سنين | 18-22 / 18 to 22
+C 35 n1 b | Permanent teeth start erupting at … years. | السنان الدايمة بتبدأ عند … سنين | 6
+C 24 n1 b | By the end of the first year, chest circumference is … to head circumference. | آخر السنة الأولى محيط الصدر … محيط الرأس | Equal
+C 24 n1 b | Teeth eruption starts at … months of age. | التسنين بيبدأ عند … شهور | 5-6 / 5 to 6
+C 23 n1 b | Infant growth and development during infancy is characterized by a … period. | النمو في مرحلة الرضيع بيكون … | Rapid
+C 26 n1 b | Growth and development in the toddler stage is characterized by a … period. | النمو في مرحلة Toddler بيكون … | Slow / Slowing / Slower
+T 16 b | Cephalocaudal means development from head to feet. | Cephalocaudal يعني من الرأس للقدم | T
+T 16 b | Proximodistal means development from head to feet. | Proximodistal يعني من الرأس للقدم | F >> من مركز الجسم للأطراف.
+T 16 b | In proximodistal direction, development proceeds from the center to the periphery. | اتجاه Proximodistal من المركز للأطراف | T
+T 15 b | Physical and physiological growth are the types of growth. | النمو الجسمي والفسيولوجي هما أنواع النمو | T
+T 15 b | Physical and physiological are types of development. | الجسمي والفسيولوجي من أنواع التطور | F >> دول أنواع النمو.
+T 16 b | Behavior: all children go through a normal sequence of growth and development at the same rate. | كل الأطفال بيمروا بنفس التسلسل وبنفس السرعة | F >> نفس التسلسل، لكن السرعة بتختلف.
+T 16 b | All children go through a normal sequence of growth. | كل الأطفال بيمروا بتسلسل طبيعي للنمو | T
+T 16 b | Growth and development are not continuous processes. | النمو والتطور مش عمليات مستمرة | F >> مستمرة.
+T 28 b | Temper tantrums occur weekly in 50 to 80% of toddlers. | نوبات الغضب بتحصل أسبوعيًا عند 50 لـ80% | T
+T 26 b | An infant develops a sense of initiative through the relation with the mother. | الرضيع بيكتسب المبادأة من علاقته بأمه | F >> بيكتسب الثقة (Trust).
+T 36 b | During school age, speech proceeds from egocentric to social. | في سن المدرسة الكلام بيتحول من متمركز حول الذات لاجتماعي | T
+T 27 b | Head circumference equals chest circumference at 3 years. | الرأس = الصدر عند 3 سنين | F >> من 6 شهور لسنة.
+T 24 b | The infant doubles birth weight by the end of the first year. | الوزن بيتضاعف في آخر السنة الأولى | F >> بيتضاعف عند 4-5 شهور، وبيبقى 3 أضعاف في آخر السنة.
+T 38 b | Acne is an inflammation of the sebaceous glands in school age. | حب الشباب التهاب الغدد الدهنية في سن المدرسة | F >> في المراهقة.
+T 29 b | Toilet training is a major task of the preschool stage. | التدريب على الحمام مهمة مرحلة ما قبل المدرسة | F >> مهمة مرحلة Toddler.
+T 31 b! | The child aged 3-5 years can ride a bicycle. | من 3 لـ5 سنين بيركب عجلة بعجلتين | F >> عند 3 بيركب tricycle، وعند 4 عجلة بعجلات تدريب بس (صفحة 31).
+T 34 b | The school age child's weight increases by 3-3.5 kg per year. | وزن طفل المدرسة بيزيد 3-3.5 كجم في السنة | F >> حوالي 3.8 كجم.
+T 34 b | The preschooler's fine motor development enables them to use a toothbrush. | طفل ما قبل المدرسة يقدر يغسل سنانه | T
+T 20 b | The posterior fontanel is located between 2 frontal and 2 parietal bones. | اليافوخ الخلفي بين عظمتين جبهيتين وجداريتين | F >> بين العظم القذالي (occipital) والجداريين.
+T 20 b | At birth, head circumference equals chest circumference. | عند الولادة الرأس = الصدر | F >> الصدر أقل 2-3 سم.
+T 24 b | Teeth normally erupt from 10-12 months. | السنان بتطلع من 10-12 شهر | F >> من 5-6 شهور.
+T 25 b | The child sits alone steadily at 4 months. | الطفل بيقعد لوحده بثبات عند 4 شهور | F >> عند 8 شهور.
+T 20 b | The anterior fontanel is diamond in shape and closes at 12-18 months. | الأمامي معين ويقفل 12-18 شهر | T
+T 26 b | During the first year, the infant develops trust through the mother fulfilling basic needs. | الثقة بتتكون لما الأم تلبي احتياجاته | T
+T 27 b! | Daytime control of bladder and bowel is by 3 years. | التحكم النهاري بيكون بحلول 3 سنين | F >> المحاضرة: 24-30 شهر (صفحة 27).
+T 35 b | Permanent teeth start at 6 years. | السنان الدايمة بتبدأ عند 6 سنين | T
+T 25 b | At 12 months the infant can walk alone a few steps. | عند 12 شهر بيمشي خطوات لوحده | T
+T 19 b | A normal newborn loses 5% to 15% of weight by 3-4 days after birth. | حديث الولادة بيفقد 5-15% من وزنه | F >> 5 لـ10%.
+T 32 b | The 3-year-old child asks "why", while the 5-year-old asks for the meaning of words. | 3 سنين بيسأل ليه و5 سنين بيسأل عن معنى الكلام | T
+T 33 b | Social development in preschool age is initiative versus guilt. | مرحلة ما قبل المدرسة: المبادأة مقابل الذنب | T
+M 20 b | All of the following describe the anterior fontanel except: | كل ده عن اليافوخ الأمامي ما عدا | Diamond in shape | 3-4 cm length and 2-3 cm width | Closes at 12-18 months | *Located between occipital and two parietal bones >> ده مكان اليافوخ الخلفي.
+M 24 b | Eruption of the teeth starts by: | التسنين بيبدأ عند | *5-6 months of age | 3-4 months of age | 10-12 months of age | 13-18 months of age
+M 22 b | Feeding reflexes include: | انعكاسات التغذية تشمل | Rooting reflex | Sucking reflex | *Rooting and sucking reflexes | Moro reflex
+M 22 b | Which of the following is not a feeding reflex? | أنهي مش من انعكاسات التغذية | Rooting | Gagging | *Moro | Sucking
+M 22 b | The gagging reflex is a: | انعكاس Gag نوعه | Protective reflex | Moro reflex | *Feeding reflex | Grasping reflex
+M 23 b! | The Apgar score rates: | مقياس أبجار بيقيّم | Respiratory effort | Muscle tone and heart rate | Reflexes and skin color | *All of the above >> مكونات Apgar مش مكتوبة في المحاضرة (صفحة 23 ذكرت اسمه بس).
+M 35 b | The child knows left hand from right at: | بيعرف إيده اليمين من الشمال عند | *6-8 years | 8-10 years | 10-12 years | 12-14 years
+M 32 b | The child can use 4-word sentences at: | بيقول جمل من 4 كلمات عند | 5 years | 4 years | *3 years | 6 years
+M 28 b | The child runs well at: | بيجري كويس عند | 15 months | *24 months | 18 months | 12 months
+M 16 b | Sitting, standing, running and usage of fine muscles are part of: | القعدة والوقوف والجري من التطور | Social development | Emotional development | *Motor development | Intellectual development
+M 20 b | The shape of the posterior fontanel is: | شكل اليافوخ الخلفي | Diamond | *Triangular | Circle | Square
+M 21 b | The respiratory rate of the newborn is: | معدل تنفس حديث الولادة | 16-20 c/min | 20-30 c/min | *30-60 c/min | 70-90 c/min
+M 27 b | The normal pulse rate in the toddler stage is: | نبض Toddler الطبيعي | *80-130 b/min | 60-70 b/min | 140-180 b/min | 180-200 b/min
+M 29 b | Which best describes parallel play between two toddlers? | أنهي مثال على اللعب المتوازي | Sharing crayons to color one picture | Playing a board game with a nurse | *Sitting near each other while playing with separate dolls | Sharing their dolls with two nurses
+M 16 b | Infants are able to lift their heads before their trunks. This principle is: | الرضيع بيرفع راسه قبل جذعه. ده مبدأ | *Cephalocaudal | Proximodistal | Simple to complex | General to specific
+M 15 b | Development refers to: | التطور معناه | A progressive increase in skill and capacity of function | A qualitative change in the child's functioning | Increase in size | *A progressive increase in skill and a qualitative change
+M 31 b | By 4-5 years of age the preschool child's length is: | عند 4-5 سنين طول الطفل بيبقى | *Double the birth length | Triple the birth length | Four times the birth length | The same as birth length
+M 27 b | Age in years × 5 + 80 is used in toddlers to calculate: | المعادلة (العمر × 5 + 80) بتحسب | Weight | *Height / length | Abdominal circumference | Head circumference
+M 29 b | A teaching plan focusing on the toddler's social development includes: | خطة التطور الاجتماعي لـToddler تركز على | *Developing autonomy versus shame and doubt | Learning that crying brings attention | Developing initiative versus guilt | Developing a sense of identity
+M 27 b | An 18-month-old has a protruding abdomen. The reason is: | طفل 18 شهر بطنه بارزة بسبب | Increased food intake | *Abdominal muscles not yet strong enough | Bowlegged posture | Linear growth curve
+M 15 b | Types of growth include: | أنواع النمو | Physical | Physiological | *Physical and physiological | Motor and social
+M 27 b | A child of 2.5 years is expected to have how many teeth? | طفل سنتين ونص المفروض عنده كام سنة | 16 | *20 | 30 | 32
+M 37 b | Behavioral problems of school age children include: | من المشاكل السلوكية لطفل المدرسة | Sadness | Fear | *Cheating | Shyness
+M 25 b | The infant can sit with adequate support at: | الرضيع بيقعد بمساندة كافية عند | *4 months | 7 months | 1 month | 11 months
+M 20 b | When assessing the anterior fontanel, the nurse tells the mother that its shape is: | شكل اليافوخ الأمامي | Quadrant | *Diamond | Triangle | Circle
+C 18 n4 b! | Stages of growth and development: | مراحل النمو والتطور | Prenatal | Neonatal / Newborn | Infancy / Infant | Toddler | Preschool | School age / School | Adolescence / Adolescent
+E 24 b | Dentition (teething) from infancy to school age | مراحل التسنين | Eruption starts at 5-6 months | Called milky, deciduous or temporary teeth | 16 primary teeth by 2 years | 20 primary teeth by 30 months | Permanent teeth erupt starting from 6 years
+E 26 b | Social development in the infant stage | التطور الاجتماعي للرضيع | Learns that crying brings attention | Smiles in response to others | Shows stranger anxiety | Responds socially to his name | Develops a sense of trust through the caregiver
+E 29 b | Social development of the toddler | التطور الاجتماعي لـToddler | Play is the major socializing medium | Parallel play | Social but still egocentric | Imitates parents | Notices sex differences and knows own sex | Autonomy versus shame and doubt
+E 30 b | Care of the toddler | رعاية Toddler | Physical care: bathing, dental care, clothing | Light or bright colored clothes | Freedom to play | Sleep 12-14 hours including a nap | Safety and accident prevention | Nutrition 1300 cal/day with calcium and phosphorus | Immunization
+E 32 b | Cognitive development of the preschool stage | التطور المعرفي لطفل ما قبل المدرسة | Up to 4 years is the pre-conceptual phase | Begins to give reasons for beliefs and actions | But not true cause and effect
+E 19 b | Physical growth of the newborn | النمو الجسمي لحديث الولادة | Weight 2.7-4 kg | Loses 5-10% of weight by 3-4 days | Average length 50 cm boys and 49 cm girls | Head circumference 33-35 cm, one quarter of body length | Anterior and posterior fontanels | Chest circumference 30.5-33 cm
 
 # 3 | Nursing Care of Preterm Infants | الطفل المبتسر
 ~ Preterm: قبل 37 أسبوع. Full term: من 37 إلى 42. Post term: بعد 42. LBW: أقل من 2500 جم. التعريفات بغض النظر عن الوزن أو العمر حسب كل تعريف.
@@ -126,6 +240,16 @@ T 42 | Preterm infants have decreased subcutaneous fat. | الدهون تحت ا
 E 43 | Prevention of infection in the preterm unit | منع العدوى في وحدة المبتسرين | Minimize manipulation | Aseptic technique | Special team of nurses | Isolation of septic cases | Special clothes for staff and visitors | Hand washing before and after procedures | Proper ventilation
 E 41 | Characteristics of preterm infants | صفات الطفل المبتسر | Very small and thin | Wrinkled red skin with lanugo and no subcutaneous fat | Large head in proportion to the body | Soft ears lacking cartilage | Small shallow irregular respiration | Large protruding abdomen | Undescended testes in male | Feeble or absent crying
 E 40 | Risk factors of preterm birth | عوامل خطر الولادة المبكرة | Malnutrition | Preeclampsia and chronic diseases | Multiple pregnancies | Vaginal bleeding such as placenta previa | Abnormal amniotic fluid | Anxiety and depression | Smoking and alcohol | Infections
+D 40 b | Define: Full-term infant | عرّفي الطفل كامل النمو | Born between the beginning of 37-38 weeks and the completion of 42 weeks | regardless of birth weight
+D 45 b | Define: Kangaroo care | عرّفي رعاية الكنغر | Skin-to-skin touch between the baby and the mother | decreases need for supplemental oxygen, increases weight gain and keeps temperature stable
+C 41 n4 b | Difficulty to establish and maintain respiration in the preterm is due to: | أسباب صعوبة التنفس عند المبتسر | Immaturity of the respiratory center | Surfactant deficiency | Weakness of chest wall muscles / Weak muscles | Incomplete development of capillaries and alveoli | Retraction of chest wall bones | Poor cough reflex | Frequent apnea / Apnea
+E 42 b | Causes of nutritional problems in preterm infants | أسباب مشاكل التغذية عند المبتسر | Poor sucking, swallowing and gag reflexes | Small stomach capacity | Tendency to distension and vomiting | Insufficient minerals, vitamins and enzymes | Relaxed cardiac sphincter | Difficult fat, protein and lactose digestion
+E 43 b | Nursing care of preterm infants | رعاية الطفل المبتسر | Immediate care and resuscitation with Apgar score | Admission to NICU and incubator care | Heat regulation | Prevention of infection | Oxygen with great caution | Feeding by oral, dropper or gavage | Daily weighing and charting intake and output | Eye and cord care | Gentle handling and kangaroo care
+M 41 b | The head of the preterm infant is: | رأس الطفل المبتسر | Small in proportion to the body | Moderate in proportion to the body | *Large in proportion to the body | Square in shape
+M 44 b | Signs of infection in the preterm include all except: | علامات العدوى ما عدا | Discharge from eye, nose or umbilicus | Refusal of feeding | Frequent loose stools | *Stability of body temperature >> العلامة هي عدم ثبات الحرارة.
+T 40 b | Malnutrition and multiple pregnancy are the only risk factors of preterm infants. | سوء التغذية وتعدد الأجنة هما عوامل الخطر الوحيدة | F >> فيه عوامل تانية كتير زي تسمم الحمل والتدخين والعدوى.
+T 43 b | The temperature of the incubator should be 32-36 °C. | حرارة الحضانة 32-36 | T
+T 44 b | In an incubator, O2 concentration should exceed 40% because of the risk of retrolental fibroplasia. | نعدي 40% أكسجين علشان خطر التليف | F >> ميزيدش عن 40%.
 
 # 4 | Health Promotion of Children | تعزيز صحة الطفل
 ~ 3 دواير: Health education، Disease prevention، Health protection.
@@ -157,6 +281,27 @@ X 50 | Match the age with the type of play | وصّلي العمر بنوع ال
 X 47 | Match the level of prevention with its example | وصّلي مستوى الوقاية بمثاله | Primary = Immunization | Secondary = Vision screening | Tertiary = Rehabilitation
 E 48 | Value of play | فوايد اللعب | Physical: develops muscles and releases energy | Educational: learns shapes, colors and textures | Therapeutic: releases tensions | Social: relationships, give and take | Moral: right and wrong, honesty
 E 51 | Nursing responsibilities in administering vaccines | مسؤولية الممرضة في التطعيم | Proper storage to protect potency | Protect from light | Check the expiration date | Accurate documentation in the immunization record | Report adverse reactions to the physician
+D 48 b | Define: Play | عرّفي اللعب | Any activity engaged in for enjoyment | without consideration of the end result
+D 49 b | Define: Associative play | عرّفي اللعب الترابطي | Playing the same game or activity together | each child in his or her own way (preschool age)
+C 46 n3 b | The overall goal of health promotion is to promote the … health of children: | هدف تعزيز الصحة: صحة … | Physical | Mental | Social
+C 49 n4 b | Types of play: | أنواع اللعب | Solitary | Parallel | Associative | Cooperative | Competitive
+M 46 b | The goals (spheres) of health promotion include: | مجالات تعزيز الصحة تشمل | Disease prevention | Health education | Health protection | *All of the above
+M 46 b | Health promotion includes three overlapping spheres: | التلات دواير المتداخلة هي | *Health education, health protection and disease prevention | Health concept, disease prevention and health protection | Health education, health concept and illness prevention | Nutrition, play and sleep
+M 48 b | The primary cause of death and disability in a 3-year-old child is: | أهم سبب للوفاة والإعاقة عند طفل 3 سنين | Cancer | *Injuries | AIDS | Anomalies
+M 49 b | Which type of play is expected from a 10-month-old infant? | لعب طفل 10 شهور | Parallel | *Solitary | Associative | Cooperative
+M 49 b | The type of play characterized by competition is: | اللعب اللي فيه منافسة | Solitary | *Competitive | Associative | Parallel
+M 49 b | The type of play characterized by sharing ideas and games is: | اللعب اللي فيه مشاركة أفكار | *Cooperative | Competitive | Solitary | Parallel
+M 49 b | The type of play during the preschool stage is: | لعب مرحلة ما قبل المدرسة | Parallel | Solitary | *Associative | Competitive >> المحاضرة: associative و cooperative لسن ما قبل المدرسة.
+M 50 b | Vaccines are of three types: | التطعيمات 3 أنواع | Viruses, bacteria, parasites | *Live attenuated, killed, toxoid | Worms, viruses, bacteria | Oral, nasal, skin
+T 49 b | Solitary play occurs during preschool age. | اللعب الانفرادي في سن ما قبل المدرسة | F >> في مرحلة الرضيع.
+T 49 b | The type of play during infancy is called parallel play. | لعب الرضيع اسمه متوازي | F >> Solitary.
+T 46 b | The overall goal of health promotion is to promote physical, mental and social health of children. | هدف تعزيز الصحة الصحة الجسمية والنفسية والاجتماعية | T
+T 48 b | Accidents and injuries are a leading cause of death and disability for young children. | الحوادث من أهم أسباب الوفاة والإعاقة | T
+T 50 b | Immunization is an effort to produce immunity to a disease without ill effect. | التطعيم بيعمل مناعة من غير ضرر | T
+T 30 b | A toddler needs 1300 calories per day. | Toddler محتاج 1300 سعر | T
+T 30 b | A toddler needs about 1400 calories per day. | Toddler محتاج 1400 سعر | F >> 1300.
+T 50 b | During the first month, the newborn sleeps about 11 hours only. | حديث الولادة بينام 11 ساعة بس | F >> حوالي 20 ساعة.
+E 47 b | Levels of disease prevention | مستويات الوقاية | Primary: preventing disease or injury, such as immunization | Secondary: early diagnosis and treatment | Tertiary: rehabilitation and preventing deterioration
 
 # 5 | Respiratory Disorders | أمراض الجهاز التنفسي
 ~ علوي: Nasopharyngitis (برد)، Pharyngitis (80 إلى 90% فيروسي)، Tonsillitis. سفلي: Pneumonia، Bronchial asthma.
@@ -182,6 +327,14 @@ T 54 | Oral fluids are given immediately after tonsillectomy before full awakeni
 E 54 | Nursing care of tonsillectomy | رعاية استئصال اللوز | Maintain airway: prone or side-lying position | Monitor bleeding | Non-aspirin analgesics | Avoid oral fluids until fully awake | Then liquids and soft cool foods | Minimize activities that precipitate bleeding
 E 55 | Nursing interventions for pneumonia | رعاية الالتهاب الرئوي | Monitor respiratory status every 2 hours | Oxygen therapy as prescribed | Help cough up secretions or suction | Comfortable position | Monitor blood gases | Give fluids | Sputum culture | Record intake and output | Oral hygiene
 E 56 | Nursing interventions for asthma | رعاية الربو | Assess respiratory status, breath sounds and vital signs | Identify current medications | Administer medications and monitor response | Give fluids and monitor dehydration | Assist with intubation if required | Monitor for deterioration and sputum
+C 53 n3 b | Problems of the upper respiratory system: | مشاكل الجهاز التنفسي العلوي | Nasopharyngitis / Common cold | Pharyngitis | Tonsillitis
+C 53 n4 b | Clinical manifestations of nasopharyngitis: | أعراض نزلة البرد | Fever | Sneezing | Vomiting or diarrhea / Vomiting / Diarrhea | Dryness and irritation of nose and throat | Aches | Cough
+C 53 n3 b | Tonsillitis is characterized by: | التهاب اللوز بيتميز بـ | Fever | Dysphagia | Respiratory problems forcing mouth/nose breathing / Breathing problems
+C 54 n3 b | Causes of pneumonia (germs): | أسباب الالتهاب الرئوي | Viruses / Viral | Bacteria / Bacterial | Fungi
+M 54 b | The surgical removal of the tonsils is called: | الاستئصال الجراحي للوز | Tonsillitis | *Tonsillectomy | Pharyngitis | Nasopharyngitis
+M 54 b | The most common cause of pneumonia is: | أشهر سبب للالتهاب الرئوي | *Viruses | Parasites | Allergy | Malnutrition
+M 56 b | Cough, chest tightness, dyspnea and wheezing are manifestations of: | كحة وضيق صدر ونهجان وتزييق دي أعراض | Tonsillitis | *Bronchial asthma | Nasopharyngitis | Glomerulonephritis
+T 53 b | Pharyngitis is a type of lower respiratory disorder. | التهاب الحلق من أمراض الجهاز السفلي | F >> من العلوي.
 
 # 6 | Gastrointestinal Disorders | أمراض الجهاز الهضمي
 ~ أشهر سبب للقيء عند الأطفال: Infectious gastroenteritis (فيروس). عند حديث الولادة: Pyloric stenosis أو انسداد.
@@ -207,6 +360,19 @@ T 59 | Hand washing is effective in preventing gastroenteritis spread. | غسي�
 X 59 | Match the nursing intervention with its rationale | وصّلي التدخل بسببه | Auscultate abdomen = Know characteristics of bowel sounds | Restrict solid food = Allow bowel rest | Encourage oral electrolyte fluids = Fluid replacement | Recommend yogurt = Restore normal flora | Hand washing = Prevent spread of infection
 E 59 | Nursing management of diarrhea and dehydration | رعاية الإسهال والجفاف | Assess general condition and vital signs | Auscultate the abdomen | Restrict solid food intake | Limit high-fiber and fatty foods | Encourage oral fluids containing electrolytes | Recommend yogurt | Emphasize hand washing | Health teaching about causes
 E 60 | Nursing interventions for abdominal pain | رعاية ألم البطن | Review factors that aggravate or alleviate pain | Massage the painful area if not contraindicated | Encourage pain reduction techniques | Provide adequate rest | Administer analgesics | Deep breathing exercises | Monitor effectiveness of medications
+C 57 n3 b | Causes of vomiting include: | من أسباب القيء | Food poisoning | Infections / Infection | Medicines | Motion / Motion sickness | Pyloric stenosis | Intestinal obstruction
+C 58 n4 b | Manifestations of diarrhea in children: | أعراض الإسهال | Hyperactive bowel sounds | Loose watery stools more than 3 times / Loose stools | Poor skin turgor | Dehydration | Dry lips and oral mucosa | Pain | Stomach cramps / Cramping
+C 60 n4 b | Manifestations of acute pain in children: | علامات الألم الحاد | Abdominal pain | Appears weak / Weakness | Limited range of motion | Restlessness | Irritability | Reduced interaction | Sleep disturbances
+E 58 b | Nursing care of vomiting | رعاية القيء | Regular diet if not dehydrated, rehydration if dehydrated | Continue breastfeeding | Stop oral feeding and start IV if vomiting worsens after 24 hours | Monitor signs of dehydration | Do not force the child to eat | Avoid high sugar, high fat and sports drinks | Antiemetics in certain situations
+E 59 b | Management of dehydration by ORS | علاج الجفاف بمحلول الجفاف | ORS contains glucose, sodium, potassium and chloride | Give by teaspoon every 1-2 minutes | 50 ml per kg over about four hours | Measure with standard cup or syringe | Then normal diet | Monitor if the child refuses or vomits | Hand washing
+M 59 b | ORT (oral rehydration therapy) solution contains: | محلول معالجة الجفاف فيه | *Glucose and electrolytes (sodium, potassium, chloride) | Protein and calories | Vitamins and carbohydrate | Fat and protein
+M 59 b! | A child has had diarrhea and vomiting for several days. The priority nursing assessment is: | أولوية التقييم لطفل عنده إسهال وقيء من أيام | Determine the child's weight | *Assess circulation and perfusion | Ask about travel outside the country | Send a stool specimen to the lab >> إجابة البنك. المحاضرة مش محددة أولوية التقييم.
+M 59 b | A child with severe dehydration is: | طفل الجفاف الشديد بيكون | Alert and playful | Very active | *Listless | Having a slightly dry mouth only
+M 26 b | Case: Ahmed is 2 years old, restless, with sunken eyes and a slow skin pinch. His normal weight should be: | أحمد سنتين. المفروض وزنه كام | 10 kg | *12 kg | 11 kg | 15 kg >> 2 × 2 + 8 = 12.
+M 59 b | Case: Ahmed, 2 years, is restless with sunken eyes and his skin pinch goes back slowly. The diagnosis is: | تشخيص أحمد | *Moderate or severe dehydration | Bronchial asthma | Mild dehydration | No dehydration
+M 57 b | Narrowing of the stomach, intestinal blockage and infections in newborns are common causes of: | ضيق المعدة وانسداد الأمعاء عند حديث الولادة بيسببوا | Diarrhea | *Vomiting | Constipation | Asthma
+T 58 b | Diarrhea is a hallmark sign of gastroenteritis. | الإسهال العلامة المميزة للنزلة المعوية | T
+T 58 b | Medicines to reduce nausea and vomiting are called antiemetics. | أدوية القيء اسمها antiemetics | T
 
 # 7 | Urinary Tract Disorders | أمراض الجهاز البولي
 ~ وظايف الكلى: Excretion، Regulation، Endocrine (Renin وVitamin D).
@@ -236,6 +402,14 @@ X 67 | Match the feature with the disease | وصّلي الصفة بالمرض |
 E 67 | Compare acute glomerulonephritis and nephrotic syndrome | قارني بين AGN وNephrotic | Cause: AGN after streptococcal infection. NS idiopathic | Onset: AGN abrupt. NS insidious | Hematuria: AGN grossly bloody. NS rare | Proteinuria: AGN not massive. NS massive | Edema: AGN mild. NS extreme | Hypertension: AGN marked. NS mild | Hyperlipidemia: AGN rare or mild. NS marked | Peak age: AGN 5–10 years. NS 2–3 years
 E 65 | Promoting skin integrity in a child with edema | الحفاظ على جلد الطفل المتورم | Inspect skin regularly for breakdown | Turn and position every 2 hours | Soft cotton support for edematous scrotum | Cotton gauze between skin surfaces | Bathe regularly | Support edematous areas with pillows
 E 66 | Preventing infection in a child with nephrotic syndrome | منع العدوى | Protect from anyone with infection | Hand washing and medical asepsis | Monitor vital signs every 4 hours | Observe early signs of infection
+C 62 n4 b | Warning symptoms of acute glomerulonephritis: | علامات الخطر في AGN | Repeated vomiting | Excessive fatigue | High blood pressure / Hypertension | Low back pain | Shortness of breath
+E 63 b | Therapeutic management of acute glomerulonephritis | علاج التهاب الكبيبات الحاد | Fluid restriction | Diet high in carbohydrates and fats, low in sodium and potassium | Antihypertensives and diuretics | Antibiotics | Penicillin in the acute stage
+E 64 b | Therapeutic management of nephrotic syndrome | علاج المتلازمة الكلوية | Bed rest | Antibacterial therapy if infection develops | Diuretics | Corticosteroids | Well balanced high protein diet | Peritoneal drainage | Fluid intake according to urine volume
+E 65 b | Planning and implementation in urinary tract disorders | خطة الرعاية لأمراض المسالك | Monitor fluid intake and output and daily weight | Measure abdominal girth and test urine | Improve nutritional intake | Promote skin integrity | Promote energy conservation | Prevent infection | Family teaching and support
+M 62 b | Inflammation of the glomeruli of the kidney due to bacterial infection is called: | التهاب كبيبات الكلى البكتيري اسمه | *Acute glomerulonephritis | Acute pain | Renal failure | Nephrosis
+M 62 b | Which manifestations make the nurse suspect acute glomerulonephritis? | أعراض تخلي الممرضة تشك في AGN | Fever only | Puffy face only | Anxiety | *Fever and puffy face
+T 62 b | Repeated vomiting and low back pain are the only warning symptoms of acute glomerulonephritis. | القيء المتكرر ووجع الضهر هما علامات الخطر الوحيدة | F >> فيه كمان تعب شديد وضغط عالي ونهجان.
+T 63 b | Hepatitis B is a complication of nephrotic syndrome. | التهاب الكبد B من مضاعفات Nephrotic | F >> ده من أسبابه.
 
 # 8 | Malnutrition Diseases | أمراض سوء التغذية
 ~ Kwashiorkor: نقص بروتين مع سعرات كافية، في السنة التانية بعد فطام مفاجئ. ورم وMoon face وتغير الشعر والجلد.
@@ -263,6 +437,27 @@ X 69 | Match the sign with the disease | وصّلي العلامة بالمرض 
 E 70 | Nursing care of a child with malnutrition | رعاية طفل سوء التغذية | Small amounts of food | Maintain body temperature | Rest and appropriate activity | Weigh daily | Change position frequently and skin care | Protect from infection and injury | Record intake and output | Nutritional counseling and health education
 E 69 | Compare kwashiorkor and marasmus | قارني بين الكواشيوركور والمراسمس | Kwashiorkor: protein deficiency. Marasmus: protein and calories | Kwashiorkor: second year. Marasmus: first year | Kwashiorkor: edema. Marasmus: no edema | Kwashiorkor: hair and skin changes. Marasmus: none | Kwashiorkor: apathetic. Marasmus: alert but miserable | Kwashiorkor: maladaptive response. Marasmus: adaptive response
 E 71 | Role of the nurse in rickets | دور الممرضة في الكساح | Handle gently and turn frequently | Apply diaper loosely | Correct position on a firm mattress | Sunshine before 11 am and after 3 pm | Diet rich in vitamin D | Keep weight off legs and spine | Health education to parents
+C 68 n2 b | Types of malnutrition: | أنواع سوء التغذية | Protein-energy malnutrition / Protein energy | Micronutrient deficiency / Micro-nutrient
+C 70 n4 b | Clinical manifestations of marasmus: | أعراض المراسمس | Severe wasting of muscle and fat / Wasting | Severe growth retardation / Growth retardation | Looks older than his age / Old face | No edema or hair changes | Alert but miserable | Hungry
+E 70 b | Degrees of marasmus | درجات المراسمس | First degree: loss of abdominal fat, weight loss 15 to less than 25% | Second degree: loss of thigh and buttock fat, weight loss 25-35% | Third degree: loss of cheek fat, monkey face, weight loss more than 35%
+M 70 b | Clinical manifestation of marasmus is: | من أعراض المراسمس | *Severe wasting of muscle and fats | Large square head | Pigeon chest | Moon face
+M 71 b | Rickets is manifested by: | من علامات الكساح | Hair changes | Skin depigmentation | *Knock knees with flat foot | Moon face
+M 69 b | Kwashiorkor is defined as: | الكواشيوركور هو نقص | Protein and calories | *Protein with an adequate supply of calories | Calcium with adequate calories | Vitamin D only
+M 69 b | Edema and hair changes are signs of: | التورم وتغير الشعر علامات | Marasmus | Rickets | *Kwashiorkor | Cleft lip
+M 69 b | The face of a child with kwashiorkor looks like: | وش طفل الكواشيوركور | *Moon face | Old man face | Monkey face | Normal face
+M 70 b | A child with marasmus complains of: | طفل المراسمس عنده | Hair change | Edema | *Severe muscle wasting | Moon face
+M 71 b | Rickets is a deficiency disease due to lack of the fat-soluble vitamin: | الكساح نقص فيتامين | A | *D | E | K
+M 71 b | The child with rickets should be exposed to sunshine: | التعرض للشمس يكون | *Before 11 am and after 3 pm | At 12 midday | Before and after 6 pm | Before 9 am and after 4 pm only
+M 70 b | In the first degree of marasmus, the child loses: | في الدرجة الأولى الطفل بيفقد | *15% to less than 25% of expected weight | 25-35% of expected weight | More than 35% of expected weight | 5-10% of expected weight
+M 24 b | Case: Osama is 10 months old, weighs 5 kg, with severe growth retardation and a monkey face. His normal weight should be: | أسامة 10 شهور. المفروض وزنه | 5 kg | *9.5 kg | 12 kg | 15 kg >> (10 + 9) ÷ 2 = 9.5.
+M 70 b | Case: Osama (10 months, 5 kg, monkey face, severe growth retardation) has: | أسامة عنده | First degree marasmus | Second degree marasmus | *Third degree marasmus | Kwashiorkor
+T 68 b | Kwashiorkor is a type of micronutrient deficiency. | الكواشيوركور من نقص العناصر الدقيقة | F >> من سوء تغذية البروتين والطاقة.
+T 69 b | Marasmus is the result of general malnutrition of both calories and protein. | المراسمس نقص سعرات وبروتين | T
+T 69 b! | Kwashiorkor usually occurs in the toddler. | الكواشيوركور بيحصل غالبًا في مرحلة Toddler | F >> المحاضرة: غالبًا في الرضاعة، وأعلى نسبة في السنة التانية.
+T 70 b | A child with kwashiorkor looks older than his age. | طفل الكواشيوركور شكله أكبر من سنه | F >> ده في المراسمس.
+T 71 b | Pigeon chest is a clinical manifestation of rickets. | صدر الحمامة من أعراض الكساح | T
+T 71 b | Rickets is a disease resulting from vitamin C deficiency. | الكساح نقص فيتامين C | F >> فيتامين D.
+T 71 b | The daily requirement of vitamin D is 400 IU. | احتياج فيتامين D اليومي 400 | T
 
 # 9 | Congenital Anomalies | العيوب الخلقية
 ~ Cleft lip: شق في الشفة العليا، إصلاحه من 3 إلى 6 شهور. Cleft palate: شق في سقف الحلق، إصلاحه عند سنة.
@@ -286,3 +481,9 @@ T 73 | Most children born with cleft lip and palate are female. | أغلب ال�
 E 74 | Postoperative care of cleft lip and palate | رعاية ما بعد العملية | Position on back or side (abdomen for palate) | Restrain arms | Avoid objects in the mouth | Prevent vigorous crying | Cuddle the infant | Non-traumatic feeding | Cleanse suture line after feeding | Teach parents cleansing and restraint
 E 74 | Preoperative care of cleft lip and palate | رعاية ما قبل العملية | Modify feeding techniques | Hold child upright during feeding | Special large soft nipples with large holes | Burp frequently
 E 76 | Nursing responsibilities towards congenital anomalies | مسؤولية الممرضة تجاه العيوب الخلقية | Collect detailed prenatal, natal and postnatal history | Prepare pedigree chart | Identify present problems | Participate in diagnosis, treatment and follow-up | Provide information and emotional support | Motivate for genetic counseling | Guide for rehabilitation | Promote public awareness
+C 73 n4 b | Environmental causes of cleft lip and palate: | أسباب بيئية للشفة الأرنبية | Maternal hypoxia | Maternal smoking / Smoking | Maternal alcohol abuse / Alcohol | Hypertension treatment | Pesticide exposure / Pesticides | Lead exposure / Lead | Illegal drugs / Cocaine / Heroin
+C 75 n2 o b | Children with spina bifida often have … , excessive accumulation of … in the ventricles of the brain. | أطفال الصلب المشقوق غالبًا عندهم … يعني تراكم … | Hydrocephalus | Cerebrospinal fluid / CSF
+C 76 n1 b | Spina bifida can be prevented by dietary supplementation with … | بنقلل الصلب المشقوق بمكمل … | Folic acid
+C 73 n1 b | A split or opening in the roof of the mouth is called … | فتحة في سقف الحلق اسمها … | Cleft palate
+M 73 b | A split or opening in the roof of the mouth is: | الفتحة في سقف الحلق | Spina bifida | Cleft lip | *Cleft palate | Hip dysplasia
+T 73 b | Cleft lip is a split or opening in the roof of the mouth. | الشفة الأرنبية فتحة في سقف الحلق | F >> ده Cleft palate.

@@ -71,7 +71,10 @@ function countdown() {
   if (left < 0) return h('h1', {}, 'كمّلي، كل مادة بتقرّبك');
   const title = left === 0 ? 'أول امتحان النهارده' : left === 1 ? 'أول امتحان بكرة' : `باقي ${count(left, '', 'يومين', 'أيام', 'يوم')} على أول امتحان`;
   const days = Array.from({ length: Math.min(left, 13) + 1 }, (_, i) => new Date(today.getFullYear(), today.getMonth(), today.getDate() + i).getDate());
-  return [h('h1', {}, title), left <= 13 && h('div', { class: 'days', 'aria-hidden': 'true' }, days.map((d) => h('span', {}, String(d))))];
+  const date = (d) => d.toLocaleDateString('ar-EG-u-nu-latn', { day: 'numeric', month: 'long' });
+  return [h('h1', {}, title), left <= 13 && h('div', {},
+    h('div', { class: 'days', 'aria-hidden': 'true' }, days.map((d) => h('span', {}, String(d)))),
+    h('p', { class: 'ends' }, h('span', {}, `النهارده ${date(today)}`), h('span', {}, `الامتحان ${date(FIRST_EXAM)}`)))];
 }
 
 function cover() {

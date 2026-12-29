@@ -16,6 +16,23 @@ T 5 | The procedure should be described in detail to permit repetition. | الخ
 T 4 | A good research originates with an old answered question. | البحث الجيد يبدأ بسؤال اتجاوب عليه | F >> سؤال جديد (Novel).
 E 4 | Purposes of nursing research | أهداف بحوث التمريض | Main goal: better care standards for patients and families | General: answer questions relevant to the profession | Specific: identification, description, exploration, explanation, prediction and control | Correcting and refining hypotheses
 E 4 | Criteria of a good research | شروط البحث الجيد | Novel question or problem | Clearly defined purpose | Carefully planned design | Detailed procedure that can be repeated | Collection and interpretation of data | Appropriate analysis | High ethical standards | Conclusion based on data | Limitations described | Experienced researcher of integrity
+D 3 b | Define: Scientific base of the research | عرّفي الأساس العلمي للبحث | The process of justification of true beliefs (hypothesis) | to make them part of the knowledge | to increase the volume of knowledge
+C 4 n1 b | The main goal of nursing research is to achieve … | الهدف الأساسي لبحوث التمريض | Better care standards and applications for patients and families / Better care standards / Better care
+C 4 n1 b | The general purpose of nursing research is to … | الهدف العام لبحوث التمريض | Answer questions or solve problems relevant to the nursing profession / Answer questions or solve problems / Answer questions
+M 4 b | The specific purposes of nursing research include: | الأهداف الخاصة تشمل | Identification | Control of the problem | Prediction | *All of the above
+M 4 b | A criterion that applies to all types of research is: | من شروط كل أنواع البحث | Originating with a novel question or problem | Having a clearly defined purpose | Collecting and interpreting data | *All of the above
+T 3 b | Research is the process of justification of any beliefs to make them part of knowledge. | البحث تبرير أي معتقدات | F >> المعتقدات الصحيحة (true beliefs).
+T 4 b! | The general goal of nursing research is to achieve better care standards for patients and families. | الهدف العام تحقيق معايير رعاية أفضل | F >> المحاضرة: ده الـmain goal. الـgeneral purpose هو الإجابة على الأسئلة وحل المشاكل.
+T 5 b | The study design should be planned to produce results nearly not related to the purpose. | التصميم يطلع نتايج ملهاش علاقة بالهدف | F >> لازم تكون مرتبطة بالهدف.
+T 6 b | The researcher should be a person of integrity, experienced and with a good reputation. | الباحث نزيه وخبير وسمعته كويسة | T
+T 5 b | The collected research data does not need interpretation. | البيانات مش محتاجة تفسير | F >> لازم جمع وتفسير.
+T 5 b | High ethical standards should be applied and reported frankly. | المعايير الأخلاقية العالية تتطبق وتتقال بصراحة | T
+T 5 b | Conclusions should be based on guessing or intuition. | الاستنتاج على التخمين | F >> على تحليل البيانات.
+T 5 b | The analysis of data should be sufficiently adequate. | تحليل البيانات يكون كافي | T
+T 4 b! | The main goal of research is to answer questions and solve problems. | الهدف الأساسي الإجابة على الأسئلة | F >> ده الـgeneral purpose. الـmain goal معايير رعاية أفضل.
+T 3 b | Research is a formal work undertaken non-systematically. | البحث شغل غير منظم | F >> منظم (systematically).
+T 4 b | The main purpose of the research should be clearly defined. | الهدف يكون واضح | T
+E 4 b | Specific purposes of nursing research | الأهداف الخاصة | Identification | Description | Exploration | Explanation | Prediction | Control of the problem | Correcting and refining hypotheses
 
 # 2 | Qualitative & Quantitative Research | البحث الكيفي والكمي
 ~ Qualitative: فهم عميق وأفكار، مرن، عينة صغيرة، نتايج ذاتية. طرقه: Focus group، Individual interview، Observation.
@@ -39,6 +56,20 @@ T 8 | Quantitative research is based on numerical data. | البحث الكمي 
 X 11 | Match the feature with the type | وصّلي الصفة بالنوع | Statistical data in tables or charts = Data analysis in quantitative research | Non-statistical analysis = Data analysis in qualitative research | Large representative sample = Sample in quantitative research | Small non-representative sample = Sample in qualitative research
 E 11 | Compare qualitative and quantitative research | قارني بين الكيفي والكمي | Purpose: discover ideas. Versus test hypothesis | Approach: observe and interpret. Versus measure and test | Analysis: non-statistical. Versus statistical | Researcher: involved, subjective. Versus uninvolved, objective | Sample: small. Versus large representative | Examples: focus group, interview. Versus survey, experimental
 E 9 | Advantages and disadvantages of quantitative research | مميزات وعيوب البحث الكمي | Not based on thinking and presented in numbers | Removes risk of personal bias | Accurate because of statistics | Less time-consuming | Disadvantage: errors in measurement or sampling | Disadvantage: needs extensive statistical analysis | Disadvantage: close-ended questions limit outcomes
+C 6 n2 b | The two approaches (classification) of research are: | تصنيف البحث | Qualitative / Qualitative research | Quantitative / Quantitative research
+M 11 b | The method approach of qualitative research is: | أسلوب البحث الكيفي | *Observe and interpret | Measure and test | Experiment and measure | None of them
+M 10 b | All are disadvantages of quantitative research except: | كل ده من عيوب الكمي ما عدا | Survey instruments are vulnerable to errors | Needs extensive statistical analysis | Limited outcomes can be derived | *Generates a large amount of data difficult to analyze >> ده من مشاكل البحث الكيفي.
+M 8 b | Common quantitative research methods include: | من طرق البحث الكمي | *Comparative and experimental research | Focus groups | Individual interviews and observations | None of the above
+M 8 b | Which is a common quantitative research method? | أنهي طريقة كمية | *Correlation research | Group discussion | Observation | Individual interview
+M 7 b | Which is a method of qualitative research? | أنهي طريقة كيفية | *Observation | Survey research | Correlation research | Experimental research
+M 8 b | Quantitative research is: | البحث الكمي هو | *A systematic investigational study | Originated in behavioral sciences | Based on thinking | Flexible and adjusts to the setting
+T 6 b | Quantitative research is aimed at gaining a deep understanding of a specific organization or event. | الكمي هدفه فهم عميق | F >> ده الكيفي.
+T 7 b | Quantitative research is not applicable to widely dispersed social settings. | الكمي مش مناسب للمجتمعات المتفرقة | F >> ده عيب الكيفي.
+T 9 b | Quantitative research is not based on thinking. | الكمي مش مبني على التفكير | T >> نص المحاضرة (من المميزات).
+T 9 b | The data in qualitative research is collected and presented in numbers. | بيانات الكيفي أرقام | F >> ده الكمي.
+T 9 b | Quantitative research involves statistics, so it is extremely accurate. | الكمي دقيق علشان الإحصاء | T
+T 10 b | Quantitative research requires extensive statistical analysis that becomes difficult to perform. | الكمي محتاج تحليل إحصائي صعب | T
+T 10 b | A structured questionnaire has open-ended questions. | الاستبيان المنظم أسئلته مفتوحة | F >> مغلقة.
 
 # 3 | Steps of the Research | خطوات البحث
 ~ الترتيب: 1 فكرة، 2 مراجعة الأبحاث، 3 الفرضية، 4 التخطيط (Protocol)، 5 Pilot، 6 موافقة أخلاقية، 7 التنفيذ، 8 جمع البيانات، 9 إدخالها، 10 تحليلها، 11 كتابة البحث، 12 النشر.
@@ -56,6 +87,27 @@ T 15 | SPSS is used for statistical analysis. | SPSS للتحليل الإحصا
 T 14 | The last step of research is publication. | آخر خطوة هي النشر | T
 X 13 | Match the step with its requirement | وصّلي الخطوة بمتطلبها | Research idea = Critical thinking | Literature review = Searching databases | Data collection = Google form survey | Data entry = MS Excel | Data analysis = SPSS
 E 13 | List the steps of the research in order | اكتبي خطوات البحث بالترتيب | Developing a research idea | Reviewing the literature | Formulating the hypothesis | Planning for the study | Piloting the study | Gaining ethical approval | Study implementation | Data collection and entry | Data analysis | Writing manuscript | Publication
+C 13 n3 b | Requirements for developing a research idea: | متطلبات فكرة البحث | Critical thinking | Clinical background | Being a keen observer / Keen observer / Observation | Reading clinical research
+C 13 n1 b | The requirement for reviewing the literature is finding the … of the research question. | متطلب مراجعة الأبحاث | Keywords / Key words
+C 13 n3 b | Formulating the hypothesis requires: | متطلبات صياغة الفرضية | Developing the search strategy / Search strategy | Searching medical electronic databases / Searching databases | Using key words / Key words | Awareness of types of hypotheses / Types of hypotheses
+C 14 n3 b | Clinical skills needed if the study is interventional: | المهارات الإكلينيكية للدراسة التداخلية | Screening | Subjects enrollment / Enrollment | Implementation of intervention / Intervention | Data collection | Data entry
+C 15 n1 b | Data analysis requires … of the statistical analysis results. | تحليل البيانات محتاج … النتايج | Interpretation
+C 15 n4 b | Writing the manuscript and publication require: | متطلبات الكتابة والنشر | Statistical software / Running statistical tests | Standard reporting checklists / Reporting checklists | Scientific writing rules | English language proficiency / English | Presentation skills | Journal selection | Addressing reviewers' comments / Reviewers comments
+M 13 b | For planning the study you need to: | للتخطيط للدراسة محتاجة | Discuss the study details with your team | Write the protocol according to the institution template | *Both of them | None of the above
+M 15 b | To write a research manuscript you are required to: | كتابة البحث محتاجة | Screen subjects | Enter data | *Follow the scientific writing rules | Enroll subjects
+M 15 b | Which is a publication requirement? | من متطلبات النشر | *Presentation skills | Subjects enrollment | Screening | Piloting
+M 14 b | To find potential problems not considered in the study protocol you have to do: | علشان نكتشف مشاكل مش في البروتوكول | *Piloting the study | Gaining ethical approval | Study implementation | Data collection
+M 13 b | Which is not a requirement of reviewing the literature in the bank's list? | أنهي مش من متطلبات مراجعة الأبحاث | *Reading clinical research | Finding the keywords of the question | Using key words | Searching medical electronic databases >> Reading clinical research من متطلبات فكرة البحث.
+M 13 b | The steps of the research include: | من خطوات البحث | Planning for the study | Data collection | Piloting the study | *All of them
+T 13 b | Developing a research idea, the first step, requires critical thinking and reading clinical research. | أول خطوة محتاجة تفكير نقدي وقراءة أبحاث | T
+T 14 b | Gaining ethical approval is not required for doing research. | الموافقة الأخلاقية مش مطلوبة | F >> مطلوبة.
+T 13 b! | Finding the keywords of the research question is required for formulating the research hypothesis. | تحديد الكلمات المفتاحية لصياغة الفرضية | F >> المحاضرة حطته في خطوة مراجعة الأبحاث (صفحة 13).
+T 14 b | MS Excel and Google Sheets are used for research data collection. | Excel وGoogle Sheets لجمع البيانات | F >> لإدخال البيانات (Data entry).
+T 14 b | Google form online survey, mails and phone are data collection tools. | Google form والإيميل والتليفون أدوات جمع بيانات | T
+T 15 b | Data analysis requires interpretation of the statistical analysis results. | التحليل محتاج تفسير النتايج | T
+T 14 b | Study implementation includes data collection and data entry. | التنفيذ فيه جمع وإدخال البيانات | T
+T 14 b | Writing the study protocol follows the template of the institution. | البروتوكول على نموذج المؤسسة | T
+E 14 b | Requirements of piloting the study and why it is done | متطلبات الدراسة الاستطلاعية وليه بنعملها | Piloting data collection | Piloting data entry | Piloting data analysis | To find potential problems not considered in the protocol
 
 # 4 | Ethical Principles | أخلاقيات البحث
 ~ 3 مبادئ: Respect for persons (اختياري ومن غير ضغط)، Beneficence (أكبر فايدة وأقل ضرر)، Justice (اختيار عادل).
@@ -83,3 +135,34 @@ T 16 | In vitro studies on tissues that cannot be linked to a person are patient
 X 16 | Match the principle with its meaning | وصّلي المبدأ بمعناه | Respect for persons = Voluntary participation | Beneficence = Maximize benefits, minimize risks | Justice = Fair selection of subjects | Confidentiality = Protecting participants' information
 E 17 | The seven requirements that make clinical research ethical | شروط البحث الأخلاقي السبعة | Valuable scientific question | Valid scientific methodology | Fair subject selection | Favorable risk-benefit evaluation | Independent review | Informed consent | Respect for enrolled subjects
 E 20 | Informed consent: who can consent, and consent in children | الموافقة المستنيرة | A competent adult | The patient's legally authorized representative | Individuals decide freely to participate or continue | Children may assent but cannot legally consent | Permission of parents and legal guardian is required
+D 16 b | Define: Patient-oriented research | عرّفي البحث الموجه للمرضى | Research with human subjects or material of human origin | the investigator directly interacts with human subjects | excludes in vitro studies on tissues that cannot be linked to a living individual
+D 19 b | Define: Informed consent | عرّفي الموافقة المستنيرة | Ensures individuals can decide whether to participate or continue in research | compatible with their goals, values and interests | obtained from the subject or authorized representative
+D 20 b | Define: Vulnerable research subjects | عرّفي الفئات الضعيفة | Individuals who are unable to consent | such as being unable to understand the research
+D 16 b | Define: Respect for persons | عرّفي احترام الأشخاص | Subjects should be fully aware of the nature of the research | participation is voluntary with no pressure or threats
+C 16 n3 b | Patient-oriented research includes: | البحث الموجه للمرضى يشمل | Mechanisms of human disease | Therapeutic interventions | Clinical trials | Development of new technologies / New technologies
+C 19 n5 b | Essential elements of the informed consent form: | عناصر نموذج الموافقة المستنيرة | Purpose | Risks | Benefits | Alternatives | Confidentiality | Compensation | Contact information | Voluntary participation
+C 18 n3 b | Fair subject selection includes: | الاختيار العادل للمشاركين | No exclusion without justification | Informed consent | Respect for enrolled subjects / Respect
+C 20 n2 b | Who can consent? | مين يقدر يوافق | A competent adult / Competent adult | The patient's legally authorized representative / Legally authorized representative
+M 16 b | Research conducted with human subjects (or material of human origin) is: | البحث على البشر أو عيناتهم | Correlation research | Comparative research | Survey research | *Patient-oriented research
+M 16 b | The ways of understanding and examining the moral life, right and wrong human conduct, are: | فهم الصح والغلط في السلوك | *Ethics | Beneficence | Bioethics | Justice
+M 17 b | Ethical requirements in clinical research aim to: | هدف الشروط الأخلاقية | Develop new technologies | Examine the moral aspects of biomedical practice | *Ensure rights and welfare of subjects are respected while they contribute to knowledge | Publish more papers
+M 18 b | Compensation for participation in research is considered: | التعويض عن المشاركة يعتبر | A favorable benefit | A risk justified by benefit | Sufficient to make research ethical | *Compensation for inconveniences
+M 20 b | Vulnerable research subjects are: | الفئات الضعيفة هم | *Individuals unable to consent or understand the research | Legally authorized representatives | Competent adults | All of them
+M 20 b | An example of vulnerable research subjects is: | مثال على الفئات الضعيفة | *Comatose people | A competent adult | The legally authorized representative | The IRB members
+M 19 b | All are essential elements of the informed consent form except: | من عناصر الموافقة ما عدا | Voluntary participation | Purpose | Confidentiality | *Education
+M 16 b | Ethics principles include: | من المبادئ الأخلاقية | *Justice | Informed consent | Prediction | Answering questions
+T 16 b | Ethics are ways of understanding and examining the moral life, or right and wrong human conduct. | الأخلاقيات فهم الحياة الأخلاقية | T
+T 16 b | Clinical research is patient-oriented research. | البحث الإكلينيكي موجه للمرضى | T
+T 17 b | Ethical requirements aim to respect the rights and welfare of subjects while they contribute to knowledge. | الهدف احترام حقوق المشاركين | T
+T 17 b | Beneficence requires maximizing potential benefits and minimizing potential risks. | Beneficence أكبر فايدة وأقل ضرر | T
+T 16 b | Respect requires that subjects be partially aware of the research, with pressure and threats. | الاحترام: معرفة جزئية مع ضغط | F >> معرفة كاملة ومن غير ضغط.
+T 18 b | Independent review allows evaluation of adherence to established ethical guidelines by individuals. | المراجعة المستقلة بتقيّم الالتزام بالأخلاقيات | T
+T 19 b | Reviewers in independent review have no personal or business interest in the research. | المراجعين ملهمش مصلحة في البحث | T
+T 18 b | Ethical clinical research should answer a valuable question. | البحث الأخلاقي يجاوب سؤال مهم | T
+T 18 b | Fair subject selection means exclusion without justification. | الاختيار العادل استبعاد من غير مبرر | F >> من غير استبعاد غير مبرر.
+T 17 b | Fulfilling some of the 7 ethical requirements is sufficient to make clinical research ethical. | تحقيق بعض الشروط كفاية | F >> لازم السبعة.
+T 20 b | Children may be required to assent, but they cannot legally consent. | الطفل بيعمل assent مش consent | T
+T 20 b | Permission of one parent and the legal guardian is enough for a child to participate. | موافقة أب أو أم واحد كفاية | F >> الوالدين الاتنين والولي القانوني.
+T 21 b | Participants have no right to withdraw during research. | مفيش حق انسحاب | F >> ليهم حق الانسحاب.
+E 16 b | What does patient-oriented research include? | البحث الموجه للمرضى يشمل إيه | Mechanisms of human disease | Therapeutic interventions | Clinical trials | Development of new technologies
+E 18 b | How to make fair subject selection and favorable risk-benefit ratio | الاختيار العادل ونسبة المخاطر والفوايد | No exclusion without justification | Informed consent | Respect for enrolled subjects | Risks necessary and minimized | Risks justified by benefit or knowledge | Compensation is not a benefit

@@ -21,10 +21,10 @@ export const mascot = (mood = 'happy') => svg(`mascot ${mood}`, '0 0 120 120',
 
 const LINE = 'fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"';
 const PICTURES = {
-  // a swaddled baby
-  maternity: `<path d="M18 30c0-30 28-24 28-2 0 18-9 28-14 30-5-2-14-12-14-28z"/><circle cx="32" cy="22" r="12"/><path d="M27 21h.1M37 21h.1M28 27q4 3 8 0M19 36l23 17M45 36L24 54"/>`,
-  // a teddy bear
-  pediatric: `<circle cx="16" cy="17" r="8"/><circle cx="48" cy="17" r="8"/><circle cx="32" cy="35" r="21"/><ellipse cx="32" cy="43" rx="9" ry="7"/><path d="M24 30h.1M40 30h.1M29 41h6M32 42v4"/>`,
+  // a pregnant woman, in profile
+  maternity: `<circle cx="28" cy="12" r="8"/><path d="M22 10c-9 2-8 14-11 19M24 25c-5 9-5 19-4 33M32 25c3 4 4 7 4 9 10 1 14 16 1 21v3M27 30c0 9 3 13 11 13"/>`,
+  // a baby with a curl and a dummy
+  pediatric: `<circle cx="32" cy="35" r="23"/><path d="M8 31q-6 4 0 9M56 31q6 4 0 9M32 12c-8-9 7-13 6-4M21 31q3-4 6 0M37 31q3-4 6 0"/><ellipse cx="32" cy="43" rx="10" ry="5"/><circle cx="32" cy="50" r="5"/>`,
   // bars and a rising line
   biostat: `<path d="M8 8v48h48M18 56V42M31 56V34M44 56V26M16 28l13-10 9 4 15-13"/>`,
   // a magnifier over a page

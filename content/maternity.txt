@@ -70,6 +70,13 @@ X 17 | Match the menstrual phase with its description | وصّلي المرحل�
 X 15 | Match the organ part with its function | وصّلي الجزء بوظيفته | Ampulla = Site of fertilization | Isthmus of the tube = Reservoir for spermatozoa | Corpus luteum = Secretes progesterone | Vagina = Birth canal | Mons pubis = Protects the pelvic bones
 E 20 b | Nursing role during the menstrual cycle | دور الممرضة أثناء الدورة الشهرية | Hygiene: wash hands and clean the perineum from front to back | Change pads properly and take frequent warm baths | Diet: decrease caffeine, sugar and salty food | Eat six small meals and increase fluid intake | Nutritional self-care: vitamins B, B6, E, iron and calcium | Exercise: daily exercise, deep breathing and walking | Heat and massage to relieve pain
 E 13 | Give the functions of the vagina | وظائف المهبل | Passageway for the menstrual flow | Uterine secretions pass through it | Birth canal during labor | Role in sexual intercourse
+D 1 b! | Define: Fertilization | عرّفي الإخصاب | Union of the sperm with the ovum | in the fallopian tube >> من بنك الوزارة، ومش في المحاضرة. رقم الصفحة هنا صفحة البنك.
+D 17 b | Define: Proliferative phase | عرّفي طور التكاثر | A phase of repair and proliferation | controlled by estrogen and lasting about 9 days
+D 8 b! | Define: Gametogenesis | عرّفي تكوين الأمشاج | Formation and release of mature eggs in women | or sperm in men >> من بنك الوزارة، ومش في المحاضرة. رقم الصفحة هنا صفحة البنك.
+C 16 b n3 | The menstrual cycle is controlled by the … – … – … axis. | محور التحكم في الدورة | Hypothalamus / Hypothalamic | Pituitary | Ovarian / Ovary
+C 15 b n1 | The … is the widened lateral area of the fallopian tube where fertilization normally occurs. | الجزء الواسع اللي بيحصل فيه الإخصاب | Ampulla
+C 23 b n4 | Reproductive health rights include: | حقوق الصحة الإنجابية | Freedom from all forms of discrimination / Freedom from discrimination | Life, liberty and security / Life | Marry and found a family / Marry | Education and information / Education | Benefit from scientific progress / Scientific progress | Sexual equality | Health and health care / Health care
+M 17 b | Follicle stimulating hormone (FSH) is responsible for: | FSH مسؤول عن | *Ovum maturation | Release of the ovum | Milk secretion | Uterine contraction >> خروج البويضة من LH.
 
 # 2 | Normal & Abnormal Pregnancy | الحمل الطبيعي ومضاعفاته
 ~ ## مصطلحات
@@ -233,6 +240,41 @@ E 26 b | Positive (sure) signs of pregnancy | علامات الحمل المؤك
 E 43 b | Danger signs during pregnancy | علامات الخطر أثناء الحمل | Persistent vomiting | Severe persistent abdominal pain | Vaginal bleeding | Sudden escape of fluid from the vagina | Marked changes of fetal movements | Severe headache and blurring of vision | Swelling of face, fingers and feet | Fever, dysuria, oliguria or anuria
 E 30 b | Significance of antenatal care | أهمية رعاية الحمل | Reduce maternal and prenatal mortality and morbidity | Improve the physical and mental health of women and children | Ensure the best possible health for woman and fetus | Prepare the woman for labor, lactation and infant care | Detect early and treat complicated conditions
 E 29 b | Functions of the mature placenta | وظائف المشيمة الناضجة | Acts as a temporary endocrine gland | Produces estrogen and progesterone by 10–12 weeks | Maintains the growth of the uterus | Helps to control uterine activity | Responsible for many maternal changes
+D 25 b | Define: Chadwick's sign | عرّفي علامة Chadwick | Bluish discoloration of the cervix, vagina and labia | during pregnancy due to vascular congestion
+D 25 b | Define: Hegar's sign | عرّفي علامة Hegar | Softening of the lower segment of the uterus | felt on bimanual examination between 6 and 12 weeks
+D 25 b | Define: Palmer sign | عرّفي علامة Palmer | Intermittent uterine contraction early in pregnancy | detected by bimanual examination
+D 25 b | Define: Braxton Hicks contractions | عرّفي انقباضات براكستون هيكس | Irregular, mild, painless uterine contractions | that occur throughout pregnancy
+D 25 b | Define: Leucorrhea | عرّفي الإفرازات البيضاء | Colorless, non-infective normal vaginal discharge | due to hormonal changes during pregnancy
+D 25 b | Define: Striae gravidarum | عرّفي علامات التمدد | Fine pinkish white or gray lines | resulting from stretching of the skin during pregnancy
+D 25 b | Define: Chloasma | عرّفي كلف الحمل | Brownish pigmentation of the face during pregnancy | called the mask of pregnancy
+D 26 b | Define: Ballottement | عرّفي Ballottement | Fetal movement | in the amniotic fluid
+D 24 b | Define: Primipara | عرّفي Primipara | A woman who has given birth to a fetus, dead or alive | that reached 20 weeks' gestation
+D 24 b | Define: Nulligravida | عرّفي Nulligravida | A woman who has not given birth | at more than 20 weeks' gestation
+D 25 b | Define: EDC / EDD | يعني إيه EDD | Estimated date of delivery (confinement) | add 7 days to the first day of LMP, then 9 months
+D 54 b | Define: Vesicular (hydatidiform) mole | عرّفي الحمل العنقودي | A gross malformation of the trophoblast | in which the chorionic villi proliferate and become avascular
+D 7 b! | Define: High risk pregnancy | عرّفي الحمل عالي الخطورة | A pregnancy in which the mother or fetus | has a significantly increased chance of death or disability >> من بنك الوزارة، ومش في المحاضرة. رقم الصفحة هنا صفحة البنك.
+C 29 b n2 | Hormones: the anterior pituitary secretes … for milk, and the posterior pituitary secretes … to initiate labor. | هرمون اللبن وهرمون الولادة | Prolactin | Oxytocin
+C 27 b n1 | By 36 weeks the fundus is at the … | مكان قاع الرحم في 36 أسبوع | Xiphoid process / Xiphisternum / Xiphoid
+C 26 b n1 | During pregnancy the uterus increases to … times its non-pregnant size. | الرحم بيكبر كام مرة | 20
+C 63 b n2 | The placenta has a … surface and a … surface. | سطحين المشيمة | Maternal | Fetal
+C 57 b n3 | Types of abruptio placenta are: | أنواع انفصال المشيمة | Revealed | Concealed | Combined / Mixed
+C 55 b n4 | Signs and symptoms of ectopic pregnancy are: | أعراض الحمل خارج الرحم | Short period of amenorrhea / Amenorrhea | Colicky lower abdominal pain / Abdominal pain | Blood-stained vaginal discharge / Vaginal bleeding | Signs of shock / Shock | Dyspareunia
+C 52 b n4 | Signs and symptoms of septic abortion are: | أعراض الإجهاض المتعفن | Tender painful uterus | Offensive vaginal bleeding | High temperature / Fever | Rapid pulse | Unstable blood pressure | Shock
+C 5 b! n4 | Complications of gestational diabetes on the mother are: | مضاعفات سكر الحمل على الأم | Hydramnios / Polyhydramnios | Preeclampsia | Nephropathy | Retinopathy | Hyperglycemia / Ketoacidosis | Abortion | Infection / Urinary tract infection | Obstructed labor >> من بنك الوزارة، ومش في المحاضرة. رقم الصفحة هنا صفحة البنك.
+C 38 b! n4 | Complications of gestational diabetes on the fetus are: | مضاعفات سكر الحمل على الجنين | Congenital anomalies | Macrosomia | IUGR | IUFD | Hypoglycemia | Prematurity | Respiratory distress syndrome | Polycythemia | Hyperbilirubinemia >> من بنك الوزارة، ومش في المحاضرة. رقم الصفحة هنا صفحة البنك.
+C 38 b! n1 | Excessive number of red blood cells in the newborn is called … | زيادة كرات الدم الحمرا | Polycythemia >> من بنك الوزارة، ومش في المحاضرة. رقم الصفحة هنا صفحة البنك.
+C 26 b n1 | Increased salivation during pregnancy is called … | زيادة اللعاب | Ptyalism
+E 52 b | Nursing management of septic abortion | التمريض في الإجهاض المتعفن | Complete bed rest in Fowler's position and isolation | Monitor vital signs and fluid chart | Fluid infusion to maintain urine flow | Bacteriological tests to identify the organism | Administer medications | Collect and burn soiled pads
+E 34 b! | Nursing management of gestational diabetes | التمريض في سكر الحمل | Explain and teach the woman what changes to expect | Strict blood glucose control and monitoring | Divided meals with a bedtime snack of protein and complex carbohydrates | Non-stress test and weekly fasting glucose assessment | Insulin if needed to maintain normal glucose | Evaluate fetal status and gestational age by ultrasound >> من بنك الوزارة، ومش في المحاضرة. رقم الصفحة هنا صفحة البنك.
+E 57 b | Types of abruptio placenta | أنواع انفصال المشيمة | Revealed: almost all the blood is expelled through the cervix | Concealed: almost all the blood is retained in the uterus | Combined: some is retained and some expelled
+T 25 b | Leucorrhea is a normal vaginal discharge during pregnancy. | الإفرازات البيضاء طبيعية في الحمل | T
+T 28 b | White blood cell count increases and red blood cell count decreases during pregnancy. | كرات الدم البيضا بتزيد والحمرا بتقل | T
+T 34 b | The approximate total weight gain during pregnancy is 12 kg. | زيادة الوزن حوالي 12 كيلو | T
+T 44 b | Gestational hypertension occurs without proteinuria. | ضغط الحمل من غير زلال | T
+T 57 b | Lax abdomen is a sign of concealed abruptio placenta. | البطن المرتخية علامة للانفصال المخفي | F >> الرحم بيبقى Tender ومشدود.
+M 25 b | Intermittent uterine contraction detected early by bimanual examination is: | انقباض متقطع بدري بالفحص | Hegar's sign | *Palmer sign | Goodell's sign | Braxton Hicks
+M 25 b | Softening of the lower uterine segment is: | تليّن الجزء السفلي | *Hegar's sign | Chadwick's sign | Palmer sign | Linea nigra
+M 30 b! | At 15 weeks of pregnancy, the antenatal visit should be: | ميعاد الزيارة في الأسبوع 15 | Every 3 months | *Every month | Every 2 months | Every week >> قبل الأسبوع 28 كل 4 أسابيع.
 
 # 3 | Childbirth & Birth Complications | الولادة ومضاعفاتها
 ~ ## مصطلحات مهمة
@@ -372,6 +414,28 @@ E 59 b | Abnormal fetal presentations | المجيئات غير الطبيعية
 E 66 b | Duncan method in placental separation | طريقة دنكان | Occurs in 3% of cases | The edges of the placenta separate first | More liability for bleeding | Retention of membranes
 E 74 b | Causes of ruptured uterus | أسباب انفجار الرحم | Over distension of uterus | Hypertonic contraction | Obstructed labor | Grand multipara | Abdominal trauma | Trauma with obstetric instruments
 E 78 | Nursing management of cord prolapse | رعاية سقوط الحبل السري | Knee-chest or Trendelenburg position with hips elevated | Assess the cord for pulsation | Elevate the presenting part with a sterile gloved hand | Wrap the cord with gauze soaked in warm sterile saline | Frequently evaluate FHR | Prepare for CS and support the woman
+D 58 b | Define: Multipara (labor terminology) | عرّفي Multipara | A woman who has delivered | several times before
+D 58 b | Define: Immature labor | عرّفي Immature labor | Termination of pregnancy between 20 and 28 weeks | fetal weight 500–1000 gm
+D 58 b | Define: Post maturity | عرّفي Post maturity | Prolongation of pregnancy | 2 weeks or more over the EDD
+D 59 b | Define: Position | عرّفي Position | Relationship of a certain point on the presenting part | to the back of the mother
+D 59 b | Define: Crowning | عرّفي Crowning | Distention of the vulva by the largest diameter of the fetal skull | which does not return after the contraction
+D 60 b | Define: Station | عرّفي Station | Relationship between the presenting part | and the line between the ischial spines of the maternal pelvis
+C 59 b n4 | Types of fetal disposition: | وضعية الجنين | Presentation | Lie | Attitude | Position
+C 62 b n3 | The true pelvis is composed of: | مكونات الحوض الحقيقي | Inlet | Cavity | Outlet
+C 63 b n1 | The length of the umbilical cord is about … cm. | طول الحبل السري | 50
+C 61 b n1 | A surgical incision of the perineum during the second stage of labor is … | شق العجان | Episiotomy
+C 65 b n4 | Comfort (non-pharmacological pain relief) measures during the first stage of labor: | تخفيف الألم من غير دوا | Hydrotherapy | Acupressure / Acupuncture | Attention focusing and imagery / Imagery | Breathing techniques | Homeopathy | Massage / Effleurage | Position changes / Ambulation | Continuous labor support
+C 71 b n4 | Newborn identification is done by: | تعريف المولود | ID bands | Footprints | Mother's fingerprint / Fingerprint | Sex of the infant / Mother's name
+C 66 b n2 | Placental separation methods are … and … | طرق انفصال المشيمة | Schultze / Shultze | Duncan / Duncan's
+M 66 b | The most common method of placental separation, with less bleeding, is: | أشهر طريقة وأقل نزيف | *Schultze method | Duncan method | Manual removal | Crede method
+M 58 b | Normal labor is called: | الولادة الطبيعية اسمها | *Eutocia | Dystocia | Apnea | Euphoria
+M 60 b | The relationship of the presenting part to the ischial spines is: | علاقة الجزء المتقدم بالـ spines | Position | Attitude | *Station | Effacement
+T 71 b | The Apgar score includes heart rate, respiration, color, muscle tone and reflexes. | مكونات APGAR | T
+T 71 b | The umbilical cord is cut between clamps after birth, and the newborn is kept warm. | قص الحبل السري وتدفئة المولود | T
+T 72 b! | During the second stage of labor, pushing on the uterus helps the woman deliver. | الضغط على الرحم بيساعد على الولادة | F >> ملف البنك معلّمها T، لكن المحاضرة: الضغط فوق العانة مش على قاع الرحم، والمساعدة بالـ bearing down (صفحة 76).
+E 63 b | Parts of the placenta and umbilical cord | المشيمة والحبل السري | Placenta is round and flat, about 20 cm in diameter | It has 15–20 lobes | Maternal surface is dark red | Fetal surface is white and shiny | Cord carries two arteries and one vein | Cord is about 50 cm long
+E 71 b | Nursing role for receiving the baby | استقبال المولود | Warmth: dry the newborn and place under radiant heat | Care of respiration: suction and Apgar score | Care of the umbilical cord stump | Care of the eyes | Newborn identification
+E 65 b | Nursing care during the first stage of labor | التمريض في المرحلة الأولى | Assessment at admission: history, examination and investigations | Comfort measures | Voiding and perineal care | Hygiene | Nutrition and fluid intake | Pain relief measures | Observation of progress with the partograph
 
 # 4 | Normal & Abnormal Postpartum | ما بعد الولادة
 ~ ## النفاس (Puerperium)
@@ -442,6 +506,19 @@ E 92 b | Nursing management of puerperal sepsis during intrapartum care | الو
 E 92 b | Nursing intervention of puerperal sepsis | التدخل التمريضي في حمى النفاس | Vital signs every 2–4 hours | Blood sample for culture, CBC and glucose | Urine analysis | Evaluate pain and lochia | IV antibiotics, fluids and analgesics | Prepare for ultrasonography | Meticulous hand washing | Isolation, reassurance and support
 E 83 b | Nursing care of the mother in the postpartum period | رعاية الأم بعد الولادة | Observation: vital signs, uterus, breast, perineum, lochia, urine, legs | Rest and sleep | Diet high in protein and calories with fluids | Hygiene: vulva, perineum and breast care | Breast-feeding | Proper positioning | Early ambulation | Bladder and bowel function | Postnatal exercise and health education
 E 85 b | Advantages of breast-feeding for the mother | فوايد الرضاعة للأم | Oxytocin release aids uterine involution | Strong mother-infant relationship | Convenient, always available | Cost effective | Less incidence of breast cancer | Natural contraception
+D 79 b | Define: Involution of the uterus | عرّفي انقباض الرحم بعد الولادة | Changes the uterus undergoes after childbirth | to return to nearly pre-pregnancy size and condition
+C 79 b n2 | Involution of the uterus occurs by two processes: | العمليتين | Autolysis / Self digestion | Ischemia
+C 79 b n2 | Endometrial regeneration is completed by about … weeks, except the placental site which needs … weeks. | ترميم بطانة الرحم | 3 | 6
+C 85 b n4 | Advantages of breast-feeding for the baby: | فوايد الرضاعة للطفل | Prevents infections / Immunity | Provides nutritional needs / Nutrition | Easily digested | Better calcium absorption / Calcium | Least allergenic / Less allergy | Develops facial muscles, jaw and teeth | Natural laxative effect / Laxative | Less obesity
+C 83 b n4 | Danger signs during the postpartum period for the baby: | علامات الخطر على المولود | Fever / Low body temperature | Fast breathing | Severe diarrhea or constipation / Diarrhea | Colic | Repeated projectile vomiting / Repeated vomiting | Bleeding or offensive odor from the cord / Cord infection
+C 90 b n3 | Signs and symptoms of secondary postpartum hemorrhage: | أعراض النزيف الثانوي | Tachycardia / Low grade fever | Subinvolution of uterus / Subinvolution | Heavy fresh offensive lochia / Heavy lochia
+C 85 b n1 | The … position prevents retroversion flexion (RVF) of the uterus after labor. | وضع بيمنع ميلان الرحم | Knee-chest / Knee chest
+M 85 b | The position used to help involution and drainage of lochia is: | وضع بيساعد الرحم والنفاس | Supine | *Prone | Semi-sitting | Trendelenburg
+T 85 b | Supine and semi-sitting positions should be avoided in the puerperium. | تجنبي النوم على الضهر | T
+T 80 b | Lochia is alkaline in reaction. | النفاس قلوي | T
+T 80 b | The color of lochia changes from red to white by the end of the puerperium. | لون النفاس بيتغير من أحمر لأبيض | T >> ملف البنك معلّمها F، والمحاضرة: rubra ثم serosa ثم alba.
+E 73 b | Nursing care of the woman in the fourth stage of labor | التمريض في المرحلة الرابعة | Vital signs every 15 minutes in the first hour | Assess uterus firmness and fundal level | Assess lochia amount, color and odor | Observe perineum for hematoma (REEDA) | Comfort position and perineal hygiene | Pain relief: ice packs and analgesia | Warmth, voiding and psychological support | Promote early family attachment
+E 83 b | Danger signs during the postpartum period for mother and baby | علامات الخطر بعد الولادة | Mother: excessive bleeding and foul discharge | Mother: fever and severe abdominal pain | Mother: swelling, severe headache or blurred vision | Mother: painful engorged breasts or cracked nipples | Baby: fever or low temperature and fast breathing | Baby: diarrhea, colic or projectile vomiting | Baby: bleeding or odor from the cord
 
 # 5 | Family Planning | تنظيم الأسرة
 ~ ## الأنواع
@@ -484,3 +561,15 @@ E 94 b | Advantages of oral contraceptives | مميزات حبوب منع الح
 E 98 b | Who should not use the IUD | مين ممنوع من اللولب | Pelvic inflammatory disease or STDs | Very heavy menstruation or abnormal bleeding with anemia | Possible pregnancy | History of tubal pregnancy | Cervical or uterine cancer
 E 98 b | Disadvantages (side effects) of IUD | عيوب اللولب | Insertion and removal require trained personnel | Insertion is sometimes painful | Irregular or heavy bleeding and anemia | Occasionally severe abdominal cramping
 E 96 b | Disadvantages of the progestin-only pill | عيوب Minipill | Higher pregnancy rate than combined OCS | Menstrual irregularity | Vaginal spotting | High rate of ectopic pregnancy
+D 99 b | Define: Tubal ligation | عرّفي ربط الأنابيب | A permanent method of contraception in which the fallopian tubes are closed | so the ovum cannot meet the sperm
+C 94 b n4 | Benefits of family planning for children: | فوايد تنظيم الأسرة للأطفال | Decreased child mortality | Improved intellectual development / Intellectual development | Prevent genetic diseases | Prevent communicable diseases | Improved nutritional status / Nutrition | Better education opportunities / Education
+C 94 b n3 | Benefits of family planning for the family: | فوايدها للأسرة | Improved financial status / Financial status | Better education for children / Education | Better work opportunities / Work opportunities | Improved nutrition and quality of life / Quality of life
+C 94 b n3 | Benefits of family planning for the community: | فوايدها للمجتمع | Less drain on resources / Resources | Socioeconomic development | Fighting HIV/AIDS / HIV | Protecting the environment / Environment
+C 95 b n4 | Who should not use combined oral contraceptives? | مين ممنوع من الحبوب المركبة | Women over 35 | Smokers | History of heart attack or stroke / Heart disease | Blood clots | Cancer of breast or uterus / Cancer | Liver tumor or impaired liver function / Liver disease
+C 101 b n3 | Contraindications of vasectomy: | موانع قطع القناة | Diabetic patient / Diabetes | Anemic patient / Anemia | Skin infection
+M 99 b | An advantage of the condom is that it: | ميزة الواقي | *Protects against sexually transmitted diseases | Is permanent | Regulates the menstrual cycle | Needs a doctor
+T 99 b! | Barrier methods increase sexual enjoyment. | وسائل الحاجز بتزود المتعة | F
+T 99 b | Spermicidal products are used 5–10 minutes before each act of intercourse. | قاتل الحيوانات المنوية قبلها بـ 5-10 دقايق | T
+T 100 b | After vasectomy, sperm cannot move out of the testes. | بعد العملية الحيوانات المنوية مبتخرجش | T
+E 95 b | Disadvantages of combined oral contraceptives | عيوب الحبوب المركبة | Failure increases if not taken regularly | Minor side effects: breast tenderness, nausea, headache, spotting | Blood clots, heart attack and stroke | High blood pressure | Gall bladder disease | May decrease breast milk
+E 100 b | Advantages and disadvantages of vasectomy | مزايا وعيوب قطع القناة | Very effective and permanent | Quick single procedure | No apparent long-term health risks | Short-term pain, swelling and bruising | Uncommon bleeding, infection or clots in the scrotum | Needs a trained provider
