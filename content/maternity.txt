@@ -1,0 +1,486 @@
+@ maternity | نساء | Maternity & Gynecological Nursing | Sciatica and Obstetrics Nursing.pdf
+
+# 1 | Reproductive Biology | الجهاز التناسلي والدورة الشهرية
+~ ## الأعضاء الخارجية (External genitalia)
+~ Mons pubis، Labia majora، Labia minora، Clitoris، Vestibule، Perineum.
+~ Bartholin's glands على جانبي فتحة المهبل (مش فتحة البول)، وبتفرز مخاط قلوي. اللي جنب فتحة البول هي Skene's.
+~ ## الأعضاء الداخلية (Internal genitalia)
+~ Vagina، Cervix، Uterus، Fallopian tubes، Ovaries.
+~ الرحم 3 طبقات: Endometrium وMyometrium وPerimetrium، ووزنه حوالي 60 جم.
+~ قناة فالوب 4 أجزاء: Interstitial، Isthmus (الأضيق)، Ampulla (مكان الإخصاب)، Infundibulum.
+~ المبيض بيفرز Estrogen وProgesterone. أما FSH وLH فمن الغدة النخامية (Pituitary).
+~ ## الدورة الشهرية (كل 25 إلى 32 يوم)
+~ Menstrual: من 4 إلى 5 أيام. Proliferative: 9 أيام، إصلاح وبناء تحت تأثير Estrogen. Secretory: تبدأ بالتبويض وتنتهي بالحيض. Ischemic: نقص الهرمونات وانقباض الشرايين.
+~ دورة المبيض: Follicular ثم Ovulatory (حوالي يوم 14) ثم Luteal.
+~ ## دور الممرضة
+~ النظافة من الأمام للخلف، تقليل الكافيين والملح والسكر، 6 وجبات صغيرة، سوائل أكتر، رياضة، تدفئة ومساج.
+D 16 b | Define: Menstrual cycle | عرّفي الدورة الشهرية | Cyclic changes in the endometrium | caused by estrogen and progesterone
+D 22 b | Define: Reproductive health | عرّفي الصحة الإنجابية | A status of complete physical, mental and social wellbeing | not merely the absence of disease or disability | in all matters relating to the reproductive system and its function and processes
+D 16 b | Define: Menarche | عرّفي بداية الحيض | The onset of menstruation | signals the bodily changes that transform a female body
+D 19 b | Define: Ovulation | عرّفي التبويض | Outward expulsion of a mature ovum from a ruptured Graafian follicle | occurs about the 14th day of the menstrual cycle
+C 17 b n4 | The four phases of the menstrual cycle are: | مراحل الدورة الشهرية الأربعة | Menstrual | Proliferative | Secretory | Ischemic
+C 19 b n3 | The phases of the ovarian cycle are: | مراحل دورة المبيض | Follicular | Ovulatory | Luteal
+C 27 b n2 | Estrogen and progesterone are secreted by the (1)…, then after 10–12 weeks of pregnancy by the (2)… | هرمونات الحمل بتتفرز من إيه في الأول وبعدين من إيه | Ovary / Ovaries / Corpus luteum | Placenta
+C 12 b n4 | Internal genitalia of the female include: | الأعضاء التناسلية الداخلية | Vagina | Cervix | Uterus | Fallopian tubes / Fallopian tube / Tubes | Ovaries / Ovary
+C 10 b n4 | External genitalia of the female include: | الأعضاء التناسلية الخارجية | Mons pubis | Labia majora | Labia minora | Clitoris | Vestibule | Perineum
+C 22 b n4 | Basic elements of reproductive health include: | العناصر الأساسية للصحة الإنجابية | Employment of women | Woman's nutrition / Nutrition | Care of adolescent | Safe sexual behavior | Safe motherhood | Family planning services / Family planning | Elimination of unsafe abortion | Prevention of unwanted pregnancy | Prevention and management of infertility | Male involvement | Prevention and treatment of malignancies / Malignancies
+C 22 b n4 | Women's reproductive health needs are: | احتياجات المرأة في الصحة الإنجابية | Prevention and management of infertility / Infertility | Fertility by choice not by chance | Pre-conceptional care | Keeping labour normal | Pregnancy, child birth and postnatal care / Postnatal care | Sexuality | Protection against sexually transmitted infections | Menopausal and postmenopausal care / Menopausal care
+C 18 b n2 | If fertilization doesn't occur, there is no (1)… and the (2)… degenerates. | لو محصلش إخصاب، مفيش إيه، وإيه اللي بيضمر | HCG | Corpus luteum
+C 14 n3 | The three layers of the uterus are: | طبقات الرحم الثلاثة | Endometrium | Myometrium | Perimetrium
+C 15 n4 | The four parts of the fallopian tube are: | أجزاء قناة فالوب | Interstitial | Isthmus | Ampulla | Infundibulum
+M 13 b | The female internal reproductive organs include: | الأعضاء التناسلية الداخلية تشمل | Ovaries, fallopian tubes, clitoris | Ovaries, vestibule, Bartholin's glands | Fallopian tubes, ovaries, vagina & labia majora | *Fallopian tubes, uterus, vagina, and ovaries
+M 15 b | The parts of the fallopian tube include all of the following except: | أجزاء قناة فالوب ما عدا | Ampulla | *Endometrium | Isthmus | Interstitial part >> Endometrium هي الطبقة الداخلية للرحم.
+M 15 b | The functions of the ovaries include secretion of: | المبيض بيفرز | *Estrogen and progesterone hormones | LH hormone | Follicle stimulating hormone (FSH) | Prolactin hormone >> FSH وLH وProlactin من الغدة النخامية.
+M 17 b | Repair of the endometrium takes place for 9 days after menstruation; this phase is called: | مرحلة إصلاح بطانة الرحم لمدة 9 أيام | Secretory phase | *Proliferative phase | Menstrual phase
+M 15 b | Fertilization of a mature ovum occurs in: | الإخصاب بيحصل في | Uterus | Ovary | *Ampulla of the fallopian tube | Wall of the myometrium
+M 16 b | The menstrual cycle usually occurs every: | الدورة بتحصل كل | 20 to 25 days | *25 to 32 days | 35 to 40 days
+M 19 b | The ovarian cycle includes all the following except: | دورة المبيض تشمل ما عدا | Follicular phase | *Ischemic phase | Ovulatory phase | Luteal phase >> Ischemic من مراحل الدورة الشهرية (بطانة الرحم).
+M 17 b | The menstrual cycle includes the following phases except: | الدورة الشهرية تشمل ما عدا | *Luteal phase | Menstrual phase | Secretory phase | Ischemic phase >> Luteal من دورة المبيض.
+M 13 b | Functions of the vagina include: | وظائف المهبل | Birth canal during labor | Passageway for the menstrual flow | *A & B | Pathway for the ovum to the uterus
+M 19 b | Ovulation occurs: | التبويض بيحصل | At the beginning of the menstrual cycle | *At the middle of the menstrual cycle | At the end of the menstrual cycle | None of the above
+M 18 b | If fertilization doesn't occur: | لو محصلش إخصاب | Corpus luteum degenerates | Menstruation occurs | Estrogen & progesterone levels fall | *All the above
+M 14 b | Divisions of the uterus include all the following except: | أقسام الرحم ما عدا | The corpus or body | *Ampulla | The fundus | The cavity
+M 22 b! | Women's reproductive health needs include all the following except: | احتياجات المرأة الإنجابية ما عدا | Keeping labor normal | Pregnancy, child birth & postnatal care | *Protection against prostatic hypertrophy >> دي مشكلة عند الرجل. المحاضرة ذكرتها في آخر القايمة كـ "another concern"، فراجعيها.
+M 10 b | The external female genitalia are the following except: | الأعضاء الخارجية ما عدا | Mons pubis | *Uterus | Labia majora | Labia minora
+M 19 b | The hormones produced by the Graafian follicle and the corpus luteum are: | هرمونات حويصلة جراف والجسم الأصفر | FSH and estrogen | FSH and LH | Progesterone and gonadotrophin | *Estrogen and progesterone
+M 14 b | The middle portion of the uterus is called: | الجزء الأوسط من الرحم | Fundus | *Body | Cervix | All of the above
+M 14 | The normal weight of the non-pregnant uterus is about: | وزن الرحم من غير حمل | 20 gm | *60 gm | 250 gm | 1000 gm
+M 15 | The narrowest portion of the fallopian tube is the: | أضيق جزء في قناة فالوب | Ampulla | Infundibulum | *Isthmus | Fimbria
+M 16 | Which hormone stimulates the release of the mature ovum? | الهرمون اللي بيحفز خروج البويضة | FSH | *LH | HCG | Prolactin
+M 20 | To reduce fluid retention during menstruation, the woman should decrease: | لتقليل احتباس السوائل أثناء الدورة نقلل | Fluid intake | *Salty food | Iron | Exercise
+M 12 | The gland that opens on either side of the vaginal orifice is: | الغدة على جانبي فتحة المهبل | Skene's gland | *Bartholin's gland | Sebaceous gland | Thyroid gland
+T 19 b | FSH & LH produce cyclic changes in ovaries. | FSH وLH بيعملوا تغيرات دورية في المبيض | T
+T 13 b | The vagina connects the cervix to the external genitals. | المهبل بيوصل عنق الرحم بالأعضاء الخارجية | T
+T 17 b | The menstrual cycle contains the luteal phase. | الدورة الشهرية فيها Luteal phase | F >> Luteal من دورة المبيض.
+T 14 b | The uterus is composed of three layers. | الرحم 3 طبقات | T
+T 17 b | The proliferative phase is a phase of repair and proliferation. | مرحلة إصلاح وتكاثر | T
+T 19 b | Ovulation occurs about the end of the cycle. | التبويض في آخر الدورة | F >> في منتصف الدورة، حوالي يوم 14.
+T 19 b | Ovulation is expulsion of a mature ovum. | التبويض هو خروج بويضة ناضجة | T
+T 17 b | The proliferative phase is controlled by estrogen secreted by follicles. | بيتحكم فيها الإستروجين | T
+T 12 b | Bartholin's glands are located on either side of the urethral meatus. | غدد بارثولين جنب فتحة البول | F >> على جانبي فتحة المهبل.
+T 15 b | The infundibulum is the site of fertilization. | الإخصاب في Infundibulum | F >> في Ampulla.
+T 23 b | From reproductive health rights: the right to life, liberty and security. | من حقوق الصحة الإنجابية الحق في الحياة والحرية والأمان | T
+T 13 b | The vagina is a passageway for the menstrual flow. | المهبل ممر لدم الحيض | T
+T 15 b | The isthmus is the widest portion of the fallopian tube. | Isthmus أوسع جزء | F >> هو الأضيق.
+T 12 b | The perineum is the muscle and tissue located between the vaginal opening and anal canal. | العجان بين فتحة المهبل والشرج | T
+T 18 b | The secretory phase begins with menstruation and ends with ovulation. | Secretory تبدأ بالحيض وتنتهي بالتبويض | F >> العكس: تبدأ بالتبويض وتنتهي بالحيض.
+T 20 | Washing the perineum should always be done from back to front. | الغسل من الخلف للأمام | F >> من الأمام للخلف.
+T 15 | A woman releases about 400 to 500 fully matured eggs during her lifetime. | بتخرج 400 إلى 500 بويضة ناضجة طول عمرها | T
+X 17 | Match the menstrual phase with its description | وصّلي المرحلة بوصفها | Menstrual phase = Functional layer is sloughed off, lasts 4–5 days | Proliferative phase = Repair, lasts 9 days | Secretory phase = Begins with ovulation and ends with menstruation | Ischemic phase = Spiral arteries become constricted
+X 15 | Match the organ part with its function | وصّلي الجزء بوظيفته | Ampulla = Site of fertilization | Isthmus of the tube = Reservoir for spermatozoa | Corpus luteum = Secretes progesterone | Vagina = Birth canal | Mons pubis = Protects the pelvic bones
+E 20 b | Nursing role during the menstrual cycle | دور الممرضة أثناء الدورة الشهرية | Hygiene: wash hands and clean the perineum from front to back | Change pads properly and take frequent warm baths | Diet: decrease caffeine, sugar and salty food | Eat six small meals and increase fluid intake | Nutritional self-care: vitamins B, B6, E, iron and calcium | Exercise: daily exercise, deep breathing and walking | Heat and massage to relieve pain
+E 13 | Give the functions of the vagina | وظائف المهبل | Passageway for the menstrual flow | Uterine secretions pass through it | Birth canal during labor | Role in sexual intercourse
+
+# 2 | Normal & Abnormal Pregnancy | الحمل الطبيعي ومضاعفاته
+~ ## مصطلحات
+~ Primigravida: حامل لأول مرة. Multigravida: حامل للمرة التانية أو أكتر. Stillbirth: جنين مولود ميت بعد 20 أسبوع.
+~ موعد الولادة (Nagele): أول يوم في آخر دورة + 7 أيام + 9 شهور.
+~ Goodell: ليونة عنق الرحم. Hegar: ليونة الجزء السفلي من الرحم. Chadwick: لون أزرق. Palmer: انقباضات متقطعة.
+~ ## علامات الحمل المؤكدة (Positive)
+~ رؤية الكيس بالسونار، سماع النبض، الإحساس بحركة الجنين (الفاحص)، جس أجزاء الجنين.
+~ ## المتابعة (Antenatal care)
+~ قبل 28 أسبوع: كل 4 أسابيع. من 28 إلى 36: كل أسبوعين. بعد كده: كل أسبوع.
+~ زيادة الوزن: 1 إلى 2 كجم، ثم 6 إلى 7، ثم 3 إلى 4. الإجمالي حوالي 12 كجم.
+~ مستوى الرحم: 12 أسبوع فوق العانة، 24 عند السرة، 36 عند Xiphoid.
+~ حركة الجنين: 10 حركات على الأقل في 12 ساعة. النبض 120 إلى 160.
+~ ## الضغط
+~ Mild: أقل من 160/110 وProteinuria 1+. Severe: 160/110 أو أكتر مع +2 أو +3 أو Oliguria أو صداع أو Pulmonary edema.
+~ Eclampsia: Premonitory ثم Tonic ثم Clonic ثم Coma. الوقاية والعلاج Magnesium sulfate.
+~ HELLP: Hemolysis، Elevated Liver enzymes، Low Platelets.
+~ ## النزيف
+~ مبكر (قبل 20 أسبوع): Abortion، Vesicular mole، Ectopic. متأخر (بعد 28): Placenta previa، Abruptio placenta، Vasa previa.
+~ عنق الرحم في الإجهاض: Threatened مقفول، Inevitable مفتوح، Incomplete مقفول جزئيًا، Complete مقفول.
+~ Placenta previa: نزيف أحمر فاتح بدون ألم، والرحم طري. Abruptio: نزيف غامق مع ألم، والرحم مؤلم. ممنوع الفحص المهبلي في previa.
+D 24 b | Define: Primigravida | عرّفي البكرية | A woman pregnant for the first time
+D 24 b | Define: Multipara | عرّفي متعددة الولادة | A woman who has given birth two or more times | at more than 20 weeks' gestation
+D 24 b | Define: Antenatal care | عرّفي رعاية الحمل | Comprehensive health supervision of a pregnant woman before delivery | from the time conception is confirmed until the beginning of labor
+D 24 b | Define: Stillbirth | عرّفي وفاة الجنين قبل الولادة | A fetus born dead | after 20 weeks' gestation
+D 25 b | Define: Linea nigra | عرّفي الخط الأسود | A dark line from the umbilicus to the symphysis pubis | hormone-induced pigmentation in later months of pregnancy
+D 25 b | Define: Quickening | عرّفي أول إحساس بالحركة | The first time the mother feels fetal movements | PG: 18th–20th week, MG: 16th–18th week
+D 25 b | Define: Goodell's sign | عرّفي علامة جودل | Softening of the cervix, uterus and vagina during pregnancy
+D 25 b | Define: Amenorrhea | عرّفي انقطاع الدورة | Absence of menstruation
+D 44 b | Define: Preeclampsia | عرّفي تسمم الحمل | High blood pressure and protein in the urine | after the 20th week of pregnancy, and can occur in the days following birth
+D 47 b | Define: Eclampsia | عرّفي الإكلامبسيا | A life-threatening complication of pregnancy | high blood pressure and protein in the urine | with seizures or coma
+D 50 b | Define: Abortion | عرّفي الإجهاض | Termination of pregnancy before 24 weeks | or products of conception weighing below 500 grams
+D 52 b | Define: Missed abortion | عرّفي الإجهاض المنسي | The fetus is dead and retained inside the uterus
+D 55 b | Define: Ectopic pregnancy | عرّفي الحمل خارج الرحم | Pregnancy occurring outside the normal uterine cavity | 99% of cases in the uterine tube
+D 56 b | Define: Bleeding late in pregnancy (antepartum hemorrhage) | عرّفي نزيف أواخر الحمل | Bleeding from the genital tract | between the 28th week of pregnancy and the onset of labor
+D 56 b | Define: Placenta previa | عرّفي المشيمة المتقدمة | Abnormally situated placenta | in the lower uterine segment
+D 57 b | Define: Abruptio placenta | عرّفي الانفصال المبكر للمشيمة | Premature separation | of a normally situated placenta
+C 26 b n4 | Positive (sure) signs of pregnancy are: | علامات الحمل المؤكدة | Visualization of fetal sac by ultrasound / Ultrasound | Hearing FHS / Fetal heart sound | Felt fetal movement / Fetal movement | Palpate fetal parts / Fetal parts
+C 26 b n4 | Signs of early pregnancy (presumptive signs) are: | علامات الحمل المبكرة | Amenorrhea | Nausea and vomiting / Nausea | Fatigue | Urinary frequency | Breast and skin changes / Breast changes | Quickening
+C 44 b n4 | Risk factors of preeclampsia include: | عوامل خطر تسمم الحمل | Chronic hypertension | Chronic nephritis | Past history | Family history | Obesity | Diabetes mellitus / Diabetes | Nulliparity | Teenage pregnancy | Multiple pregnancies / Multiple pregnancy | Smoking | Stress | Polyhydramnios
+C 45 b n4 | Severe preeclampsia is characterized by: | علامات تسمم الحمل الشديد | BP 160/110 or more / 160/110 | Proteinuria +2 or +3 / Proteinuria | High serum creatinine / Creatinine | Persistent headache / Headache | Visual disturbance | Epigastric pain | Oliguria or anuria / Oliguria | Pulmonary edema
+C 47 b n4 | Stages of eclampsia are: | مراحل الإكلامبسيا | Premonitory | Tonic | Clonic | Coma
+C 46 b n4 | In mild preeclampsia, the nurse should instruct the woman about: | تعليمات الممرضة في الحالة البسيطة | Bed rest / Decrease activities | Left lateral position | Remain quiet and calm | Weigh daily | Fetal kick counts / Fetal movement | Check urine for protein | Frequent doctor visits | Increase protein intake | Caffeine avoidance | Eat less salt | Drink plenty of water / Drink water
+C 50 b n3 | Causes of bleeding in early pregnancy are: | أسباب نزيف أول الحمل | Abortion | Vesicular mole | Ectopic pregnancy | Local lesions
+C 56 b n3 | Classification of bleeding late in pregnancy: | أنواع نزيف أواخر الحمل | Placenta previa | Abruptio placenta | Vasa previa
+C 50 b n4 | Types of abortion include: | أنواع الإجهاض | Spontaneous | Threatened | Missed | Inevitable | Complete | Incomplete | Habitual | Therapeutic | Criminal | Septic
+C 50 b n4 | Maternal causes of abortion are: | أسباب الإجهاض من الأم | Infections / Infection | Chronic nephritis | Drug intake | Rh and ABO incompatibility / Rh incompatibility | Incompetent cervix | Uterine malformation | Uterine fibroid | Trauma | Endocrine disorder / Diabetes mellitus / Hypothyroidism
+C 51 b n4 | Signs and symptoms of threatened abortion are: | علامات الإجهاض المنذر | Mild bright red vaginal bleeding / Mild bleeding / Vaginal bleeding | Abdominal pain | Backache | Cervical os closed / Cervix closed | Membranes intact
+C 51 b n4 | Nursing management of threatened abortion: | رعاية الإجهاض المنذر | Complete bed rest / Bed rest | Avoid heavy work | Avoid enema and constipation / Avoid constipation | No sexual intercourse | Administration of prescribed drugs / Prescribed drugs
+C 52 b n4 | Nursing management of inevitable abortion: | رعاية الإجهاض الحتمي | Hospitalization | Fluid infusion | Blood transfusion | Oxygen mask / Oxygen / O2 | Warmth | Sedative | Dilatation and curettage / D&C | Oxytocin
+C 52 b n4 | Signs and symptoms of missed abortion are: | علامات الإجهاض المنسي | Some signs of pregnancy disappear | Negative pregnancy test | Fundal height does not increase | FHR absent / Absent fetal heart | No fetal movement | Brownish vaginal discharge / Brownish discharge | Breasts may secrete milk
+C 54 b n4 | Complications of hydatidiform (vesicular) mole include: | مضاعفات الحمل العنقودي | Hemorrhage | Shock | Perforation | Uterine sepsis / Infection / Sepsis | Choriocarcinoma
+C 55 b n4 | Causes of ectopic pregnancy include: | أسباب الحمل خارج الرحم | Impaired tubal ciliary action | Impaired tubal contractility | Decreased sperm mobility | Intrauterine contraceptive device / IUD
+C 56 b n4 | Degrees of placenta previa are: | درجات المشيمة المتقدمة | Complete / Centralis | Incomplete / Partialis | Lateralis | Marginalis
+C 56 b n3 | Signs and symptoms of placenta previa are: | علامات المشيمة المتقدمة | Painless bright red vaginal bleeding / Painless bleeding / Bright red bleeding | Soft pain free uterus / Soft uterus | Easy to feel fetus | Easy to hear FHR | Recurrent bleeding
+C 30 b n4 | Elements of antenatal care are: | عناصر رعاية الحمل | Complete history taking / History taking | Physical examination | Laboratory investigation / Investigations | Health education | General examination
+C 30 b n4 | Significance of prenatal care is to: | أهمية متابعة الحمل | Reduce maternal and prenatal mortality and morbidity / Reduce mortality and morbidity | Improve physical and mental health of women and children | Ensure best possible health for woman and fetus | Prepare the woman for labor and lactation / Prepare for labor | Detect early and treat complications / Early detection of complications | Promotion of maternal and fetal well being
+C 43 b n4 | Danger signs during pregnancy are: | علامات الخطر أثناء الحمل | Persistent vomiting | Severe abdominal pain | Vaginal bleeding | Chills or fever / Fever | Marked changes of fetal movements | Severe headache | Swelling of face and fingers / Swelling | Blurring of vision | Sudden escape of fluid from vagina / Escape of fluid | Oliguria or anuria / Oliguria / Anuria | Dysuria / Burning sensation | Vaginal discharge with odor or itching / Vaginal discharge | Sudden enlargement of the abdomen / Enlargement of abdomen | Premature onset of contractions / Premature contractions
+C 29 b n3 | Functions of the mature placenta (as an endocrine gland): | وظائف المشيمة الناضجة | Produces estrogen and progesterone | Maintains growth of the uterus | Helps control uterine activity | Responsible for maternal changes in the body
+C 26 b n2 | By (1)… weeks the uterus can be felt above the symphysis pubis, while at (2)… weeks the fundus is at the umbilical level. | الأسبوع الكام الرحم فوق العانة، والأسبوع الكام عند السرة | 12 | 24
+M 28 b | Which of the following is a normal symptom of pregnancy in the first trimester? | عرض طبيعي في أول 3 شهور | Dyspnea | Fetal movement | Palpation of fetal parts | *Nausea and vomiting
+M 43 b | Danger signs of pregnancy are the following except: | علامات خطر الحمل ما عدا | Persistent abdominal pain | Severe and persistent vomiting | Sudden gush of fluid from vagina | *Severe constipation
+M 43 b | The danger signs during pregnancy are: | علامات الخطر | Persistent vomiting | Severe persistent abdominal pain | Vaginal bleeding | *All of the above
+M 50 b | Bleeding in early pregnancy means bleeding: | نزيف أول الحمل يعني قبل | After 20 weeks | *Before 20 weeks | After 30 weeks | Before 30 weeks
+M 56 b | Classification of bleeding in late pregnancy includes the following except: | نزيف أواخر الحمل ما عدا | Placenta previa | Vasa previa | Abruptio placenta | *Abortion
+M 50 b | One of the following is not a cause of bleeding in early pregnancy: | مش سبب لنزيف أول الحمل | Abortion | Ectopic pregnancy | *Abruptio placenta | Hydatidiform mole
+M 24 b | Primigravida is: | Primigravida هي | A woman who is in her second or subsequent pregnancy | *A woman pregnant for the first time | A woman who has not given birth at more than 20 weeks
+M 56 b | Complete placenta previa is: | المشيمة المتقدمة الكاملة | *Placenta completely covers the internal os even when it is fully dilated | Placenta on LUS but does not reach internal os | Placenta reaches internal os but does not cover it
+M 51 b | In inevitable abortion the cervical os is: | عنق الرحم في الإجهاض الحتمي | *Dilated | Closed | Partly closed
+M 51 b | In threatened abortion the cervical os is: | عنق الرحم في الإجهاض المنذر | Dilated | *Closed | Partly closed
+M 53 b | In incomplete abortion the cervix is: | عنق الرحم في الإجهاض غير الكامل | Closed | Opened | *Partly closed
+M 51 b | Signs and symptoms of inevitable abortion are all the following except: | علامات الإجهاض الحتمي ما عدا | Severe bleeding | Cervix is open | *Pain absent
+M 36 b | The uterus may be higher than expected due to: | الرحم أعلى من المتوقع بسبب | Oligohydramnios | Intrauterine growth retardation | *Multiple pregnancy
+M 26 b | All of the following are positive signs of pregnancy except: | علامات مؤكدة ما عدا | Palpate fetal parts | Hearing FHS | *Amenorrhea | Felt fetal movement
+M 26 b | Positive signs of pregnancy include: | من العلامات المؤكدة | Amenorrhea | Nausea and vomiting | Urinary frequency | *Visualization of fetal sac by ultrasound
+M 30 b | A pregnant woman in the 28th to 36th week should visit the clinic: | من 28 إلى 36 أسبوع الزيارة كل | Every 4 weeks | Every 5 weeks | *Every 2 weeks | Every week
+M 30 b | Before the 28th week of gestation, antenatal visits should take place: | قبل 28 أسبوع الزيارة كل | Every 2 weeks | Every week | Every 3 weeks | *Every 4 weeks
+M 30 b | Elements of antenatal care include: | عناصر رعاية الحمل | Health education | Physical examination | Complete history taking | *All the above
+M 54 b | Complications of vesicular mole include all of the following except: | مضاعفات الحمل العنقودي ما عدا | Hemorrhage | *Cord prolapse | Infection | Choriocarcinoma
+M 37 b | During pregnancy: | أثناء الحمل | *Increase in plasma volume is greater than in the RBCs | Increase in plasma volume is less than in the RBCs | Increase in plasma volume is the same as in the RBCs >> علشان كده بيحصل Hemodilution.
+M 37 b | Physiological anemia in pregnancy is due to: | الأنيميا الفسيولوجية بسبب | Decreased dietary intake | Reduced iron absorption | Decreased RBC production | *Hemodilution due to increased plasma
+M 25 b | A pregnant woman's last menstrual period started on 1-3-2016. The expected date of delivery is: | آخر دورة 1-3-2016، موعد الولادة | 29-12-2016 | 11-10-2016 | *8-12-2016 | 8-1-2017 >> 1 + 7 = 8، وشهر 3 + 9 = 12.
+M 32 b | The expected date of delivery is calculated as follows: | حساب موعد الولادة | First day of LMP + 6 days + 8 months | *First day of LMP + 7 days + 9 months | First day of LMP + 8 days + 9 months
+M 26 b | The pregnant uterus reaches the umbilical level at: | الرحم عند السرة في الأسبوع | 12 weeks | 18 weeks | *24 weeks | 30 weeks
+M 26 b | The weight of the non-gravid uterus ranges from: | وزن الرحم من غير حمل | 900–1000 gm | *50–60 gm | 20–30 gm | 80–90 gm
+M 45 b | In mild preeclampsia the blood pressure is: | الضغط في الحالة البسيطة | More than 160/110 | Less than 120/80 | *Not reaching 160/110
+M 45 b | In severe preeclampsia the blood pressure is: | الضغط في الحالة الشديدة | *160/110 or more | Less than 120/80 | Not reaching 160/110 | From 80 to 120
+M 45 b | Severe preeclampsia is characterized by: | الحالة الشديدة تتميز بـ | BP ≥ 160/110 mmHg | Proteinuria +2 or +3 dipstick | Oliguria or anuria | *All the above
+M 45 b | Mild preeclampsia is characterized by all the following except: | الحالة البسيطة ما عدا | Proteinuria 1+ | Hypertension not reaching 160/110 | *Oliguria or anuria
+M 46 b | In mild preeclampsia the nurse should instruct the woman about: | تعليمات الحالة البسيطة | Decrease activities and promote bed rest | Check urine for protein | Lie in left lateral position | *All the above
+M 47 b | The clonic stage of eclampsia includes all the following except: | مرحلة Clonic ما عدا | Convulsions | Tongue may be bitten | *Eye rolled up | Face is congested >> Eye rolled up في Premonitory stage.
+M 29 b | The placenta is completely formed and functioning from: | المشيمة بتكتمل وتشتغل من | 7 weeks after fertilization | *10–12 weeks after fertilization | 15–17 weeks after fertilization
+M 29 b | The main source of estrogen and progesterone after 3 months of pregnancy is: | مصدر الهرمونات بعد 3 شهور | Hypothalamus | Pituitary gland | *Placenta | Ovary
+M 26 b | Quickening occurs in primigravida: | حركة الجنين عند البكرية | Between the 16th and 18th week | Between the 20th and 25th week | *Between the 18th and 20th week | After the 25th week
+M 37 b | Pelvic palpation is done to determine: | جس الحوض لمعرفة | Fetal position & presentation | Disproportion between head & pelvis | Engagement of fetal head | *All the above
+M 39 b | During the 3rd trimester, the pregnant woman gains about: | زيادة الوزن في آخر 3 شهور | 5–6 kg | 1–2 kg | 6–7 kg | *3–4 kg
+M 25 b | Bluish discoloration of the cervix, vagina and labia during pregnancy is: | اللون الأزرق لعنق الرحم والمهبل | Palmer's sign | *Chadwick's sign | Goodell's sign | Hegar's sign
+M 47 | The drug of choice to prevent eclamptic seizures is: | الدواء اللي بيمنع التشنجات | Diazepam only | *Magnesium sulfate | Methotrexate | Oxytocin
+M 45 | HELLP syndrome includes all the following except: | متلازمة HELLP ما عدا | Hemolysis | Elevated liver enzymes | Low platelet count | *Low blood glucose
+M 57 | Dark red bleeding with a tender painful uterus suggests: | نزيف غامق مع رحم مؤلم | Placenta previa | *Abruptio placenta | Threatened abortion | Show
+M 54 | After a vesicular mole, pregnancy should be prevented for: | بعد الحمل العنقودي نمنع الحمل لمدة | 3 months | 6 months | *2 years | 5 years
+M 37 | The normal fetal heart rate is: | نبض الجنين الطبيعي | 80–100 beats/min | 100–120 beats/min | *120–160 beats/min | 160–200 beats/min
+M 53 | The best position for a woman with septic abortion is: | وضع مريضة الإجهاض الملوث | Supine | Trendelenburg | *Fowler's position | Lithotomy
+T 30 b | Before 28 weeks gestation, antenatal visits should take place every 4 weeks. | قبل 28 أسبوع الزيارة كل 4 أسابيع | T
+T 30 b | From 28 to 36 weeks, antenatal visits should take place every 3 weeks. | من 28 إلى 36 كل 3 أسابيع | F >> كل أسبوعين.
+T 30 b | After 28 weeks, the patient should attend one antenatal visit per month. | بعد 28 أسبوع زيارة كل شهر | F >> كل أسبوعين لحد 36، ثم كل أسبوع.
+T 57 b | Abruptio placenta is premature separation of a normally situated placenta. | انفصال مبكر لمشيمة في مكانها الطبيعي | T
+T 56 b | In placenta lateralis, the placenta reaches the internal os but doesn't cover it. | Lateralis بتوصل للفتحة ومبتغطيهاش | F >> دي Marginalis.
+T 47 b | In eclampsia, seizures can be prevented by magnesium sulfate. | التشنجات بتتمنع بالماغنسيوم | T
+T 38 b | Normal fetal movement is 10 movements within 24 hours. | الطبيعي 10 حركات في 24 ساعة | F >> 10 في 12 ساعة.
+T 25 b | Hegar's sign is softening of the vagina. | Hegar ليونة المهبل | F >> ليونة الجزء السفلي من الرحم.
+T 56 b | Vaginal examination is indicated in case of placenta previa. | الفحص المهبلي مطلوب في previa | F >> ممنوع.
+T 51 b | The cervix is fully dilated in threatened abortion. | عنق الرحم مفتوح في الإجهاض المنذر | F >> مقفول.
+T 34 b | The average weight gain during pregnancy is 4 kg. | متوسط زيادة الوزن 4 كجم | F >> حوالي 12 كجم.
+T 28 b | Blood volume peaks in the third trimester at 30% to 50% above prepregnancy levels. | حجم الدم بيزيد 30 إلى 50% | T
+T 52 b | Inevitable abortion bleeding has an offensive odor. | نزيف الإجهاض الحتمي ريحته كريهة | F >> ده في Septic abortion.
+T 56 b | Placenta previa is a normally situated placenta. | Previa مشيمة في مكانها الطبيعي | F
+T 25 b | Chloasma is brownish pigmentation of the face. | الكلف تصبغ بني في الوجه | T
+T 26 b | Quickening occurs between the 18th and 20th week in PG. | حركة الجنين 18 إلى 20 أسبوع عند البكرية | T
+T 50 b | Abortion is termination of pregnancy before 24 weeks. | الإجهاض قبل 24 أسبوع | T
+T 50 b | Abortion means termination of pregnancy before 17 weeks. | الإجهاض قبل 17 أسبوع | F >> قبل 24 أسبوع.
+T 24 b | Stillbirth is a fetus born dead before 20 weeks of gestation. | Stillbirth قبل 20 أسبوع | F >> بعد 20 أسبوع.
+T 24 b | Primigravida is a woman in her second or subsequent pregnancy. | Primigravida للمرة التانية | F >> دي Multigravida.
+T 39 b | During the 3rd trimester, the pregnant woman gains about 6–7 kg. | زيادة 6 إلى 7 في آخر 3 شهور | F >> 3 إلى 4. الـ6 إلى 7 في الثلث التاني.
+T 37 b | Fetal heart sound is heard by sonicaid as early as the 10th week. | النبض بيتسمع بالسونيكيد من الأسبوع 10 | T
+T 44 b | Chronic hypertension is new hypertension presenting at or after 20 weeks without proteinuria. | الضغط المزمن بيظهر بعد 20 أسبوع | F >> ده Gestational hypertension. المزمن قبل 20 أسبوع.
+T 56 b! | Placenta previa is defined as bleeding from an abnormally situated placenta. | Previa هي النزيف من مشيمة في مكان غير طبيعي | F >> تعريف المحاضرة هو مكان المشيمة نفسها في الجزء السفلي، والنزيف عرض. السؤال متكرر في الامتحانات، فاسألي الدكتور.
+T 42 b | A pregnant woman is permitted to fly before 32 weeks. | مسموح تسافر طيران قبل 32 أسبوع | T
+T 27 b | Yellowish breast fluid present during pregnancy is called colostrum. | السائل الأصفر اسمه كولوستروم | T
+T 25 b | Goodell's sign is bluish discoloration of the cervix and vagina. | Goodell لون أزرق | F >> دي Chadwick. وGoodell ليونة.
+T 27 b | Chadwick's sign is a violet discoloration of the vagina in early pregnancy. | Chadwick لون بنفسجي في المهبل | T
+T 25 b | Palmer's sign means bluish discoloration of the cervix. | Palmer لون أزرق | F >> انقباضات متقطعة في الرحم.
+T 26 b | Ballottement refers to fetal movement in the amniotic fluid. | حركة الجنين في السائل | T
+T 58 b | Nullipara is a woman that has delivered several times before. | Nullipara ولدت كذا مرة | F >> مولدتش قبل كده.
+T 51 b! | In threatened abortion, ultrasound shows a viable fetus. | السونار بيوضح جنين حي في الإجهاض المنذر | T >> صح طبيًا، بس الجملة مش مكتوبة بنصها في المحاضرة.
+T 29 b | The placenta is completely formed and functioning from 10–12 weeks after fertilization. | المشيمة بتكتمل من 10 إلى 12 أسبوع | T
+T 27 b | The fundus can be felt at the umbilical level by 36 weeks of gestation. | الرحم عند السرة في الأسبوع 36 | F >> عند السرة في 24، وعند Xiphoid في 36.
+T 26 b | Quickening is one of the positive signs of pregnancy. | Quickening علامة مؤكدة | F >> من العلامات الافتراضية (Presumptive).
+T 46 b | In mild preeclampsia the diet should be high in protein and avoid caffeine. | بروتين عالي وتجنب الكافيين | T
+T 44 b | Signs of preeclampsia are hypertension, proteinuria, and edema. | الضغط والزلال والورم | T
+T 44 b! | DM may cause sudden IUFD. | السكر ممكن يسبب وفاة مفاجئة للجنين | T >> صح طبيًا، بس مش مكتوبة في المحاضرة.
+T 50 b | Fetal hypoxia may lead to abortion. | نقص الأكسجين ممكن يسبب إجهاض | T
+T 45 b | Complications of preeclampsia include HELLP syndrome. | من المضاعفات HELLP | T
+T 28 b | Morning sickness is common during the second trimester. | غثيان الصباح في الثلث التاني | F >> في الثلث الأول.
+T 56 b | Antepartum hemorrhage means bleeding in the first trimester. | نزيف ما قبل الولادة في أول 3 شهور | F >> بعد 28 أسبوع.
+T 58 b | Grand multipara is a woman conceiving for the first time. | Grand multipara أول حمل | F
+X 25 b | Match (exam 2022) | وصّلي (امتحان 2022) | Engagement = Passage of biparietal diameter of fetal head through pelvic brim | Chloasma = Brownish pigmentation of face during pregnancy | FSH & LH = Prepare endometrium for implantation of fertilized ovum | Cord prolapse = Descent of the cord in front of the presenting part after ROM | Missed abortion = Fetus is dead and retained inside uterus
+X 56 b | Match (exam 2023) | وصّلي (امتحان 2023) | Threatened abortion = An attempt of the uterus to get rid of its contents | Placenta lateralis = Placenta on LUS but does not reach internal os | Contraction frequency = Number of uterine contractions per 10 minutes | FSH & LH = Prepare endometrium for implantation of fertilized ovum | False labor pain = Relieved by analgesic
+X 22 b | Match (exam 2024, second round) | وصّلي (امتحان 2024 دور تاني) | Reproductive health = Complete physical, mental and social wellbeing | Stillbirth = A fetus born dead after 20 weeks gestation | Magnesium sulfate = Anticonvulsant medication | Missed abortion = Fetus is dead and retained inside uterus | Presentation = The first part of the fetus which enters the pelvic brim
+X 51 | Match the abortion type with the cervix or sign | وصّلي نوع الإجهاض بعلامته | Threatened = Cervix closed, mild bleeding | Inevitable = Cervix dilated, excessive bleeding | Incomplete = Cervix partly closed | Septic = Offensive bleeding and high temperature | Missed = Fundal height does not increase
+E 44 b | Risk factors of preeclampsia | عوامل خطر تسمم الحمل | Chronic hypertension | Chronic nephritis | Past or family history | Obesity and polyhydramnios | Diabetes mellitus | Nulliparity and teenage pregnancy | Multiple pregnancies | Smoking and stress
+E 45 b | Classifications of preeclampsia (mild and severe) | أنواع تسمم الحمل | Mild: hypertension not reaching 160/110 after 20 weeks | Mild: proteinuria 1+ (300 mg/24 hrs) | Mild: disappears within 12 weeks postpartum | Severe: BP 160/110 or more | Severe: proteinuria +2 or +3 | Severe: headache, visual disturbance and epigastric pain | Severe: serum creatinine 1.2 mg/dl or more | Severe: oliguria or anuria, pulmonary edema
+E 45 b | Maternal complications of preeclampsia | مضاعفات تسمم الحمل على الأم | Convulsions and coma (eclampsia) | Cerebral hemorrhage | Renal failure | Liver failure | Abruptio placenta | HELLP syndrome | Retinal detachment | Residual chronic hypertension or recurrence
+E 48 b | Fetal complications of eclampsia | مضاعفات الإكلامبسيا على الجنين | Fetal hypoxia due to placental infarctions | Premature separation of the placenta | Maternal hypoxia during convulsion | Prematurity and its complications | Perinatal mortality 10–15%
+E 45 b | HELLP syndrome in preeclampsia | متلازمة HELLP | H: hemolysis (breakdown of RBCs) | EL: elevated liver enzymes | LP: low platelet count | Occurs in 10–20% of severe preeclampsia or eclampsia | Symptoms: fatigue, headache, nausea and vomiting, epigastric pain
+E 48 b | General measures and nursing care of a patient with seizures | الرعاية العامة لمريضة التشنجات | Airway: left lateral position and suction oral secretions | Oral airway and supplemental oxygen | Prevent injury: padding on side rails | Foley catheter to monitor urine output | Monitor fluids by CVP | Hourly vital signs, intake and output
+E 51 b | Signs & symptoms of inevitable abortion | علامات الإجهاض الحتمي | Excessive bleeding (more than 10 days) | Blood is red in color with clots | Severe colicky lower abdominal pain | Cervical os dilated | Rupture of membranes | Severe blood loss and shock
+E 56 b | Nursing management of placenta previa | رعاية المشيمة المتقدمة | Bed rest and restriction of activity for at least 24 hours | Avoid constipation, enemas, vaginal and rectal examinations | Strict aseptic technique | Continuous observation of bleeding and signs of shock | Listen to FHR every 4 hours | Accurate intake and output | IV fluids and O2 mask
+E 56 b | Differentiate between placenta previa and abruptio placenta | الفرق بين previa وabruptio | Previa: abnormally situated placenta. Abruptio: premature separation of normally situated placenta | Previa: bright red bleeding. Abruptio: dark red bleeding | Previa: painless. Abruptio: abdominal pain | Previa: soft uterus. Abruptio: tender uterus | Previa: easy to feel fetus. Abruptio: fetal parts hard to feel | Previa: FHR heard. Abruptio: no fetal heart heard
+E 26 b | Positive (sure) signs of pregnancy | علامات الحمل المؤكدة | Visualization of fetal sac by ultrasound | Hearing FHS by Doppler or stethoscope | Felt fetal movement | Palpate fetal parts
+E 43 b | Danger signs during pregnancy | علامات الخطر أثناء الحمل | Persistent vomiting | Severe persistent abdominal pain | Vaginal bleeding | Sudden escape of fluid from the vagina | Marked changes of fetal movements | Severe headache and blurring of vision | Swelling of face, fingers and feet | Fever, dysuria, oliguria or anuria
+E 30 b | Significance of antenatal care | أهمية رعاية الحمل | Reduce maternal and prenatal mortality and morbidity | Improve the physical and mental health of women and children | Ensure the best possible health for woman and fetus | Prepare the woman for labor, lactation and infant care | Detect early and treat complicated conditions
+E 29 b | Functions of the mature placenta | وظائف المشيمة الناضجة | Acts as a temporary endocrine gland | Produces estrogen and progesterone by 10–12 weeks | Maintains the growth of the uterus | Helps to control uterine activity | Responsible for many maternal changes
+
+# 3 | Childbirth & Birth Complications | الولادة ومضاعفاتها
+~ ## مصطلحات مهمة
+~ Lie: علاقة محور الجنين بمحور الأم. Attitude: علاقة أجزاء الجنين ببعض. Presentation: أول جزء بيدخل الحوض. Position: علاقة نقطة على الجنين بالأم. Station: بالنسبة للـ Ischial spines.
+~ نقطة الدلالة: Vertex هي Occiput، Face هي Chin، Brow هي Frontal، Breech هي Sacrum، Shoulder هي Scapula.
+~ العوامل المؤثرة (5 Ps): Passage، Passenger، Power، Prejudice، Psychological.
+~ ## مراحل الولادة
+~ الأولى: من الطلق الحقيقي لحد 10 سم (Latent من 0 إلى 3، Active من 4 إلى 10). التانية: لحد خروج الطفل. التالتة: خروج المشيمة. الرابعة: أول 2 إلى 4 ساعات.
+~ Latent: انقباضة كل 10 إلى 15 دقيقة. Active: كل 3 إلى 5 دقايق.
+~ ميكانيكية الولادة: Descent، Engagement، Flexion، Internal rotation، Extension، Restitution، External rotation، Delivery of shoulder.
+~ انفصال المشيمة: Schultze من المركز (97%، نزيف أقل). Duncan من الأطراف (3%، نزيف أكتر).
+~ ## الطوارئ
+~ أم: Rupture uterus، Shock، PROM، Shoulder dystocia. جنين: Cord prolapse، Fetal distress.
+~ Cord prolapse بعد نزول المية، وCord presentation قبلها. الوضع: Knee-chest.
+~ Fetal distress: نبض أقل من 120 أو أكتر من 160، وMeconium في الوضع الرأسي. خدي بالك: صفحة 69 كاتبة Bradycardia أقل من 100، وصفحة 78 كاتبة أقل من 120.
+D 58 b | Define: Normal labor | عرّفي الولادة الطبيعية | Expulsion of a mature viable fetus presenting by vertex | through the birth canal spontaneously | within reasonable time (24 hrs) | without interference and without fetal or maternal complications
+D 58 b | Define: Premature labor | عرّفي الولادة المبكرة | Termination of pregnancy between 28 and 38 weeks | fetal weight 1000–2500 gm
+D 65 b | Define: Second stage of labor | عرّفي المرحلة التانية | Begins with full cervical dilatation | ends with complete delivery of the baby
+D 61 b | Define: Effacement | عرّفي قصر عنق الرحم | Shortening or taking up of the cervical canal
+D 59 b | Define: Lie | عرّفي وضع محور الجنين | Relationship of the long axis of the fetus to the long axis of the mother
+D 59 b | Define: Attitude | عرّفي وضعية أجزاء الجنين | Relationship of the fetal parts to each other | normally complete flexion
+D 59 b | Define: Presentation | عرّفي المجيء | The first part of the fetus which enters the pelvic brim | and is felt by vaginal examination
+D 59 b | Define: Show | عرّفي العلامة الدموية | Blood-stained cervical mucus | noticed at the start of labor when the cervix starts to dilate
+D 61 b | Define: Episiotomy | عرّفي شق العجان | Surgical incision on the perineum and posterior vaginal wall | during the second stage of labor to widen the vaginal orifice
+D 61 b | Define: Moulding | عرّفي تشكل الرأس | Decrease of the fetal head in size and shape | by overlapping of skull bones to pass through the pelvis
+D 77 b | Define: Cord prolapse | عرّفي سقوط الحبل السري | Descent of the cord into the vagina in front of the presenting part | after rupture of membranes
+D 75 b | Define: PROM | عرّفي نزول المية المبكر | Rupture of membranes (chorion & amnion) | 1 hour or more before the onset of labor
+D 76 b | Define: Shoulder dystocia | عرّفي عسر ولادة الكتف | Impaction of the anterior shoulder | following delivery of the vertex (arrest behind the pubic bone)
+C 62 b n4 | Factors affecting labor (Ps) include: | العوامل المؤثرة في الولادة | Passage | Passenger | Power | Psychological aspect / Psychological | Prejudice
+C 61 b n4 | Premonitory signs and symptoms of labor are: | علامات قرب الولادة | Lightening | Great pressure below / Pressure below | Frequency of micturition | False labor pain
+C 66 b n4 | Signs of placental separation are: | علامات انفصال المشيمة | Uterus becomes smaller, harder and globular / Uterus becomes harder | Suprapubic bulge | Gush of blood | Elongation of the umbilical cord / Elongation of cord | Loss of pulsation in the cord
+C 65 b n4 | Signs (criteria) of the second stage of labor: | علامات المرحلة التانية | Full dilatation of cervix / Full dilatation | Complete effacement / Effacement | Strong uterine contraction | Rupture of membranes | Urge to bear down | Appearance of presenting part | Bulging of perineum | Flushing of the face
+C 78 b n4 | Signs of fetal distress are: | علامات ضائقة الجنين | Passage of meconium / Meconium | Bradycardia | Tachycardia | Increased or decreased fetal movement / Fetal movement changes | Excessive caput succedaneum / Caput succedaneum | Excessive moulding / Moulding
+C 69 b n4 | Signs of maternal distress are: | علامات إجهاد الأم | Flushing of face | Elevated pulse rate / Tachycardia | Epigastric pain | Excessive respiration | Elevated temperature / Fever | Dark vomiting | Headache | Ketone bodies in urine
+C 63 b n2 | The umbilical cord contains one … and two … | الحبل السري فيه | Vein | Arteries / Artery
+C 64 b n4 | Disadvantages of bearing down during the first stage of labor: | أضرار الحزق في المرحلة الأولى | Weakness of pelvic muscles | Genital or cord prolapse / Cord prolapse | Edema of the cervix | Placental insufficiency | Exhausted mother
+C 64 b n4 | Factors affecting bearing down: | العوامل المؤثرة على الحزق | Maternal condition / Fatigue | Fear and anxiety | Childbirth education | Motivation of child bearing / Motivation
+C 76 b n4 | Risk factors of shoulder dystocia include: | عوامل خطر عسر الكتف | Post-term pregnancy | High parity | Previous history | Previous large babies | Maternal obesity / Obesity | Maternal age over 35 | Maternal diabetes / Diabetes | Abnormal pelvic anatomy | Fetal macrosomia / Macrosomia
+C 72 b n4 | Nursing care of the third stage of labor includes: | رعاية المرحلة التالتة | Assist with placental delivery | Inspect the placenta | Examine membranes | Examine the cord | Administer oxytocic / Oxytocin | Repair the episiotomy | Assess uterine contractility | Observe blood loss | Perineal care
+C 74 b n4 | Signs & symptoms of ruptured uterus: | علامات انفجار الرحم | Internal or external blood loss / Blood loss | Abdominal pain | Tachycardia | Infant easily felt through the abdominal wall
+C 65 n2 | The latent phase of the first stage is from 0 to (1)… cm, and the active phase from 4 to (2)… cm. | مدى Latent وActive بالسنتيمتر | 3 | 10
+M 62 b | Which of the following factors refers to the Passenger? | المقصود بالـ Passenger | Placenta | Membranes | Fetus | *All the above
+M 62 b | Which of the following refers to the passageway? | المقصود بالـ Passage | Size of fetal head | The presentation of the fetus | *The structure of the maternal pelvis | The fetal attitude
+M 62 b | Factors affecting labor include all except: | عوامل الولادة ما عدا | Passage | Passenger | Power | *Show
+M 61 b | Premonitory signs & symptoms of labor include all the following except: | علامات قرب الولادة ما عدا | Lightening | *Show | Frequency of micturition | False labor pain >> Show من علامات الولادة المؤكدة.
+M 62 b | Sure signs and symptoms of labor include the following except: | علامات الولادة المؤكدة ما عدا | *Lightening | True labor pain | Show is present
+M 62 b | Signs and symptoms of the onset of labor are: | علامات بدء الولادة | *True uterine contraction, show and cervical dilatation | False labor pain, show and quickening | Descent of the head, heartburn and broken waters
+M 66 b | Schultze method of placental separation includes: | طريقة شولتز | Less liability for bleeding | Retention of membranes | Separation started at the center | *A & C
+M 65 b | True labor pain is characterized by all the following except: | الطلق الحقيقي ما عدا | Increase in frequency, duration & intensity | Spasmodic colicky pain in back and abdomen | *Not productive | Regular
+M 65 b | True labor pain is characterized by: | الطلق الحقيقي يتميز بـ | Not relieved by analgesic | Regular | Dilatation of cervix | *All of the above
+M 65 b | False labor pain is: | الطلق الكاذب | Relieved by analgesic | Pain usually in the abdomen | Irregular | *All the above
+M 66 b | Signs of placental separation include all the following except: | علامات انفصال المشيمة ما عدا | Lengthening of the umbilical cord | *Rupture of amniotic membranes | Sudden gush of blood from the vagina | Suprapubic bulging
+M 72 b | During the fourth stage of labor, the woman should be assessed carefully for: | المرحلة الرابعة نتابع | *Uterine atony | Complete cervical dilatation | Placenta expulsion | Umbilical cord prolapse
+M 72 b | Danger signs during the 4th stage of labor include: | خطر في المرحلة الرابعة | Cord prolapse | Epigastric pain | *Severe perineal pain suggestive of hematoma formation | Premature rupture of membranes
+M 61 b | Effacement is the process by which the cervix is: | Effacement يعني عنق الرحم | Opened to the widest diameter | *Shortened & taken up | Forced to move into the upper vagina
+M 59 b | The relationship of the fetal parts to each other is called: | علاقة أجزاء الجنين ببعضها | Position | *Attitude | Station | Effacement
+M 59 b | In breech presentation, the denominator is: | نقطة الدلالة في المقعدة | The chin | The occiput | *The sacrum | The scapula
+M 69 b | Epigastric pain is a sign of: | ألم فم المعدة علامة على | *Maternal distress | Fetal distress | Progress of labor
+M 65 b | In the active phase, contractions come every: | الانقباضات في Active كل | *3–5 min | 1–2 min | 10–15 min
+M 65 b | The active phase of labor is characterized by: | مرحلة Active تتميز بـ | Contraction lasting > 40 seconds | Contraction every 3–5 minutes | Cervical dilatation (4–10 cm) | *All of the above
+M 65 b | The beginning of the 2nd stage can be recognized by the woman's desire to: | بداية المرحلة التانية رغبتها في | Relax during contractions | *Push (bear down) during contractions | Pant during contractions | Urinate during contractions
+M 64 b | Bearing down should be encouraged during: | نشجع الحزق في | First stage | *Second stage | Third stage | Fourth stage
+M 75 b | Causes of premature rupture of membranes include: | أسباب نزول المية بدري | Infection | Incompetent cervix | Malpresentation | *All the above
+M 74 b | Maternal emergencies include: | طوارئ الأم | Late vaginal bleeding | Cord prolapse and cord presentation | Rupture uterus | *A & C
+M 68 b | Over-distention of the bladder during the 1st stage of labor can: | امتلاء المثانة في المرحلة الأولى | Rupture the uterus | Cause cord prolapse | *Inhibit uterine contractions | Rupture the membranes
+M 68 b | During the 1st stage of labor the woman may assume any of the following positions except: | أوضاع المرحلة الأولى ما عدا | *Supine | Lateral | Semi-sitting | Walking >> النوم على الظهر بيقلل الدم الواصل للمشيمة.
+M 64 b | The fetal disposition includes the following except: | Fetal disposition ما عدا | *Power | Lie | Presentation | Position
+M 63 b | The umbilical cord contains: | الحبل السري يحتوي على | *Two arteries and one vein | Two veins and one artery | One artery and one vein | Two arteries and two veins
+M 66 b | The mechanism of normal labor includes all the following except: | ميكانيكية الولادة ما عدا | Extension | Internal rotation | *Urge of bearing down | Descent
+M 56 b | The normal site for the placenta is: | مكان المشيمة الطبيعي | Lower uterine segment | *Upper uterine segment | Cavity of the uterus
+M 69 b | All are signs of maternal distress except: | علامات إجهاد الأم ما عدا | Epigastric pain | Elevated respiratory rate | Increased heart rate | *Anaemia
+M 78 b! | The color of amniotic fluid in severe fetal distress is: | لون السائل في ضائقة الجنين الشديدة | Clear pale straw color | *Dark green color | Yellow color | None >> بسبب Meconium. اللون نفسه مش مذكور بالنص في المحاضرة.
+M 76 b! | Fetal macrosomia means: | Macrosomia تعني | Birth weight less than 1.5 kg | Large size head of a newborn | Fetal distress | *Birth weight more than 4.5 kg >> الرقم مش في المحاضرة.
+M 76 b! | The most common abnormality in the baby of a diabetic mother is: | أشهر عيب في طفل الأم المصابة بالسكر | Neural tube defect | Renal defect | *Cardiac anomaly | Limb defect >> معلومة طبية عامة، مش في المحاضرة.
+M 78 | The best position for a woman with cord prolapse is: | وضع سقوط الحبل السري | Supine | Fowler's | *Knee-chest position | Sitting
+M 77 | Descent of the cord in front of the presenting part before ROM is: | نزول الحبل قبل نزول المية | Cord prolapse | *Cord presentation | Occult prolapse | Lightening
+M 71 | The Apgar score is recorded at: | مقياس أبجار يتسجل عند | 5 and 10 minutes | *1 and 5 minutes | 1 and 24 hours | 10 and 20 minutes
+M 63 | The anterior fontanel closes by: | اليافوخ الأمامي يقفل | At birth | 2–3 months | 6 months | *12–18 months
+M 76 | In the HELPERR mnemonic, "L" stands for: | حرف L في HELPERR | Lie | *Legs (McRoberts maneuver) | Labor | Lochia
+M 58 | Termination of pregnancy between 20 and 28 weeks is called: | انتهاء الحمل بين 20 و28 أسبوع | Premature labor | *Immature labor | Post maturity | Normal labor
+T 62 b | Show is considered a sure sign of labor. | Show علامة مؤكدة | T
+T 76 b | Dystocia means difficult labor. | Dystocia ولادة متعسرة | T
+T 65 b | Full dilatation and effacement of the cervix is the criterion of the 3rd stage of labor. | الاتساع الكامل علامة المرحلة التالتة | F >> المرحلة التانية.
+T 59 b | Lie is the relationship of the long axis of the fetus to the long axis of the mother. | تعريف Lie | T
+T 65 b | In the latent phase, contractions come every 3–5 minutes. | انقباضات Latent كل 3 إلى 5 دقايق | F >> كل 10 إلى 15 دقيقة.
+T 59 b | Position is the first part of the baby that can be felt during vaginal examination. | Position أول جزء بيتحس | F >> دي Presentation.
+T 59 b | Presentation is the relationship of the fetal parts to each other. | Presentation علاقة الأجزاء ببعض | F >> دي Attitude.
+T 65 b | There are three phases of the first stage of labor. | المرحلة الأولى 3 أطوار | F >> المحاضرة بتقول طورين: Latent وActive.
+T 59 b | In vertex presentation the denominator is the frontal bone. | نقطة الدلالة Frontal | F >> Occiput. وFrontal في Brow.
+T 59 b | In vertex presentation the denominator is the occiput. | نقطة الدلالة Occiput | T
+T 63 b | The anterior fontanel is triangular but the posterior is diamond in shape. | الأمامي مثلث والخلفي معين | F >> العكس.
+T 65 b | True labor contractions increase in intensity with walking. | الطلق الحقيقي بيزيد مع المشي | T
+T 65 b | In the latent phase the cervix is dilated between 0 and 3 cm. | Latent من 0 إلى 3 سم | T
+T 76 b | Gestational diabetes may increase the risk of shoulder dystocia. | سكر الحمل بيزود خطر عسر الكتف | T
+T 61 b | Effacement is shortening of the cervix during labor. | Effacement قصر عنق الرحم | T
+T 58 b! | Labor is a series of events by which the fetus and placenta are expelled from the uterus. | الولادة خطوات خروج الجنين والمشيمة | T >> التعريف ده مش بنصه في المحاضرة.
+T 70 b! | In labor, frank meconium may indicate a breech presentation. | Meconium ممكن يدل على مقعدة | T >> المحاضرة بتعتبره ضائقة في الوضع الرأسي بس، يعني طبيعي في المقعدة.
+T 63 b | The umbilical cord contains two arteries and one vein. | شريانين ووريد | T
+T 65 b | The third stage begins with complete delivery of the baby and ends with complete delivery of the placenta. | تعريف المرحلة التالتة | T
+T 76 b | Maternal obesity may lead to shoulder dystocia. | سمنة الأم ممكن تسبب عسر الكتف | T
+T 64 b | Frequency of uterine contraction refers to the length of time a contraction lasts. | Frequency مدة الانقباضة | F >> دي Duration. وFrequency عدد الانقباضات في 10 دقايق.
+T 69 b | Signs of fetal distress include epigastric pain. | ألم فم المعدة من علامات ضائقة الجنين | F >> من علامات إجهاد الأم.
+T 59 b | Crowning is distention of the vulva by the largest diameter of the fetal skull, which does not return again. | تعريف Crowning | T
+T 74 b | Ruptured uterus means abrupt tearing of the uterus. | انفجار الرحم تمزق مفاجئ | T
+T 66 b | In Duncan's method the edges of the placenta are separated first. | دنكان من الأطراف | T
+T 66 b | Presence of pulsation in the cord is a sign of placental separation. | وجود نبض في الحبل علامة انفصال | F >> اختفاء النبض.
+T 72 b | During the 4th stage of labor, the patient should be assessed carefully for uterine atony. | المرحلة الرابعة نتابع ارتخاء الرحم | T
+T 65 b! | True labor pain is not affected by sedation and/or walking. | الطلق الحقيقي مبيتأثرش بالمسكن أو المشي | F >> المحاضرة: مبيروحش بالمسكن، لكن شدته بتزيد مع المشي. لو السؤال جه، اسألي الدكتور عن الإجابة المعتمدة.
+T 68 b | P.V. should be avoided in a woman with premature rupture of membranes. | نتجنب الفحص المهبلي مع PROM | T
+T 68 b | P.V. is contraindicated in case of placenta previa. | الفحص المهبلي ممنوع في previa | T
+T 59 b! | Footling breech is not one of the malpresentations. | المقعدة بالقدم مش من المجيئات المعيبة | F >> المقعدة من Malpresentation. نوع Footling مش مذكور بالاسم.
+T 65 b | Normal vaginal delivery includes 4 stages. | الولادة 4 مراحل | T
+T 61 b | When lightening occurs, women experience relief of dyspnea. | بعد Lightening النهجان بيقل | T
+T 62 b | The passage is composed of the mother's bony pelvis and the soft tissues of the birth canal. | مكونات Passage | T
+T 68 b | Supine position should be avoided during the 1st stage because it may interfere with placental blood flow. | نتجنب النوم على الظهر | T
+T 78 | Oxytocin should be stopped in fetal distress. | نوقف الأوكسيتوسين في ضائقة الجنين | T
+X 59 b | Match (exam 2019) | وصّلي (امتحان 2019) | Fully dilated = Cervix 10 cm | Lightening = Sinking down of the fetus to the lower uterine segment | Placenta abruption = Premature separation of normally implanted placenta | Immature labor = Termination of pregnancy between 20–28 weeks | Types of lochia = Rubra, serosa, alba | Vasectomy = Sterilization procedure of male
+X 59 b | Match (exam 2020) | وصّلي (امتحان 2020) | Crowning = Distention of the vulva by the largest diameter of the fetal skull | Schultze method = Separation started at the center then at the edges | Cord presentation = Descent of the cord before ROM | Episiotomy = Surgical incision on the perineum | Goodell's sign = Softening of the cervix, uterus and vagina | Tubal ligation = Permanent method in which the fallopian tubes are closed
+X 69 b | Match (exam 2021) | وصّلي (امتحان 2021) | IUD = Small plastic or metal device placed in the uterus | Ectopic pregnancy = Pregnancy outside the normal uterine cavity | Multigravida = Woman in her second or subsequent pregnancy | Lochia serosa = Pinkish yellow discharge | Primary PPH = Occurs during first 24 hours after delivery | Components of partograph = Maternal condition, progress of labor & fetal condition
+X 59 b | Match (exam 2024) | وصّلي (امتحان 2024) | Position = Relation of the fetal presenting part to the back of the mother | Crowning = Appearance of the vertex at the external vaginal orifice | Menarche = The onset of menstruation | Ectopic pregnancy = Gestation outside the uterine cavity | Tubal ligation = A permanent method of contraception | Hydatidiform mole = Malformation of the trophoblast
+X 65 b | Match (exams 2021 and 2025) | وصّلي (امتحانات 2021 و2025) | COC = Can be used to regulate the menstrual cycle | Placenta previa centralis = Contraindicated to deliver vaginally | First stage of labor = Involves complete cervical dilatation | Fowler's position = Better drainage in puerperal sepsis | Meconium = Indicates fetal distress during P.V.
+X 65 b | Match (exam 2025, second round) | وصّلي (امتحان 2025 دور تاني) | Second stage of labor = From complete dilatation to delivery of the baby | Third stage of labor = From delivery of the baby to delivery of the placenta | Show = Mucus stained with blood | Primipara = Woman who delivered for the first time | Lie = Long axis of fetus to long axis of mother
+X 59 | Match the presentation with its denominator | وصّلي المجيء بنقطة الدلالة | Vertex = Occiput | Face = Chin (mentum) | Brow = Frontal bone | Breech = Sacrum | Shoulder = Scapula
+E 65 b | Differentiate between true and false labor pain | الفرق بين الطلق الحقيقي والكاذب | True: regular. False: irregular | True: increases in frequency, duration & intensity. False: does not | True: not relieved by analgesic. False: relieved | True: from lower back radiating to abdomen. False: usually in the abdomen | True: productive (cervical dilatation). False: not productive | True: increases with walking. False: not increased
+E 66 b | Signs of placental separation | علامات انفصال المشيمة | Uterus becomes smaller, harder, higher and more globular | Suprapubic bulge appears | Gush of blood per vagina | Elongation of the umbilical cord | Loss of pulsation in the cord
+E 66 b | Mechanism of normal labor | ميكانيكية الولادة الطبيعية | Descent | Engagement | Flexion | Internal rotation | Extension | Restitution | External rotation | Delivery of the shoulder
+E 61 b | Criteria of normal labor | شروط الولادة الطبيعية | Mature viable fetus | Vertex presentation | Through birth canal | Spontaneously | Within reasonable time | Without interference except episiotomy | Without complication for the mother and fetus
+E 65 b | Criteria of the second stage of labor | علامات المرحلة التانية | Full dilatation and complete effacement of cervix | Strong uterine contraction | Spontaneous rupture of membranes | Urge to bear down | Appearance of presenting part | Bulging of perineum and flushing of the face
+E 70 b | Nursing management during the second stage of labor | رعاية المرحلة التانية | Preparation: place, attendant and mother | Lithotomy position, empty the bladder, perineal care and drape | Help the mother push with each contraction until crowning | Observation: FHS after every contraction, BP, pulse, bleeding, meconium | Assist the doctor: support perineum and help in episiotomy | Clamp and cut the cord | Documentation
+E 72 b | Nursing management during the 3rd stage of labor | رعاية المرحلة التالتة | Assist with placental delivery | Inspect the placenta for missing lobe and membranes | Examine the cord (2 arteries and one vein) | Give oxytocic if ordered | Help in repairing the episiotomy | Assess uterine contractility and fundus | Estimate blood loss | Perineal care and sterile pad
+E 68 b | Contraindications of vaginal examination during labor | موانع الفحص المهبلي | Antepartum hemorrhage | Premature rupture of membranes | Cord prolapse | Urinary tract infection | Previous history of abortion | Obstructed labour
+E 69 b | The components of the partograph | مكونات البارتوجراف | Fetal condition: FHR, membranes and liquor, moulding | Progress of labor: cervical dilatation, descent of head, uterine contractions | Maternal condition: drugs, IV fluids, oxytocin | Pulse, BP and temperature | Urine volume, protein and acetone
+E 64 b | Advantages of bearing down during the 2nd stage of labor | فوايد الحزق في المرحلة التانية | Helps in pushing down of the fetus | Facilitates descent of the head | Aids in cervical dilatation | Facilitates labor | Shortens the 2nd stage
+E 75 b | Nursing management of shock | رعاية الصدمة | Anti-shock measures: oxygen mask and IV lines | Rapid IV fluids in the first hour | Monitor vital signs | Turn the woman onto her side | Keep the woman warm | Elevate the legs | Administer antibiotics & sedative | Determine the cause of shock
+E 78 b | Signs of fetal distress | علامات ضائقة الجنين | Meconium in cephalic presentation | Bradycardia (less than 120 b/min) | Tachycardia (more than 160 b/min) | Increased or decreased fetal movement | Excessive caput succedaneum | Excessive moulding >> صفحة 69 كاتبة Bradycardia أقل من 100، وصفحة 78 أقل من 120. الرقم هنا من صفحة 78.
+E 59 b | Abnormal fetal presentations | المجيئات غير الطبيعية | Face presentation (denominator: chin) | Brow presentation (denominator: frontal bone) | Breech presentation 3.5% (denominator: sacrum) | Shoulder presentation 0.5% (denominator: scapula)
+E 66 b | Duncan method in placental separation | طريقة دنكان | Occurs in 3% of cases | The edges of the placenta separate first | More liability for bleeding | Retention of membranes
+E 74 b | Causes of ruptured uterus | أسباب انفجار الرحم | Over distension of uterus | Hypertonic contraction | Obstructed labor | Grand multipara | Abdominal trauma | Trauma with obstetric instruments
+E 78 | Nursing management of cord prolapse | رعاية سقوط الحبل السري | Knee-chest or Trendelenburg position with hips elevated | Assess the cord for pulsation | Elevate the presenting part with a sterile gloved hand | Wrap the cord with gauze soaked in warm sterile saline | Frequently evaluate FHR | Prepare for CS and support the woman
+
+# 4 | Normal & Abnormal Postpartum | ما بعد الولادة
+~ ## النفاس (Puerperium)
+~ أول 6 أسابيع بعد الولادة. الرحم بعد الولادة مباشرة في النص بين العانة والسرة، وبينزل 1 سم كل يوم، ومبيتحسش من يوم 10.
+~ الرحم بيرجع بـ Autolysis وIschemia.
+~ ## الإفرازات (Lochia)
+~ Rubra: حمرا من يوم 1 إلى 4. Serosa: وردي مصفر 3 إلى 4 أيام بعدها. Alba: بيضا كريمي لحد يوم 10.
+~ ## الدورة
+~ غير المرضعة: 7 إلى 9 أسابيع. المرضعة: مش قبل 3 إلى 4 شهور.
+~ ## النزيف (PPH)
+~ أكتر من 500 مل. Primary: أول 24 ساعة (Atonic uterus، Trauma، أمراض دم). Secondary: بعد 24 ساعة لحد آخر النفاس (Retained products، Infection، Subinvolution).
+~ أشهر سبب هو ارتخاء الرحم. المثانة المليانة بتسبب ارتخاء.
+~ ## حمى النفاس (Puerperal sepsis)
+~ حرارة 38.5 ليومين ورا بعض، وريحة كريهة في Lochia. العوامل العامة: Anemia، سوء تغذية، Obesity، نقص مناعة. أما Prolonged labor فمن عوامل الولادة.
+D 79 b | Define: Puerperium | عرّفي النفاس | The first 6 weeks (40 days) following birth | the maternal body and genital organs return to nearly pre-pregnancy state
+D 80 b | Define: Lochia | عرّفي إفرازات النفاس | Uterine discharge coming through the vagina | during the first 3–4 weeks postpartum
+D 91 b | Define: Puerperal sepsis | عرّفي حمى النفاس | Infection of the genital tract | at any time between rupture of membranes or labor and the 40th day after delivery or abortion
+D 87 b | Define: Postpartum hemorrhage | عرّفي نزيف ما بعد الولادة | Excessive loss of blood more than 500 ml | from the genital tract after birth up to the end of puerperium
+D 90 b | Define: Secondary postpartum hemorrhage | عرّفي النزيف الثانوي | Bleeding after the first 24 hours of delivery | up to the end of puerperium
+C 82 b n4 | Danger signs during the postpartum period for the mother are: | علامات الخطر على الأم بعد الولادة | Excessive bleeding / Excessive vaginal bleeding | Foul smelling vaginal discharge | Fever | Severe abdominal pain | Excessive tiredness or breathlessness / Breathlessness | Swollen hands, face and legs / Edema | Severe headache or blurred vision / Severe headache | Painful engorged breasts
+C 88 b n4 | General signs and symptoms of primary postpartum hemorrhage: | الأعراض العامة للنزيف الأولي | Tachycardia | Hypothermia | Pallor | Hypotension | Coldness | Thirst / Thirsty | Restlessness | Irritability | Exhaustion
+C 90 b n4 | Causes of secondary postpartum hemorrhage: | أسباب النزيف الثانوي | Retained products of conception / Retained products / Placental fragments | Infection | Subinvolution of uterus / Subinvolution | Choriocarcinoma | Inversion of uterus | Local gynecological lesions | Hemorrhagic blood diseases
+C 87 b n4 | Local causes of atonic uterus include: | الأسباب الموضعية لارتخاء الرحم | Over-distension of uterus / Overdistension | Uterine fibroid / Fibroid | Incomplete placental separation / Retained fragments | Uterine scar | Blood clots | Precipitate labor | Placenta previa | Abruptio placenta
+C 80 n3 o | The types of lochia in order are: | أنواع Lochia بالترتيب | Rubra | Serosa | Alba
+M 79 b | The puerperium period is: | النفاس هو | The first 7 weeks following birth | *The first 6 weeks following birth | The first 8 weeks following birth | The first 5 weeks following birth
+M 80 b | Lochia alba remains until the: | Lochia alba لحد | *10th day | 4th day | 3rd day
+M 80 b | Characteristics of lochia serosa are: | صفات Lochia serosa | *Pinkish yellow discharge | Creamy or white colored | Red in color | Lasts from the 1st to 4th postpartum days
+M 82 b | Danger signs in the postpartum period for the mother include the following except: | علامات الخطر على الأم ما عدا | Foul smelling vaginal discharge | Excessive vaginal bleeding | *Severe diarrhea or constipation | Severe abdominal pain >> دي من علامات الخطر على الطفل.
+M 91 b | General risk factors for developing postpartum infection include: | عوامل خطر العدوى العامة | Obesity | Poor nutrition | Antenatal care | *A & B
+M 91 b | General risk factors of puerperal sepsis include: | عوامل عامة لحمى النفاس | Prolonged labor | *Anemia, poor nutrition & obesity | Laceration | Prolonged rupture of membranes
+M 91 b | The following are general risk factors of puerperal sepsis except: | عوامل عامة ما عدا | Anemia | *Prolonged labor | Obesity | Immunosuppression >> Prolonged labor من عوامل إدارة الولادة.
+M 88 b | Which circumstance is most likely to cause uterine atony and postpartum hemorrhage? | أكتر حاجة تسبب ارتخاء الرحم | Hypertension | Cervical and vaginal tears | *Urine retention | Endometritis
+M 87 b | The commonest cause of postpartum hemorrhage is: | أشهر سبب للنزيف | *Atonicity of uterus | Subinvolution | Birth injury | Puerperal sepsis
+M 87 b | All of the following are causes of primary postpartum hemorrhage except: | أسباب النزيف الأولي ما عدا | Atonic uterus | Trauma | *Infection | Hemorrhagic blood diseases >> Infection سبب للنزيف الثانوي.
+M 90 b | Causes of secondary postpartum hemorrhage include: | أسباب النزيف الثانوي | Subinvolution of the uterus | Infection | Inversion of the uterus | *All the above
+M 87 b | Local causes of atonic uterus include: | الأسباب الموضعية للارتخاء | Placenta previa | Over-distention of the uterus | Uterine fibroid | *All the above
+M 88 b | What types of trauma during labor lead to PPH risk? | إصابات بتزود خطر النزيف | Instrumental assisted birth | C-section | Lacerations of the cervix or vaginal wall | *All of the above
+M 85 b | All of the following are proper positions during the postpartum period except: | أوضاع مناسبة بعد الولادة ما عدا | *Supine | Lateral | Prone | Sitting
+M 79 b | Immediately following delivery, the uterus can be palpated at: | الرحم بعد الولادة مباشرة عند | The level of the umbilicus | The pelvic cavity | *Midway between the symphysis pubis and umbilicus
+M 80 | Red lochia lasting from the 1st to the 4th day is: | Lochia الحمرا | *Rubra | Serosa | Alba | Leucorrhea
+M 84 | The recommended daily fluid intake in puerperium is: | السوائل اليومية في النفاس | 1 liter | 1.5 liters | *2.5–3 liters | 5 liters
+M 83 | The uterus involutes in the first 7–10 days at a rate of about: | الرحم بينزل كل يوم حوالي | 5 cm | 3 cm | *1 cm | 0.1 cm
+M 85 | After delivery, voiding should be encouraged within: | التبول بعد الولادة خلال | 1–2 hrs | *6–8 hrs | 24 hrs | 48 hrs
+M 81 | Physiological bradycardia after labor lasts for: | بطء النبض الطبيعي مدته | 1–2 hrs | *24–48 hrs | 1 week | 6 weeks
+T 85 b | Postpartum exercises strengthen the pelvic floor. | تمارين النفاس بتقوي قاع الحوض | T
+T 84 b! | Depression in the early postnatal period is due to sudden changes in hormone levels. | اكتئاب أول النفاس بسبب الهرمونات | T >> المحاضرة ذكرت Postpartum blues من غير السبب.
+T 79 b | Complete involution of the uterus is done immediately after labor. | الرحم بيرجع فورًا | F >> خلال 6 أسابيع.
+T 79 b | Puerperium is the first 8 weeks following birth. | النفاس 8 أسابيع | F >> 6 أسابيع.
+T 79 b | Puerperium ends after one month of delivery. | النفاس شهر | F >> 6 أسابيع (40 يوم).
+T 90 b | Infection may cause secondary postpartum hemorrhage. | العدوى ممكن تسبب نزيف ثانوي | T
+T 87 b | Losing 100 ml of blood during the first 24 hours is called postpartum hemorrhage. | فقد 100 مل نزيف | F >> أكتر من 500 مل.
+T 80 b | In lactating mothers, menstruation resumes within 7 to 9 weeks after delivery. | المرضعة الدورة بترجع 7 إلى 9 أسابيع | F >> دي غير المرضعة. المرضعة 3 إلى 4 شهور أو أكتر.
+T 80 b | Lochia serosa is a creamy or white discharge containing leucocytes and mucus. | Serosa كريمي أبيض | F >> دي Alba.
+T 80 b | Lochia alba is a pinkish yellow discharge containing less blood. | Alba وردي مصفر | F >> دي Serosa.
+T 80 b | Lochia alba is a red discharge at the end of puerperium. | Alba حمرا | F >> كريمي أو أبيض.
+T 90 b | Secondary postpartum hemorrhage is bleeding that occurs after 48 hours of delivery. | الثانوي بعد 48 ساعة | F >> بعد 24 ساعة.
+T 80 b | The first period after childbirth is generally profuse and prolonged. | أول دورة بعد الولادة غزيرة وطويلة | T
+T 83 b | Care of the newborn is part of nursing care during the postpartum period. | رعاية المولود جزء من رعاية النفاس | T
+T 79 b | Immediately after birth, the fundus can be palpated just above the symphysis pubis. | الرحم فوق العانة مباشرة | F >> في النص بين العانة والسرة.
+T 85 | Breast-feeding aids uterine involution through oxytocin release. | الرضاعة بتساعد الرحم يرجع | T
+X 80 | Match the lochia with its description | وصّلي نوع Lochia بوصفه | Lochia rubra = Red, 1st to 4th day | Lochia serosa = Pinkish yellow, less blood more serum | Lochia alba = Creamy white with leucocytes and mucus
+X 87 | Match the cause of PPH with its type | وصّلي السبب بنوعه | Anemia = General cause of atony | Uterine fibroid = Local cause of atony | Full bladder = Nervous cause of atony | Instrumental delivery = Trauma | Leukemia = Hemorrhagic blood disease
+E 89 b | Preventive measures of primary PPH during the intrapartum period | الوقاية من النزيف أثناء الولادة | Proper assessment and careful observation | Avoid misuse of oxytocin | Avoid bearing down in the 1st stage | Empty the bladder every hour | Unhurried delivery of the placenta | Careful episiotomy and support the perineum | Examine placenta and membranes for completeness | Examine the canal for trauma and repair | Prophylactic oxytocic drugs
+E 89 b | Curative measures for primary postpartum hemorrhage | علاج النزيف الأولي | Uterine massage | Exploration of uterus under general anesthesia | Bimanual compression | Tight intrauterine packing | Hysterectomy if all measures fail | Suture trauma after speculum examination
+E 90 b | Nursing management for secondary postpartum hemorrhage | رعاية النزيف الثانوي | Call the doctor | Massage fundus if palpable | Express any clots | Encourage the mother to empty her bladder | Give an oxytocic drug such as Ergometrine | Keep all pads & linen to assess blood loss | Antibiotics in retained products
+E 87 b | Local causes of atonic uterus | الأسباب الموضعية لارتخاء الرحم | Over-distension: hydramnios, multiple pregnancy, big fetus | Uterine fibroid | Incomplete placental separation with retained fragments | Uterine scar | Blood clots or membranes | Rapid or precipitate labor | Placenta previa | Abruptio placenta
+E 92 b | Nursing management of puerperal sepsis during intrapartum care | الوقاية من حمى النفاس أثناء الولادة | Proper assessment on admission | Strict asepsis | Isolate women with infection | Minimize vaginal examinations | Preserve membranes as long as possible | Unhurried placental expulsion and inspection | Repair lacerations promptly | Prophylactic antibiotics in PROM
+E 92 b | Nursing intervention of puerperal sepsis | التدخل التمريضي في حمى النفاس | Vital signs every 2–4 hours | Blood sample for culture, CBC and glucose | Urine analysis | Evaluate pain and lochia | IV antibiotics, fluids and analgesics | Prepare for ultrasonography | Meticulous hand washing | Isolation, reassurance and support
+E 83 b | Nursing care of the mother in the postpartum period | رعاية الأم بعد الولادة | Observation: vital signs, uterus, breast, perineum, lochia, urine, legs | Rest and sleep | Diet high in protein and calories with fluids | Hygiene: vulva, perineum and breast care | Breast-feeding | Proper positioning | Early ambulation | Bladder and bowel function | Postnatal exercise and health education
+E 85 b | Advantages of breast-feeding for the mother | فوايد الرضاعة للأم | Oxytocin release aids uterine involution | Strong mother-infant relationship | Convenient, always available | Cost effective | Less incidence of breast cancer | Natural contraception
+
+# 5 | Family Planning | تنظيم الأسرة
+~ ## الأنواع
+~ هرموني: OCS (Estrogen + Progestin)، Minipill (Progestin بس)، Injectable (DMPA 150 مجم كل 3 شهور)، Norplant (6 كبسولات، 5 سنين)، Implanon (3 سنين).
+~ داخل الرحم: IUD. حواجز: Condom وSpermicidal (الاتنين بيحموا من STDs). جراحي: Tubal ligation للست وVasectomy للرجل.
+~ ## ممنوع
+~ OCS: فوق 35 سنة، مدخنة، جلطات أو قلب، سرطان ثدي أو رحم، كبد.
+~ IUD: التهاب حوض أو STDs، نزيف شديد مع أنيميا، احتمال حمل، حمل سابق في الأنبوبة، سرطان رحم أو عنق رحم.
+~ ## عيوب مهمة
+~ IUD: نزيف وتقلصات. Injectable: انقطاع الدورة وتأخر الخصوبة من 4 إلى 8 شهور. Minipill: Spotting وفشل أعلى وحمل خارج الرحم.
+D 93 b | Define: Family planning | عرّفي تنظيم الأسرة | The practice that helps individuals or couples attain certain objectives | such as avoiding unwanted births | regulating the interval between pregnancies | and determining the number of children
+D 100 b | Define: Vasectomy | عرّفي تعقيم الرجل | Permanent surgical method (male sterilization) | in which the vas deferens is cut
+C 93 b n4 | Benefits of family planning for women: | فوايد تنظيم الأسرة للمرأة | Decrease maternal mortality and morbidity / Decrease mortality | Improve health and quality of life | Avoid complications of high parity | Support women's rights and education / Women's rights | Enjoyment of marital life
+C 94 b n4 | Advantages of oral contraceptives: | مميزات حبوب منع الحمل | Highly effective | Easily used | Reduce menstrual cramping | Reduce menstrual blood loss | Reduce iron deficiency anemia / Reduce anemia | Reduce risk of pelvic infection | Reduce ectopic pregnancy | Reduce risk of ovarian and uterine cancer
+C 97 b n4 | Advantages of IUD include: | مميزات اللولب | Highly effective | Long term | Easy to use | No re-supply problems | Reversible | Inexpensive | Very safe
+C 98 b n4 | Who should not use the IUD? | مين ممنوع من اللولب | Women with pelvic inflammatory disease / Pelvic infection | Sexually transmitted diseases | Heavy menstruation or abnormal bleeding with anemia / Heavy menstruation | Possible pregnancy | History of tubal pregnancy / Ectopic pregnancy | Cervical or uterine cancer
+C 97 b n3 | Contraindications of the injectable contraceptive: | موانع حقن منع الحمل | Suspected pregnancy / Pregnancy | Undiagnosed genital bleeding / Genital bleeding | History of malignancy / Malignancy | Cardiovascular disease
+M 98 b | The side effects of IUD include which of the following: | الآثار الجانبية للولب | Uterine bleeding | Painful uterine cramps | Risk of pelvic infection | *All the above
+M 97 b | Hormonal methods of contraception include the following except: | وسائل هرمونية ما عدا | Injectable contraceptives | Oral contraceptives | *Vasectomy | Norplant
+M 94 b | Combined oral contraceptives contain the following hormones: | هرمونات الحبوب المركبة | Luteinizing hormone and progesterone | Follicle stimulating hormone and estrogen | *Estrogen and progesterone | FSH and LH
+M 96 b | Advantages of the injectable contraceptive are all the following except: | مميزات الحقن ما عدا | Does not interfere with lactation | Most effective reversible | *Amenorrhea | Convenient, only every 3 months >> المحاضرة حاطاه في العيوب.
+M 99 b | All the following methods don't protect against sexually transmitted diseases except: | الوسيلة اللي بتحمي من الأمراض المنقولة | IUDs | *Spermicidal | Combined pills | Tubal ligation
+M 95 b | Side effects of oral contraceptive pills include: | الآثار الجانبية للحبوب | Venous thrombosis | Hypertension | Impaired glucose tolerance | *All of the above
+M 96 b | The side effects of progestin-only pills include: | آثار Minipill | Abdominal cramps | *Vaginal spotting | Risk of pelvic infection | All of the following
+M 93 b | Benefits of family planning for women include all the following except: | فوايد للمرأة ما عدا | Decrease maternal mortality and morbidity | Improve health and quality of life | Avoidance of complications of high parity | *Improve intellectual development >> دي فايدة للأطفال.
+M 97 | Norplant must be removed after: | نوربلانت يتشال بعد | 1 year | 3 years | *5 years | 10 years
+M 96 | DMPA injection is given every: | حقنة DMPA كل | Month | 2 months | *3 months | 6 months
+M 100 | After vasectomy, another method must be used for at least the first: | بعد تعقيم الرجل نستخدم وسيلة تانية لمدة | Week | Month | *3 months | Year
+T 98 b | Barrier methods of contraception include the condom. | الواقي من وسائل الحواجز | T
+T 97 b | IUD is one of the effective hormonal contraceptive methods. | اللولب وسيلة هرمونية | F >> وسيلة داخل الرحم.
+T 95 b | The minipill has estrogen but no progestin. | Minipill فيها إستروجين بس | F >> العكس: Progestin بس.
+T 55 b | The use of an intrauterine device may cause ectopic pregnancy. | اللولب ممكن يسبب حمل خارج الرحم | T
+T 98 b | A history of ectopic pregnancy is a contraindication of IUD use. | الحمل السابق خارج الرحم مانع للولب | T
+T 97 b | IUD is a contraceptive method with a high failure rate. | اللولب فشله عالي | F >> فعال جدًا.
+T 95 | The progestin-only pill does not affect lactation. | Minipill مبتأثرش على الرضاعة | T
+X 94 b | Match (additional exam sheet) | وصّلي (ورقة امتحان إضافية) | Vasectomy = Sterilization procedure of male | Multigravida = Woman in her second or subsequent pregnancy | Placenta previa = Abnormally situated placenta in lower uterine segment | Oral contraceptive = Can be used to regulate the menstrual cycle
+X 97 | Match the method with its description | وصّلي الوسيلة بوصفها | Norplant = Six silicone capsules under the skin of the arm | IUD = Plastic or metal device in the uterus | Condom = Thin rubber sheath | Tubal ligation = Fallopian tubes are closed | DMPA = Injection every 3 months
+E 93 b | Benefits of family planning for women | فوايد تنظيم الأسرة للمرأة | Decrease maternal mortality and morbidity | Improve health and quality of life | Avoid nutritional deficiency (anemia) | Avoid obstetric risks of high parity | Avoid medical disorders complicating pregnancy | Avoid gynecologic problems such as prolapse | Support women's rights, education and employment
+E 94 b | Advantages of oral contraceptives | مميزات حبوب منع الحمل | Highly effective when used properly and easily used | Reduce menstrual cramping and blood loss | Reduce iron deficiency anemia | Reduce risk of pelvic infection and ectopic pregnancy | Reduce risk of ovarian and uterine cancer | Protect against ovarian cysts and benign breast cysts
+E 98 b | Who should not use the IUD | مين ممنوع من اللولب | Pelvic inflammatory disease or STDs | Very heavy menstruation or abnormal bleeding with anemia | Possible pregnancy | History of tubal pregnancy | Cervical or uterine cancer
+E 98 b | Disadvantages (side effects) of IUD | عيوب اللولب | Insertion and removal require trained personnel | Insertion is sometimes painful | Irregular or heavy bleeding and anemia | Occasionally severe abdominal cramping
+E 96 b | Disadvantages of the progestin-only pill | عيوب Minipill | Higher pregnancy rate than combined OCS | Menstrual irregularity | Vaginal spotting | High rate of ectopic pregnancy

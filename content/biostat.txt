@@ -1,0 +1,124 @@
+@ biostat | إحصاء | Biostatistics | Biostatistics.pdf
+
+# 1 | Introduction & Variables | مقدمة وأنواع المتغيرات
+~ Statistics: جمع وتنظيم وتحليل وتفسير البيانات.
+~ Descriptive: وصف العينة. Inferential: استنتاج عن المجتمع من نتيجة العينة.
+~ ## المتغيرات (Variables)
+~ Qualitative (نوعي): Nominal من غير ترتيب (الجنس)، Ordinal بترتيب (شدة المرض، التقدير).
+~ Quantitative (كمي): Discrete أرقام منفصلة (عدد الأطفال)، Continuous أي قيمة (العمر، الضغط، السكر).
+~ الفرق: Variable هو الصفة (العمر)، Data هي القيمة (32 سنة)، Information هي المعنى.
+D 2 | Define: Statistics | عرّفي الإحصاء | The study of how to collect, organize, analyze and interpret data
+D 3 | Define: Descriptive statistics | عرّفي الإحصاء الوصفي | Techniques that help the investigator | organize, summarize and describe measures of a sample
+D 3 | Define: Inferential statistics | عرّفي الإحصاء الاستدلالي | Make statements about a population | by examining sample results
+D 4 | Define: Variable | عرّفي المتغير | Something whose value can vary | such as age, sex and blood type
+D 4 | Define: Data | عرّفي البيانات | The values you get when you measure a variable
+C 3 n2 | Types of statistics: | أنواع الإحصاء | Descriptive | Inferential
+C 5 n2 | Categorical (qualitative) variables are either: | المتغيرات النوعية | Nominal | Ordinal
+C 6 n2 | Metric (quantitative) variables are either: | المتغيرات الكمية | Continuous | Discrete
+M 6 | Sex (male/female) is a … variable. | الجنس متغير | *Qualitative nominal | Qualitative ordinal | Quantitative discrete | Quantitative continuous
+M 6 | Severity of disease (mild, moderate, severe) is a … variable. | شدة المرض متغير | Nominal | *Ordinal | Discrete | Continuous
+M 6 | The number of live births per mother is a … variable. | عدد الولادات متغير | Nominal | Ordinal | *Discrete | Continuous
+M 6 | Blood sugar level is a … variable. | مستوى السكر متغير | Nominal | Ordinal | Discrete | *Continuous
+M 3 | Making statements about a population from a sample is: | الاستنتاج عن المجتمع من عينة | Descriptive statistics | *Inferential statistics | Data presentation | Screening
+T 6 | Nominal variables are ranked in increasing or decreasing order. | المتغير الاسمي مرتب | F >> ده Ordinal.
+T 4 | "32 years" is data, while "age" is a variable. | 32 سنة بيانات والعمر متغير | T
+T 6 | Academic performance (good, very good, excellent) is a qualitative ordinal variable. | التقدير متغير نوعي مرتب | T
+T 6! | Pulse is a quantitative discrete variable. | النبض كمي منفصل | T >> ده نص المحاضرة، مع إن كتب تانية بتعتبره Continuous.
+X 6 | Match the variable with its type | وصّلي المتغير بنوعه | Sex = Nominal | Severity of disease = Ordinal | Number of cigarettes per day = Discrete | Blood pressure = Continuous
+E 2 | Importance of statistics in nursing research | أهمية الإحصاء | Helps to answer important research questions | Helps to choose tools suitable for a study | Plays a role in decision making
+
+# 2 | Presentation of Data | عرض البيانات
+~ Tables للتفاصيل، Graphs للانطباع السريع، Parameters ملخص رقمي دقيق للمقارنة.
+~ Pie وBar: للبيانات النوعية. Histogram: للمستمر، الأعمدة لازقة في بعض ومساحته 100%. Line: التغير مع الوقت (الوقت على المحور الأفقي). Scatter: علاقة متغيرين كميين.
+~ الجدول الجيد: رقم، عنوان، من 4 إلى 12 صف، عناوين للأعمدة والصفوف، مجاميع، نسب.
+C 7 n3 | Data can be presented by: | طرق عرض البيانات | Tables | Graphs | Parameters
+C 9 n4 | Types of graphs used in data presentation: | أنواع الرسوم | Pie chart | Bar chart | Map | Line chart | Histogram | Scatter diagram
+C 8 n4 | Characteristics of a good table: | صفات الجدول الجيد | Number of the table / Table number | Title | Suitable number of rows | Title for each column and row | Totals | Meaningful percent / Percent
+M 12 | Birth weights in a hospital are best presented by a: | أوزان المواليد تتعرض بـ | Bar diagram | Pie chart | *Histogram | Pictogram >> بيانات مستمرة (Continuous).
+M 11 | To show the trend of a variable over time we use: | التغير مع الوقت نستخدم | Pie chart | *Line chart | Histogram | Scatter diagram
+M 12 | The relation between height and weight is shown by: | علاقة الطول بالوزن نستخدم | Bar chart | Pie chart | Line chart | *Scatter diagram
+M 9 | The graph that shows percentages as segments of a circle is: | دايرة مقسومة نسب | *Pie chart | Bar chart | Histogram | Map
+M 12 | The total area of a histogram equals: | مساحة الـ Histogram | 50% | 75% | *100% | 200%
+M 8 | A table of two variables is called: | جدول فيه متغيرين | Simple table | *Contingency table | Frequency table | Life table
+M 35 | Students' heights were presented by a histogram because the data are: | اخترنا Histogram لأن الطول | Nominal data | Categorical data | *Continuous data | Discrete numerical data
+T 10 | In bar charts, the bars are separated by a space. | في Bar chart مسافة بين الأعمدة | T
+T 10 | Bar and pie charts are often used for qualitative data. | Bar وPie للبيانات النوعية | T
+T 7 | Graphs are used when details of data are needed. | الرسوم للتفاصيل | F >> للانطباع. التفاصيل في Tables.
+T 11 | In line charts, time is traditionally on the vertical axis. | الوقت على المحور الرأسي | F >> الأفقي.
+X 9 | Match the graph with its use | وصّلي الرسم باستخدامه | Pie chart = Shares of a whole | Histogram = Continuous variables | Line chart = Values over time | Scatter diagram = Relation between two variables | Bar chart = Categories with separated bars
+E 7 | Purposes and methods of data presentation | أهداف وطرق عرض البيانات | Find out common findings | Find out group variations | Tables when details are needed | Graphs when only impressions are needed | Parameters for precise mathematical summary
+
+# 3 | Measures of Central Tendency & Dispersion | المتوسطات والتشتت
+~ Mean: المجموع على العدد. Median: القيمة اللي في النص بعد الترتيب (لو العدد زوجي: متوسط الاتنين اللي في النص). Mode: الأكتر تكرارًا.
+~ Median مبيتأثرش بالقيم المتطرفة. Mode ممكن يبقى أكتر من واحد أو مفيش.
+~ Range: الأكبر ناقص الأصغر. IQR: Q3 - Q1. الوسيط هو Q2 وهو 50th percentile.
+~ ## الانحراف المعياري
+~ Mean ± 1 SD = 68.2%، ± 2 SD = 95.4%، ± 3 SD = 99.7%.
+~ ## Normal distribution
+~ شكل الجرس، متماثل، Mean = Median = Mode. الطبيعي: Mean وSD. المنحرف (Skewed): Median وIQR.
+D 14 | Define: Mean | عرّفي المتوسط | Sum of all the values divided by the number of values
+D 16 | Define: Median | عرّفي الوسيط | The middle number that divides the ordered data in two halves
+D 15 | Define: Mode | عرّفي المنوال | The value that occurs most often
+D 17 | Define: Range | عرّفي المدى | Difference between the largest and the smallest observation
+D 18 | Define: Standard deviation | عرّفي الانحراف المعياري | Indicates how much a set of values is spread around the mean | used for normally distributed data
+C 14 n3 | Measures of central tendency: | مقاييس النزعة المركزية | Mean | Median | Mode | Midrange
+C 17 n4 | Measures of dispersion: | مقاييس التشتت | Range | Standard deviation | Percentiles | Quartiles / Interquartile range
+C 18 n3 | Mean ± 1 SD includes …%, ± 2 SD …%, ± 3 SD …% of the data. | النسب مع 1 و2 و3 SD | 68.2 / 68 | 95.4 / 95 | 99.7
+C 36 n3 | Weights: 4.5, 4.5, 4.4, 2.7, 2.1, 3.2, 3.6. Mean = …, Median = …, Mode = … | احسبي المتوسط والوسيط والمنوال | 3.57 / 3.6 | 3.6 | 4.5 >> المجموع 25 على 7 = 3.57. بالترتيب: 2.1، 2.7، 3.2، 3.6، 4.4، 4.5، 4.5.
+M 34 | The median of 1, 2, 4, 6, 8, 10, 11, 13 is: | الوسيط | 6 | 8 | *7 | 10 >> العدد زوجي: (6 + 8) ÷ 2 = 7.
+M 34 | Ages: 32, 34, 35, 36, 36, 42, 44, 46, 48, 52. The mean is: | المتوسط | 36 | 38.5 | 40 | *40.5 >> المجموع 405 على 10.
+M 35 | Children per family: 2, 3, 4, 4, 5, 6. The mean is: | متوسط عدد الأطفال | 2 | 3.5 | *4 | 4.5 >> المجموع 24 على 6.
+M 35 | Which can have more than one value? | مين ممكن يبقى له أكتر من قيمة | The mean | The range | *The mode | The median
+M 36 | After arranging the data, the value of the middle observation is the: | القيمة اللي في النص بعد الترتيب | Mean | Mode | *Median | Mean deviation
+M 36 | Ages: 32, 32, 36, 48, 34, 46, 35, 44, 36, 32. The mode is: | المنوال | *32 | 34 | 36 | 44
+M 18 | The mean weight is 80 kg and SD is 5 kg. 95.4% of patients weigh between: | 95.4% وزنهم بين | 75 and 85 | *70 and 90 | 65 and 95 | 60 and 100 >> 80 ± 2 × 5.
+M 24 | Skewed data are reported by: | البيانات المنحرفة نستخدم | Mean and SD | *Median and interquartile range | Mode only | Range only
+M 20 | The 50th percentile equals the: | المئيني 50 يساوي | Mean | *Median | Mode | Range
+M 22 | The interquartile range equals: | IQR يساوي | Q2 − Q1 | *Q3 − Q1 | Q3 − Q2 | Q3 + Q1
+M 20 | The 95th percentile of birth weight is 3.8 kg. This means: | المئيني 95 هو 3.8 يعني | 95% weigh more than 3.8 kg | *95% weigh less than 3.8 kg | 5% weigh less than 3.8 kg | The mean is 3.8 kg
+M 17 | The simplest measure of variation is: | أبسط مقياس تشتت | *Range | Standard deviation | Percentile | Quartile
+T 16 | The median is sensitive to extreme values. | الوسيط بيتأثر بالقيم المتطرفة | F
+T 23 | In a normal distribution, mean, median and mode are equal. | في التوزيع الطبيعي التلاتة متساويين | T
+T 15 | There may be no mode in the data. | ممكن ميبقاش فيه منوال | T
+T 19 | A larger SD means a wider spread of data. | SD أكبر يعني تشتت أكبر | T
+T 23 | The normal distribution curve means the distribution of healthy people. | المنحنى الطبيعي يعني ناس أصحاء | F >> "Normal" تخص توزيع القيم.
+T 13 | A descriptive value for a population is called a statistic. | قيمة المجتمع اسمها Statistic | F >> اسمها Parameter. وStatistic للعينة.
+X 21 | Match the quartile with its value | وصّلي الربيع بقيمته | Q1 = 25% | Q2 = Median | Q3 = 75% | IQR = Q3 − Q1
+E 22 | Characteristics of the normal distribution curve | صفات منحنى التوزيع الطبيعي | Bell shaped with most values near the mean | Symmetrical around the mean | Mean, median and mode are equal | Mean ± 1 SD = 68% of observations | Mean ± 2 SD = 95% of observations | Not the distribution of healthy people
+
+# 4 | Hypothesis Testing & Analysis | اختبار الفرضيات والتحليل
+~ H0 (Null): مفيش فرق. H1 (Alternative): فيه فرق. لو رفضنا H0 يبقى النتيجة Statistically significant.
+~ P value: احتمال إن الفرق حصل بالصدفة. 0.05 يعني 1 من 20. كل ما قل كل ما النتيجة أقوى.
+~ ## اختيار الاختبار
+~ نوعي بين مجموعتين: Chi square. كمي طبيعي: Independent t-test. كمي غير طبيعي: Mann-Whitney. علاقة كمي بكمي: Pearson correlation.
+D 25 | Define: Null hypothesis | عرّفي الفرضية الصفرية | The hypothesis being tested | usually a hypothesis of no difference
+D 25 | Define: Alternative hypothesis | عرّفي الفرضية البديلة | The hypothesis you set out to investigate | contradicts the null hypothesis
+D 25 | Define: P value | عرّفي قيمة P | Probability of any observed difference having happened by chance
+C 25 n2 | Types of hypothesis: | أنواع الفرضيات | Null hypothesis / Null | Alternative hypothesis / Alternative
+M 26 | P = 0.05 means the probability that the difference happened by chance is: | P = 0.05 يعني | 1 in 5 | 1 in 10 | *1 in 20 | 1 in 100
+M 27 | To compare smokers and non-smokers regarding chronic bronchitis we use: | مقارنة نوعي بين مجموعتين | *Chi square test | Independent t-test | Mann-Whitney test | Pearson correlation
+M 27 | To compare heart rate between two groups with normal data we use: | مقارنة كمي طبيعي | Chi square test | *Independent sample t-test | Mann-Whitney test | Pearson correlation
+M 27 | To compare two groups with non-normal quantitative data we use: | مقارنة كمي غير طبيعي | Chi square test | t-test | *Mann-Whitney test | Pearson correlation
+M 27 | The association between age and creatinine level is tested by: | علاقة العمر بالكرياتينين | Chi square | t-test | Mann-Whitney | *Pearson correlation
+T 26 | The lower the P value, the higher the significance. | P أقل يعني أهمية أعلى | T
+T 25 | The null hypothesis states that there is a difference between groups. | الفرضية الصفرية فيه فرق | F >> مفيش فرق.
+T 25 | A finding is statistically significant if the null hypothesis is accepted. | النتيجة مهمة لو قبلنا H0 | F >> لو رفضناها.
+X 27 | Match the test with its use | وصّلي الاختبار باستخدامه | Chi square = Qualitative variable between 2 groups | t-test = Normal quantitative variable between 2 groups | Mann-Whitney = Non-normal quantitative variable | Pearson = Correlation between 2 quantitative variables
+
+# 5 | Screening Tests | اختبارات المسح
+~ Screening: فحص ناس شكلهم سليم لاكتشاف المرض بدري.
+~ Sensitivity = A / (A + C): إيجابي في المرضى. Specificity = D / (D + B): سلبي في الأصحاء.
+~ مرض خطير ومينفعش يفوتنا (سرطان): Sensitivity عالية. مرض فيه وصمة أو قلق (HIV): Specificity عالية.
+~ مفيش اختبار 100% في الاتنين.
+D 28 | Define: Screening test | عرّفي اختبار المسح | Tests done among apparently well people | to detect early (asymptomatic) disease or its precursors
+D 30 | Define: Sensitivity | عرّفي الحساسية | How often the test is positive in people who have the disease
+D 30 | Define: Specificity | عرّفي النوعية | How often the test is negative in healthy people
+C 29 n4 | Criteria for a good screening test: | شروط اختبار المسح الجيد | Simple and quick / Simple | Can be done by paramedics | Safe | Inexpensive | Acceptable | Reliable | Valid and accurate / Valid
+M 30 | Sensitivity is calculated by: | معادلة الحساسية | *A / (A + C) | D / (D + B) | A / (A + B) | C / (C + D)
+M 31 | Specificity is calculated by: | معادلة النوعية | A / (A + C) | *D / (D + B) | A / (A + B) | B / (B + D)
+M 32 | For a serious treatable disease such as cancer, we prefer a test with high: | للسرطان نختار اختبار عالي في | *Sensitivity | Specificity | Cost | P value
+M 33 | For a disease with stigma such as HIV, we prefer a test with high: | للـ HIV نختار اختبار عالي في | Sensitivity | *Specificity | Range | Variation
+M 29 | The definitive diagnostic test used for comparison is the: | الاختبار المرجعي اسمه | Screening test | *Gold standard | Null test | Pilot test
+T 28 | Screening is done for people with clear symptoms. | المسح للناس اللي عندها أعراض | F >> للناس اللي شكلها سليم.
+T 32 | A test with 100% sensitivity and 100% specificity does not exist. | مفيش اختبار كامل | T
+E 29 | Benefits and criteria of a good screening test | فوايد وشروط اختبار المسح | Early detection and medical referral | Early diagnosis and treatment with better outcome | Simple, quick and safe | Inexpensive | Acceptable to the population | Reliable, valid and accurate

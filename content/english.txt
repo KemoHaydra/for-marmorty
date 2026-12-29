@@ -1,0 +1,203 @@
+@ english | إنجليزي | English Language | English Language.pdf
+
+# 1 | Writing & Punctuation | الكتابة والترقيم
+~ خطوات البراجراف: اختاري الموضوع، Topic sentence (موضوع + Controlling idea)، دعمي بأمثلة، Concluding sentence، ومراجعة.
+~ ## علامات الترقيم
+~ Apostrophe (') للاختصار والملكية. Colon (:) قبل قايمة أو للوقت. Semicolon (;) بين جملتين مستقلتين. Comma (,) بين عناصر.
+~ ## أخطاء الجمل
+~ Fragment: جملة ناقصة. Comma splice: جملتين كاملتين بينهم فاصلة بس. Fused sentence: جملتين من غير أي علامة.
+D 15 | Define: Topic sentence | عرّفي الجملة الرئيسية | Sentence that states the main idea of the paragraph | contains a topic and a controlling idea
+C 15 n2 | A good topic sentence contains a … and a … | الجملة الرئيسية فيها | Topic | Controlling idea
+C 22 n3 | Three common sentence problems are: | أخطاء الجمل الثلاثة | Fragments / Fragment | Comma splices / Comma splice | Fused sentences / Fused sentence
+M 20 | Which mark is used to show possession (Jane's room)? | علامة الملكية | Comma | *Apostrophe | Colon | Hyphen
+M 20 | Which mark separates hours and minutes? | علامة بين الساعات والدقايق | Semicolon | *Colon | Comma | Period
+M 21 | Two independent clauses can be separated by a: | بين جملتين مستقلتين | Comma only | *Semicolon | Apostrophe | Question mark
+M 24 | "He was tired, he went home." This is a: | نوع الخطأ | Fragment | *Comma splice | Fused sentence | Correct sentence
+M 22 | "While Americans keep recycling the same cliches." This is a: | نوع الخطأ | *Fragment | Comma splice | Fused sentence | Correct sentence
+M 24 | "He became a leader he served his country well." This is a: | نوع الخطأ | Fragment | Comma splice | *Fused sentence | Correct sentence
+M 16 | The concluding sentence should: | الجملة الختامية | Add a new idea | *Restate the topic sentence or summarize | Ask a question | Give an example
+M 21 | Choose the correct punctuation: | اختاري الترقيم الصح | what are you doing next weekend. | What are you doing next weekend! | *What are you doing next weekend? | what are you doing next weekend
+M 21 | Choose the correct punctuation: | اختاري الترقيم الصح | We had a great time in france the kids enjoyed it. | *We had a great time in France. The kids really enjoyed it. | we had a great time in France, the kids enjoyed it | We had a great time in France the kids. Enjoyed it.
+T 17 | Proofreading is the last step in writing a paragraph. | المراجعة آخر خطوة | T
+T 20 | Quotation marks show words exactly as they were said. | علامات التنصيص للكلام بنصه | T
+X 20 | Match the mark with its use | وصّلي العلامة باستخدامها | Period = End of a statement | Question mark = End of a question | Exclamation point = Excitement or emphasis | Comma = Separate items in a list | Colon = Before a list or quote
+E 15 | Steps of writing a good paragraph | خطوات كتابة براجراف | Decide the topic | Develop a topic sentence | Demonstrate your point with facts and examples | Conclude with a concluding sentence | Look over and proofread
+
+# 2 | Past Continuous | الماضي المستمر
+~ التكوين: was / were + verb-ing. (الكتاب كاتب التكوين غلط في صفحة 28، والأمثلة نفسها صح.)
+~ الاستخدام: حدث كان شغال في وقت معين، أو حدث طويل قطعه حدث قصير (Past simple).
+~ When + ماضي بسيط، While + ماضي مستمر.
+~ أفعال مبتاخدش ing: know، like، love، want، need، believe، understand.
+M 31 | It … when I left home this morning. | اختاري الزمن الصح | snowed | *was snowing | is snowing | has snowed
+M 31 | My brother was talking on the phone when I … | اختاري الزمن الصح | was arriving | *arrived | arrive | had arriving
+M 32 | We were climbing the wall when the gardener … us. | اختاري الزمن الصح | was seeing | sees | *saw | seen
+M 32 | Susan was playing the piano while Mary … | اختاري الزمن الصح | sang | sings | *was singing | has sung
+M 31 | Choose the correct sentence: | اختاري الجملة الصح | They were knowing each other very well. | *They knew each other very well. | They was knowing each other. | They were know each other.
+M 32 | … you listening to the teacher when she explained? | اختاري الفعل المساعد | Was | Did | *Were | Are
+C 32 | Vicky (have) … a beautiful dream when the alarm clock rang. | صرّفي الفعل | was having
+C 32 | The scientists were working when they (discover) … the new drug. | صرّفي الفعل | discovered
+C 32 | As he was running for the bus, he (collide) … with a street lamp. | صرّفي الفعل | collided
+C 32 | When I arrived at the cinema, my friends (wait) … for me. | صرّفي الفعل | were waiting
+C 32 | While he was carrying a suitcase, he (drop) … it on his foot. | صرّفي الفعل | dropped
+T 30 | In "She was eating when the phone rang", the longer action is "was eating". | الحدث الأطول was eating | T
+T 29 | The question of "It was raining" is "Did it raining?". | السؤال Did it raining | F >> Was it raining?
+
+# 3 | Present Perfect | المضارع التام
+~ التكوين: have / has + V3.
+~ الاستخدام: بدأ في الماضي ولسه مستمر، فترة لسه مخلصتش، تكرار، حدث لسه حاصل (just)، أو وقت مش مهم.
+~ كلمات: since (بداية)، for (مدة)، just، already، yet، ever، never.
+~ لو فيه وقت محدد في الماضي (yesterday، ago، last، in 1972) نستخدم Past simple.
+M 42 | They … their exams yesterday. | اختاري الزمن الصح | have written | *wrote | write | had been writing
+M 42 | I … anything since breakfast. | اختاري الزمن الصح | didn't eat | *haven't eaten | don't eat | wasn't eating
+M 42 | Mark Spitz … seven Olympic gold medals in 1972. | اختاري الزمن الصح | has won | wins | *won | have won
+M 43 | We … to your sister for a long time. | اختاري الزمن الصح | didn't speak | *haven't spoken | aren't speaking | don't speak
+M 38 | She has worked in the bank … five years. | اختاري الكلمة الصح | since | *for | ago | yet
+M 38 | I have lived in Bristol … 1984. | اختاري الكلمة الصح | for | *since | ago | in
+M 39 | Have you done your homework …? | اختاري الكلمة الصح | just | ago | *yet | since
+C 39 | Three people (leave) … the company this week. | صرّفي الفعل | have left
+C 39 | I (write) … three letters already. | صرّفي الفعل | have written / 've written
+C 39 | He (be) … here since eight o'clock. | صرّفي الفعل | has been / 's been
+C 42 | I (meet) … the company manager two weeks ago. | صرّفي الفعل | met
+C 42 | We (not see) … the new film yet. | صرّفي الفعل | haven't seen / have not seen
+C 42 | My uncle (arrive) … in Lisbon last night. | صرّفي الفعل | arrived
+C 43 | Yesterday I (lose) … my wallet. | صرّفي الفعل | lost
+C 39 | This is the nicest restaurant I (see) … | صرّفي الفعل | have seen / have ever seen / 've seen
+T 38 | "I have just finished my work" describes a very recent action. | just لحدث لسه حاصل | T
+T 42 | We use the present perfect with "yesterday". | نستخدم المضارع التام مع yesterday | F >> Past simple.
+
+# 4 | Present Perfect Continuous | المضارع التام المستمر
+~ التكوين: have / has + been + verb-ing.
+~ الاستخدام: مدة من الماضي لحد دلوقتي، أو lately وrecently.
+~ مع أفعال زي have (يملك) وknow نستخدم المضارع التام العادي.
+M 48 | They … for the last hour. | اختاري الزمن الصح | talk | are talking | *have been talking | talked
+M 49 | Choose the correct sentence: | اختاري الجملة الصح | Sam has been having his car for two years. | *Sam has had his car for two years. | Sam is having his car for two years. | Sam have had his car for two years.
+M 48 | James … at the university since June. | اختاري الزمن الصح | teaches | is teaching | *has been teaching | was teaching
+M 49 | Recently, I … really tired. | اختاري الزمن الصح | feel been | *have been feeling | am feel | had feel
+C 51 | It is already 9:30 PM and I (wait) … here for over an hour. | صرّفي الفعل | have been waiting / 've been waiting
+C 50 | We (sit) … here for over half an hour staring at him. | صرّفي الفعل | have been sitting / 've been sitting
+C 50 | I think the waiter (forget) … us. | صرّفي الفعل | has forgotten
+C 49 | She (watch) … too much television lately. | صرّفي الفعل | has been watching / 's been watching
+T 47 | The present perfect continuous is formed by have/has + been + verb-ing. | التكوين have/has + been + ing | T
+
+# 5 | Past Perfect | الماضي التام
+~ التكوين: had + V3. النفي: hadn't + V3.
+~ الاستخدام: حدث خلص قبل حدث تاني في الماضي. الأول had + V3، والتاني Past simple.
+~ كلمات: by the time، before، after، already، because.
+M 61 | The thieves had already spent the money when the police … them. | اختاري الزمن الصح | had caught | *caught | catch | have caught
+M 62 | The car stopped because we … out of petrol. | اختاري الزمن الصح | ran been | have run | *had run | run
+M 62 | By the time I met John, he … college. | اختاري الزمن الصح | leaves | has left | *had left | was leave
+M 58 | I had finished lunch when they … | اختاري الزمن الصح | had arrived | *arrived | arrive | have arrived
+M 62 | He felt very ill because he … well. | اختاري الزمن الصح | hasn't slept | doesn't sleep | *hadn't slept | isn't sleeping
+C 61 | My aunt flew to Paris last year. She (never / go) … on a plane before that. | صرّفي الفعل | had never gone / had never been
+C 61 | She didn't want to go to the cinema because she (already / see) … the film. | صرّفي الفعل | had already seen
+C 61 | We knew her address because she (tell) … us. | صرّفي الفعل | had told
+C 62 | When we got home, my wife realized she (lose) … her purse. | صرّفي الفعل | had lost
+C 62 | After I (buy) … my new computer, I discovered that I didn't have enough money. | صرّفي الفعل | had bought
+C 62 | It was half past three and we still (not / eat) … lunch. | صرّفي الفعل | hadn't eaten / had not eaten
+C 51 | By the time he finally arrived yesterday, I (wait) … for over an hour. | صرّفي الفعل | had been waiting
+T 56 | The past perfect is formed by had + past participle. | التكوين had + V3 | T
+X 56 | Match the tense with its form | وصّلي الزمن بتكوينه | Past continuous = was / were + verb-ing | Present perfect = have / has + past participle | Present perfect continuous = have / has + been + verb-ing | Past perfect = had + past participle
+
+# 6 | Mixed Tenses | مراجعة الأزمنة
+~ every Monday وusually: مضارع بسيط. now وShhh وLook: مضارع مستمر.
+~ yesterday وago: ماضي بسيط. since وfor وnever: مضارع تام. by the time + ماضي: ماضي تام.
+M 65 | Be quiet! John … | اختاري الزمن الصح | sleeps | *is sleeping | slept | has slept
+M 65 | Every Monday, Sally … her kids to football practice. | اختاري الزمن الصح | is driving | drove | *drives | has driven
+M 66 | I … a mystery movie when the electricity went out. | اختاري الزمن الصح | watched | *was watching | have watched | watch
+M 71 | Sam … in San Diego a week ago. | اختاري الزمن الصح | has arrived | *arrived | arrives | had arrive
+M 71 | My best friend and I … each other for over fifteen years. | اختاري الزمن الصح | knew | are knowing | *have known | know
+M 72 | Sam is from Colorado, so he … the ocean. | اختاري الزمن الصح | never saw | *has never seen | had never see | never sees been
+M 73 | By the time I got to the office, the meeting … without me. | اختاري الزمن الصح | has begun | began been | *had already begun | begins
+C 66 | The Titanic was crossing the Atlantic when it (strike) … an iceberg. | صرّفي الفعل | struck
+C 72 | In the last hundred years, traveling (become) … much easier. | صرّفي الفعل | has become
+C 73 | Since I began acting, I (perform) … in two plays. | صرّفي الفعل | have performed
+C 72 | When I arrived home last night, I discovered that Jane (prepare) … a beautiful dinner. | صرّفي الفعل | had prepared
+C 65 | Usually, I (work) … as a secretary at ABT. | صرّفي الفعل | work
+C 65 | Don't forget your umbrella. It (rain) … | صرّفي الفعل | is raining
+
+# 7 | Reading: Term One Passages | قطع الترم الأول
+~ 8 قطع: Ancient Egypt (ص 33)، China's One Child (40)، Conversation (44)، Technology (52)، Life Balance (59)، Sleeping Tricks (63)، Stress (68)، Mistakes (74).
+~ Vizier: كبير الوزراء، بيمثل الفرعون في الإدارة والخزانة والقضاء.
+~ One-child policy: بدأت 1979، ومخالفتها غرامات، والطفل ميتحسبش في التعليم والعلاج.
+~ Active listening: انتباه، لغة جسد، استيضاح، تقدير المشاعر.
+~ The four C's: Communication، Creativity، Collaboration، Critical thinking.
+~ Sleep hygiene: عادات نوم صحية. الضلمة بتزود Melatonin، والرياضة بتزود Serotonin وتقلل Cortisol.
+M 33 | The powerful chief minister who served the Pharaoh was the: | كبير وزراء الفرعون | Scribe | *Vizier | Priest | Overseer
+M 33 | The majority of the ancient Egyptian population were: | أغلب المصريين القدماء كانوا | Scribes | Nobles | *Farmers | Priests
+M 33 | The sun god in ancient Egypt was: | إله الشمس | Isis | Horus | *Ra | Osiris
+M 40 | China's stronger population program was made in: | برنامج الصين الأقوى بدأ | 1949 | 1969 | *1979 | 1999
+M 40 | An unauthorized birth in China causes: | الولادة من غير تصريح تسبب | Free education | *High fines | Retirement pension | Medical care
+M 44 | Good questions in conversation should be: | الأسئلة الجيدة تكون | Answered by yes or no | *Open-ended | Unclear | Very long
+M 44 | Conversation is compared to a game of: | المحادثة زي لعبة | Football | Chess | *Ping pong | Cards
+M 52 | The four C's include all except: | الـ4 C's ما عدا | Communication | Creativity | Collaboration | *Competition
+M 54 | A website on which users modify content collaboratively is a: | موقع المستخدمين بيعدلوا فيه | Blog | Podcast | *Wiki | E-reader
+M 59 | Work-life imbalance results in: | عدم التوازن يؤدي إلى | Higher productivity | *Depression and high stress | More free time | Fewer conflicts
+M 63 | The hormone boosted by darkness is: | هرمون بيزيد مع الضلمة | Cortisol | *Melatonin | Serotonin | Insulin
+M 64 | Caffeine should be avoided before bedtime by at least: | نمنع الكافيين قبل النوم بـ | 1 hour | 3 hours | *6 hours | 12 hours
+M 68 | The doctor said the writer's stomach pain was probably due to: | سبب ألم البطن | Food | Infection | *Stress | Cold
+M 69 | The most important advice in the stress passage was to: | أهم نصيحة في قطعة التوتر | Change the boss | *Accept things you can't change | Eat more sweets | Take the train
+T 41 | Chinese couples from ethnic minorities may have more than one child. | الأقليات مسموح لهم أكتر من طفل | T
+T 41 | Chinese women avoid obstetric services because there is no good medical care. | بيتجنبوا الخدمات لسوء الرعاية | F >> خوفًا من الضغط للإجهاض أو الغرامات.
+T 41 | The world population is about five times China's population. | سكان العالم حوالي 5 أضعاف الصين | T
+T 34 | Women in ancient Egypt could own and sell property. | المرأة كانت تقدر تملك وتبيع | T
+T 60 | People work longer hours partly because they worry about losing their jobs. | بيشتغلوا أكتر خوفًا على وظايفهم | T
+T 60 | Employees might ignore personal interests if there is a poor work-life balance. | ممكن يهملوا اهتماماتهم | T
+T 60 | Only the company is responsible for overwork. | الشركة بس مسؤولة | F >> الموظف كمان بيختار.
+T 74 | Making mistakes can be completely avoided. | ممكن نتجنب الغلط تمامًا | F >> لا مفر منه (Inevitable).
+C 70 | The writer started avoiding a daily stressful situation by … to work. (max 3 words) | كان بيروح الشغل إزاي | catching a bus / getting a bus / taking a bus / catching the bus
+C 70 | Some people are better at keeping … in difficult situations. | بيفضلوا إيه في المواقف الصعبة | calm / calm and in control / in control
+C 63 | Having healthy sleep habits is called good sleep … | عادات النوم الصحية اسمها | hygiene
+X 53 | Synonyms: Technology passage | مرادفات قطعة التكنولوجيا | Aspect = Side | Enthusiasm = Interest, excitement | Embed = Root, fix in | Incorporate = Include, integrate | Foster = Enhance | Draw on = Make use of | Beneficial = Helpful | Thesaurus = Dictionary
+X 75 | Synonyms: Mistakes passage | مرادفات قطعة الأخطاء | Inevitable = Cannot be avoided | Handle = Deal with | Evolutionary = Changing | Ebb and flow = Ups and downs | Ongoing = Continuous | Humble = Modest | Hasten = Speed something | Trial and error = Experiment
+X 54 | Match the word with its definition | وصّلي الكلمة بتعريفها | E-reader = Device for reading digital books | Podcast = Series of digital audio files to download | Online forum = Message board for discussion | Blog = Diary-style website posts | Wiki = Website users edit together
+E 44 | How can you be an active listener? | إزاي تبقي مستمعة جيدة | Pay full attention | Use body language: nod, smile, eye contact | Give verbal clues such as "I see" | Ask for clarification | Acknowledge feelings | Check understanding
+E 63 | Mention some good sleep habits | اذكري عادات نوم جيدة | Lower the room temperature | Keep a regular schedule | Daylight in the day and darkness at night | Watch what and when you eat | Relaxing music | Exercise during the day | Turn off electronics | Limit caffeine
+E 59 | How can employers promote work-life balance? | إزاي الشركة تدعم التوازن | Provide flex time | Maternity leave | Telecommuting | Recreation or exercise facilities | Educate workers on its importance
+E 40 | What are the disadvantages of the one-child policy? | عيوب سياسة الطفل الواحد | Killing of female infants in some cases | Men outnumber women | Abortions | Women avoid obstetric services from fear | Lack of children to work and support parents in the country
+E 75 | What are some benefits of making mistakes? | فوايد الغلط | Point us to something we did not know | Deepen our knowledge | Teach us more about others | Teach us forgiveness | Invite us to better choices | Make us more humble
+
+# 8 | Writing & Translation | براجراف وترجمة
+~ في الترجمة: ترجمي المعنى جملة جملة، وابدأي بالفعل في العربي.
+~ في البراجراف: Topic sentence، ثم 3 أفكار بـ First, Second, Finally، ثم خاتمة بـ In conclusion.
+E 35 | Translate into Arabic the passage about farmers (book page 35) | ترجمي فقرة الفلاحين صفحة 35 | كان الفلاحون يمثلون أغلبية السكان كما في كل المجتمعات القديمة | كانت الأرض ملكًا للفرعون أو المعابد الغنية أو عائلة نبيلة | كان الفلاحون يدفعون ضريبة عمل | كان عليهم أحيانًا العمل في مشروعات عامة كالري والبناء
+E 60 | Translate into Arabic the passage about work-life balance (book page 60) | ترجمي فقرة التوازن صفحة 60 | التوازن بين العمل والحياة يعني التوازن بين عمل الشخص وحياته الشخصية | الجوانب الأخرى قد تكون اهتمامات شخصية أو الأسرة أو أنشطة اجتماعية وترفيهية | يعمل كثيرون ساعات أطول ويأخذون إجازات أقل بسبب العولمة وفقدان الأمان الوظيفي | نتيجة لذلك يقل الوقت المخصص للأسرة وتطوير الذات | عدم التوازن يؤدي إلى قلة الإنتاجية والاكتئاب والضغط والإرهاق
+E 64 | Translate into Arabic the passage about sleep (book page 64) | ترجمي فقرة النوم صفحة 64 | صعوبة النوم ليست محبطة فقط بل قد تؤثر على صحتك العقلية والجسدية | قلة النوم لها آثار سلبية على المخ والجسم مثل التعلم والذاكرة والمزاج | عادات النوم الصحية تصنع فرقًا كبيرًا في جودة حياتك | تُعرف عادات النوم الصحية بنظافة النوم الجيدة | تساعدك على الشعور الجيد وتجعل جسمك ومخك يعملان بشكل سليم
+E 65 | Write a paragraph: The importance of sleep | براجراف عن أهمية النوم | Topic sentence: Sleep is essential for our health | It improves memory, learning and mood | Poor sleep affects the body and brain | Good habits: regular schedule, dark room, less caffeine | Conclusion: therefore, we should sleep well every night
+E 60 | Write a paragraph: The importance of work-life balance | براجراف عن التوازن بين العمل والحياة | Topic sentence: Everyone needs time for both work and personal life | Balance gives time for family and interests | Imbalance causes stress and depression | Companies can help with flexible time | Conclusion: in conclusion, balance makes us happier and more productive
+E 70 | Write a paragraph: What makes you stressed and how can you overcome it? | براجراف عن التوتر | Topic sentence: Stress is a part of everyday life | Causes: money, work, exams, family problems | Healthy diet and exercise | Accept things you cannot change | Talk to a friend | Conclusion: thus, managing stress makes life better
+E 46 | Write a paragraph: Strategies I use while speaking with others | براجراف عن استراتيجيات المحادثة | Topic sentence: Good conversation needs give and take | Ask open-ended follow-up questions | Listen actively with eye contact and nodding | Check understanding | Conclusion: these strategies help me communicate well
+
+# 9 | Term Two Grammar | جرامر الترم التاني (إضافي)
+~ الكتاب كاتب إن الجزء ده للترم التاني (من صفحة 77). ذاكريه بس لو عليكي.
+~ If الأولى: If + مضارع بسيط، will + مصدر. التانية: If + ماضي، would + مصدر. التالتة: If + had + V3، would have + V3. الصفرية: مضارع مع مضارع.
+~ Passive: مفعول + be بنفس الزمن + V3.
+~ Compound: جملتين مستقلتين بـ and, but, or, so. Complex: مستقلة + تابعة بـ because, when, if, who.
+M 79 | If the class is full, we … another one. | اختاري الصح | found | *will find | would find | had found
+M 81 | If I … you, I wouldn't worry. | اختاري الصح | am | *were | will be | had been
+M 87 | If you had studied, you … the test. | اختاري الصح | will pass | would pass | *would have passed | passed
+M 88 | If water boils, it … into steam. | اختاري الصح | would change | *changes | changed | will changed
+M 93 | A storm destroyed the cottage. (Passive) | حوّلي لمبني للمجهول | The cottage is destroyed by a storm. | *The cottage was destroyed by a storm. | The cottage has destroyed by a storm. | The cottage were destroyed.
+M 93 | They will buy our house. (Passive) | حوّلي لمبني للمجهول | *Our house will be bought. | Our house will buy. | Our house would bought. | Our house is bought.
+M 114 | "She cooked and he cleaned." is a: | نوع الجملة | Simple sentence | *Compound sentence | Complex sentence | Fragment
+M 114 | "My mom smiled when I made dinner." is a: | نوع الجملة | Simple sentence | Compound sentence | *Complex sentence | Fragment
+C 103 | A holiday by the sea is (good) … than a holiday in the mountains. | اكتبي المقارنة | better
+C 103 | This is the (interesting) … book I have ever read. | اكتبي التفضيل | most interesting
+C 109 | The boy is loud. He shouts … | حولي لظرف | loudly
+C 109 | She is a good dancer. She dances really … | حولي لظرف | well
+
+# 10 | Term Two Readings | قطع الترم التاني (إضافي)
+~ القطع دي مكانها في الكتاب بعد فاصل الترم التاني (صفحة 77). بس الفهرس (صفحة 5) حاطط Time Management وThe Sun في الترم الأول، فاسألي الدكتور عليهم.
+~ Time management: Urgent محتاج انتباه فوري، Important ليه عواقب.
+~ Maslow: Physiological، Safety، Love، Esteem، Self-actualization.
+~ Blue moon: تاني بدر في نفس الشهر، والتعبير معناه نادر جدًا.
+M 83 | Picking your children up from school is: | تجيبي أولادك من المدرسة | Urgent only | Important only | *Both urgent and important | Neither
+M 89 | According to Maslow, the most basic needs are: | أهم احتياجات عند ماسلو | Safety | *Physiological | Esteem | Self-actualization
+M 118 | A blue moon happens when: | Blue moon يحصل لما | The moon is blue | *There are two full moons in one month | We cannot see the moon | We see a small part of the moon
+M 119 | The best antonym for "rare" is: | عكس rare | *Common | Strange | Colorful | Infrequent
+M 105 | "Core" most closely means: | معنى core | *Center | Gas | Surface | Temperature
+T 130 | The selfie is described as twice as lethal as shark attacks. | السيلفي ضعف خطر القرش | T
+T 130 | Three Russians died taking a selfie with a hand grenade. | 3 روس ماتوا بقنبلة | F >> اتنين.
+T 130 | An American man fell off a cliff in South Africa. | راجل أمريكي وقع | F >> ست أمريكية.
+X 130 | Synonyms: Selfies passage | مرادفات قطعة السيلفي | Hazard = Danger | Ubiquitous = Very common | Lethal = Deadly | Resulted in = Lead to | Circumstances = Situations | Latest = Most recent | Reporters = Journalists | Alone = Exclusively
+X 89 | Match Maslow's need with its example | وصّلي احتياج ماسلو بمثاله | Physiological = Food and sleep | Safety = Security and order | Love and belongingness = Friendship | Esteem = Achievement and respect | Self-actualization = Realizing personal potential
+E 123 | Five traits of successful people | 5 صفات للناجحين | Aspiration: clear goals | Drive: motivation to reach goals | Willingness to learn | Patience | Discipline

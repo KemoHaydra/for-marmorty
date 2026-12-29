@@ -1,0 +1,95 @@
+@ health-ed | تثقيف صحي | Health Education Strategies | Nurse Health Education.pdf
+
+# 1 | Introduction & Health Educator | مقدمة والمثقف الصحي
+~ Health education: نقل معلومات صحية للفئة المستهدفة.
+~ الهدف: وصول الناس لأفضل صحة بمجهودهم ومبادرتهم.
+~ المكونات 6: Educator، Message، Recipient، Methods، Material، Planning/Implementing/Evaluating.
+~ المثقف: دكاترة، ممرضات، أخصائيين، مدرسين، الأهل، قادة المجتمع. لازم يكون متحمس، مدرب على التواصل، قدوة، ديمقراطي، وكلامه بسيط.
+D 2 | Define: Health education | عرّفي التثقيف الصحي | Process of transmission of health related information | to the target group (audience)
+D 5 | Define: Health educator | عرّفي المثقف الصحي | The person responsible for giving the message of education
+C 5 n4 | Components of health education: | مكونات التثقيف الصحي | Health educator / Educator | Health education message / Message | Recipient | Methods of health education / Methods | Health education material / Material | Planning, implementing and evaluating / Planning
+C 6 n4 | Requirements of the health educator: | شروط المثقف الصحي | Motivated | Know the topic / Expert | Know the target group | Trained in communication skills / Communication skills | Popular and influential / Influential personality | Good model for healthy behavior / Good model | Speaks clearly and simply | Democratic
+C 2 n4 | Objectives of health education: | أهداف التثقيف الصحي | Preventive measures / Prevention | Facilitate strategies for change | Dissemination of health information | Empowerment of the community | Change health behavior | Help the community care for themselves
+M 2 | The goal of health education is to achieve optimal health through: | هدف التثقيف الصحي عن طريق | Doctors' orders only | *People's own actions and initiative | Free drugs | Hospital admission
+M 6 | A democratic educator is one who: | المثقف الديمقراطي | Gives orders only | *Accepts ideas and messages from receivers | Avoids questions | Lectures for long periods
+M 5 | Health education is the duty of: | التثقيف الصحي مسؤولية | Nurses only | Physicians only | Teachers only | *Everyone engaged in community development
+M 7 | Education is described by the Standards of Clinical Nursing Practice as: | التعليم في معايير التمريض | Optional role | *A primary nursing responsibility | A physician role | An administrative role
+T 2 | Health education focuses on treatment more than prevention. | التركيز على العلاج أكتر من الوقاية | F >> التركيز على الوقاية.
+T 6 | The educator should be a good model for healthy behavior. | المثقف لازم يكون قدوة | T
+T 8 | Health education increases dependence on the health care system. | بيزود الاعتماد على النظام الصحي | F >> بيقلله وبيشجع Self-care.
+E 4 | The nurse as a health educator (agent for change) | الممرضة كمثقف صحي | Informing | Advising | Help in gaining skills | Clarifying beliefs and values | Enabling healthy life styles | Promoting change in structure and organization | Provide a model of values and beliefs
+E 2 | Importance of health education | أهمية التثقيف الصحي | Improves health status of individuals, families and nation | Enhances quality of life | Focuses on prevention | Reduces health costs | Facilitates rehabilitation
+E 3 | Purposes of patient education | أهداف تثقيف المريض | Achieve best possible health by own actions | Know choices and options | Know the risks to make informed decisions | Understand consequences of disease | Informed about health promoting behaviors and coping
+
+# 2 | Message & Recipients | الرسالة والمستقبلين
+~ الرسالة الجيدة: مشكلة صحية مهمة، فكرة واحدة، Action oriented، مقنعة، بسيطة، من البسيط للمعقد، ومن المعروف للمجهول، مقبولة ثقافيًا ودينيًا.
+~ المستقبلين: الحوامل، أمهات أطفال تحت 5 سنين، المدارس، العمال، كبار السن (للأهل)، مرضى مزمنين، والجمهور.
+D 9 | Define: Recipients | عرّفي المستقبلين | The groups exposed to the education process
+C 8 n4 | Characteristics of a good health education message: | صفات الرسالة الجيدة | Address the major health problem | Contain a single concept / Single concept | Action oriented | Believable and motivating / Believable | Simple and clear / Simple | From simple to complicated | From known to unknown | Culturally acceptable | Does not contradict religion | Uses audio-visual aids
+C 9 n4 | Target groups for health education: | الفئات المستهدفة | Pregnant mothers / Mothers during pregnancy | Mothers having under-five children | Schools / School children | Occupational workers / Workers | Geriatric group / Elderly | Patients with chronic diseases / Chronic patients | Whole public / Public
+M 8 | A good health education message should contain: | الرسالة الجيدة فيها | Many concepts | *A single concept | Complicated terms | No action
+M 8 | The message should proceed from: | الرسالة تمشي من | Unknown to known | Complicated to simple | *Known to unknown | General to difficult
+M 9 | Health education for the geriatric group is directed to: | تثقيف كبار السن يتوجه لـ | Physicians | *The relatives | School teachers | Children
+T 8 | The message may contradict religion if scientifically correct. | الرسالة ممكن تخالف الدين | F
+T 8 | Different audio-visual aids stimulate more special senses. | الوسائل السمعية والبصرية بتحفز حواس أكتر | T
+E 8 | Characteristics of the health education message | صفات الرسالة الصحية | Address the major health problem | Contain a single concept | Action oriented | Motivating and believable | Simple, clear, easily understood | Start from simple to complicated and known to unknown | Socially and culturally acceptable | Does not contradict religion or norms | Use audio-visual aids
+
+# 3 | Methods of Health Education | طرق التثقيف الصحي
+~ مباشرة (Direct): وجه لوجه، وتبقى Individual أو Group أو Community. غير مباشرة: Mass media.
+~ Counseling (GATHER): Greet، Ask، Tell، Help، Explain، Return.
+~ طرق المجموعات: Lecture (اتجاه واحد)، Group discussion (اتجاهين، من 5 إلى 20 فرد)، Demonstration (تعليم مهارة).
+~ أسمع أعرف، أشوف أفهم، أعمل أتعلم.
+~ Mass media: توصل لملايين، بس تأثيرها على السلوك أقل من المباشر.
+D 11 | Define: Counseling | عرّفي المشورة | A process used to help people take a decision | without persuading them to accept advice
+D 12 | Define: Group | عرّفي المجموعة | Gathering of two or more persons | who have a common interest
+D 13 | Define: Group discussion | عرّفي المناقشة الجماعية | A double way method | people discuss with each other and with the educator their major health problems
+D 13 | Define: Lecture | عرّفي المحاضرة | One way method of health education | transmits information to a large group
+D 16 | Define: Community | عرّفي المجتمع | People who share common interests, background and history | share common values and forms of behavior
+C 12 n4 | In counseling, the first four letters of GATHER stand for: | أول 4 حروف من GATHER | Greet | Ask | Tell | Help
+C 13 n3 | The main educational methods for groups: | طرق تثقيف المجموعات | Lectures / Lecture | Group discussion | Demonstration
+C 11 n3 | Direct health education can be directed to: | التثقيف المباشر موجه لـ | Individuals / Individual | Groups / Group | Community
+C 13 n3 | Disadvantages of lectures: | عيوب المحاضرة | Audience are passive receivers / Passive receivers | No problem solving | No skill teaching | No checking of learning progress
+M 12 | In GATHER, the letter "R" stands for: | حرف R في GATHER | Respect | *Return for follow-up | Refer | Repeat
+M 12 | In GATHER, the letter "T" stands for: | حرف T في GATHER | Teach | Thank | *Tell | Treat
+M 13 | Which method is one way? | طريقة اتجاه واحد | *Lecture | Group discussion | Demonstration | Counseling
+M 15 | The best method to teach a new skill is: | أحسن طريقة لتعليم مهارة | Lecture | Mass media | *Demonstration | Poster
+M 14 | The suitable size of a discussion group is: | عدد مجموعة المناقشة | 1–2 | *5–20 | 30–50 | More than 100
+M 12 | People attending a market are an example of: | الناس في السوق مثال على | Formal group | *Informal group | Community leaders | Target group
+M 17 | The main indirect method of health education is: | الطريقة غير المباشرة الأساسية | Counseling | Lecture | *Mass media | Demonstration
+M 17 | An advantage of mass media is: | ميزة وسائل الإعلام | Changes behavior better than direct method | *Reaches millions at the same time | Allows exchange of ideas | Flexible content
+T 11 | Counselors should persuade people to accept their advice. | المستشار يقنع الناس بنصيحته | F >> بيساعدهم ياخدوا القرار.
+T 15 | The leader should dominate the group discussion. | القائد يسيطر على المناقشة | F
+T 17 | Mass media is more effective than the direct method in changing behavior. | الإعلام أقوى في تغيير السلوك | F >> المباشر أقوى.
+T 10 | In the direct method, educator and receiver are in the same place. | المباشر وجه لوجه | T
+T 12 | School children are an example of a formal group. | تلاميذ المدرسة مجموعة رسمية | T
+X 12 | Match the letters of GATHER | وصّلي حروف GATHER | G = Greet | A = Ask | T = Tell | H = Help | E = Explain | R = Return
+X 13 | Match the method with its feature | وصّلي الطريقة بصفتها | Lecture = One way method | Group discussion = Double way method | Demonstration = Learning new skills | Counseling = Helps to take a decision | Mass media = Reaches millions
+E 12 | Rules for counseling (GATHER) | قواعد المشورة | G: greet the person, show respect and trust | A: ask about problems and listen actively | T: tell relevant information | H: help them make decisions | E: explain any misunderstanding | R: return for follow-up visits
+E 14 | Advantages and rules of group discussion | مميزات وقواعد المناقشة الجماعية | People present their opinion and ask questions | Active participation makes them more convinced | Leads to group approval | Suitable private place | Group size 5–20 | Suitable time | Leader does not dominate | Each member is respected
+E 10 | Advantages of the direct method | مميزات الطريقة المباشرة | Receiver can exchange ideas with the sender | Educator can be flexible and change the content | More attention, reaction and remembering | More participation
+E 17 | Advantages and disadvantages of mass media | مميزات وعيوب الإعلام | Reaches millions at the same time | Useful to inform or sensitize the public | Less effective in changing behavior | May not get attention or touch the recipient's need
+E 15 | Steps of demonstration | خطوات العرض العملي | Explain ideas and skills using pictures and real objects | Encourage questions | Ask one person to repeat and the group to comment | Give everyone the chance to demonstrate
+
+# 4 | Materials & Patient Education Steps | الوسائل وخطوات تثقيف المريض
+~ الوسائل: سبورة، مطبوعات، صور، بوسترات، شرايح وأفلام، فيديو، ووسائل شعبية زي الأغاني والعرايس. لازم تتجرب على عدد قليل الأول (Pre-tested).
+~ خطوات تثقيف المريض: Assess، Plan، Implement، Document، Evaluate (والتقييم مستمر في كل الخطوات).
+~ Assess: احتياجات ومخاوف واستعداد للتعلم، أسئلة مفتوحة. Plan: أهداف واقعية متفق عليها. Implement: كلام بسيط، هدف واحد في الزيارة، خلي المريض يعيد.
+~ بيئة التعلم: إضاءة كويسة، حرارة مناسبة، دوشة قليلة، خصوصية.
+C 20 n4 | The steps of patient education: | خطوات تثقيف المريض | Assess / Assessment | Plan / Planning | Implement / Implementation | Document / Documentation | Evaluate / Evaluation
+C 18 n4 | Materials used in health education: | وسائل التثقيف الصحي | Black board / White board | Written materials / Leaflets / Brochures | Photographs / Flipchart | Posters / Charts | Slides and films / Films / Slides | Videos / Audio cassettes | Local and traditional materials / Songs / Puppet show
+C 27 n3 | A good learning environment needs: | بيئة التعلم الجيدة | Good lighting | Comfortable temperature | Low noise | Privacy
+M 20 | The first step of patient education is: | أول خطوة | Plan | *Assess | Implement | Document
+M 20 | Evaluation in patient education should be: | التقييم يكون | At the end only | At the beginning only | *Continuous through all steps | Done by the patient only
+M 23 | Open-ended questions: | الأسئلة المفتوحة | Decrease the information | *Increase the information you get | Are answered by yes or no | Should be avoided
+M 28 | During implementation, the nurse should focus on: | أثناء التنفيذ نركز على | Many goals in one visit | *One goal or behavior change per visit | Medical terms | Long lectures
+M 18 | Health education materials should be tested first on: | الوسائل تتجرب الأول على | The whole community | *Few participants | Doctors only | Nobody
+M 30 | To check a patient's understanding, ask the patient to: | علشان نتأكد إن المريض فهم | Sign a form | Read silently | *Repeat the explanation back | Come later
+T 20 | The nurse can assume the patient's needs without asking. | الممرضة تفترض الاحتياجات | F >> ممنوع الافتراض.
+T 24 | Goals should focus first on what is critical to patient survival. | الأهداف الضرورية للحياة الأول | T
+T 29 | Overloading the patient with information is recommended. | نزود معلومات كتير | F >> خطوات صغيرة.
+T 32 | Documentation provides future health care providers a starting point. | التسجيل بيفيد اللي بعدك | T
+T 33 | Education has a crucial role in patient safety. | التعليم مهم لسلامة المريض | T
+X 20 | Match the step with its action | وصّلي الخطوة بعملها | Assess = Define needs and readiness to learn | Plan = Set objectives with the patient | Implement = Put the plan in motion | Document = Keep written records | Evaluate = Stay on track and spot problems
+E 20 | Steps of patient education | خطوات تثقيف المريض | Assess: needs, concerns and readiness to learn | Plan: set objectives and select materials | Implement: put the plan in motion | Document: written history and records | Evaluate: continuous through all steps
+E 21 | Establishing rapport with the patient | بناء علاقة كويسة مع المريض | Introduce yourself and explain your role | Be empathetic | Avoid focusing on the chart | Make eye contact | Communicate nonverbally if language barriers | Show respect without judgment
+E 28 | Implementation priorities: what patients should know and how to teach | أولويات التنفيذ | What they should do and why | When to expect results | Danger signs to watch for | What to do if problems arise and whom to contact | Use simple language | One goal per visit | Use visuals and printed materials
