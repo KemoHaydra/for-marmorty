@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { grade, matchBlanks, loadProgress, saveProgress, pickExam, remainingMs, shuffle, dueWrong } from '../site/js/logic.js';
+import { grade, matchBlanks, loadProgress, saveProgress, pickExam, remainingMs, shuffle, dueWrong, resetScores, streakLine, resultLine, EXAMS, nextExam } from '../site/js/logic.js';
 
 const store = (v) => ({ v, getItem() { return this.v ?? null; }, setItem(_, x) { this.v = x; } });
 
@@ -82,4 +82,29 @@ test('remainingMs never negative', () => {
 
 test('shuffle keeps items', () => {
   assert.deepEqual(shuffle([1, 2, 3]).sort(), [1, 2, 3]);
+});
+
+test('starting over forgets only the chosen questions', () => {
+  const score = { a: 1, b: 0, c: 1 };
+  resetScores(score, [{ id: 'a' }, { id: 'b' }, { id: 'x' }]);
+  assert.deepEqual(score, { c: 1 });
+});
+
+test('a streak is celebrated every few right answers, not on every one', () => {
+  assert.equal(streakLine(1), null);
+  assert.equal(streakLine(4), null);
+  assert.match(streakLine(3), /3/);
+  assert.match(streakLine(10), /10/);
+});
+
+test('every exam result gets an encouraging line', () => {
+  for (const pct of [0, 49, 50, 70, 85, 100]) assert.ok(resultLine(pct));
+});
+
+test('next exam moves through the timetable', () => {
+  assert.equal(nextExam(new Date(2026, 11, 30)).id, 'pediatric');
+  assert.equal(nextExam(new Date(2027, 0, 9)).id, 'pediatric');
+  assert.equal(nextExam(new Date(2027, 0, 10)).id, 'biostat');
+  assert.equal(nextExam(new Date(2027, 0, 21)), undefined);
+  assert.equal(EXAMS.length, 6);
 });

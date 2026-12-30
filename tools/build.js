@@ -10,6 +10,7 @@ const split = (s, by) => s.split(by).map((x) => x.trim());
 export function parse(text) {
   const subject = { chapters: [], questions: [] };
   const errors = [];
+  const passages = {};
   text.split(/\r?\n/).forEach((raw, i) => {
     const line = raw.trim();
     const fail = (why) => errors.push(`line ${i + 1}: ${why}: ${line.slice(0, 80)}`);
@@ -28,6 +29,11 @@ export function parse(text) {
     if (!chapter) return fail('content before a chapter');
     if (line[0] === '~') { chapter.summary.push(line.slice(1).trim()); return; }
 
+    if (line.startsWith('P ')) {
+      const [key, passage] = split(line.slice(2), '|');
+      passages[key] = passage;
+      return;
+    }
     const [body, explain] = split(line, ' >> ');
     const [head, qText, qAr, ...rest] = split(body, ' | ');
     const m = head.match(/^([MTCXED]) (\d+)(.*)$/);
@@ -38,6 +44,8 @@ export function parse(text) {
     if (/\bb/.test(flags)) q.bank = true;
     if (flags.includes('!')) q.review = true;
     if (explain) q.explain = explain;
+    const key = flags.match(/\bp(\w+)/)?.[1];
+    if (key && !(q.passage = passages[key])) fail('unknown passage');
 
     if (kind === 'M') {
       q.options = rest.map((o) => o.replace(/^\*/, ''));

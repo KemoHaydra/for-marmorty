@@ -38,3 +38,10 @@ for (const { subject, errors } of loadAll()) {
     }
   });
 }
+
+test('a question can carry a reading passage', () => {
+  const { subject, errors } = parse('@ x | س | X | x.pdf\n# 1 | A | أ\n~ ملخص\nP k | The sun rises.\nT 1 pk | q | س | T');
+  assert.deepEqual(errors, []);
+  assert.equal(subject.questions[0].passage, 'The sun rises.');
+  assert.ok(wrap('T 1 pz | q | س | T'));
+});

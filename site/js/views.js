@@ -1,6 +1,6 @@
 // Draws one question of any type. State `st` belongs to the caller:
 // { r: response, ok: [blanks she accepted], done: bool, showAr: bool, active: match row }
-import { grade, matchBlanks, shuffle } from './logic.js';
+import { grade, matchBlanks, shuffle, pickCheer } from './logic.js';
 import { mascot } from './art.js';
 
 export function h(tag, props = {}, ...kids) {
@@ -61,6 +61,7 @@ export function questionView(q, st, { reveal, change }) {
       h('span', {}, q.bank ? 'من البنك' : 'من المحاضرة'),
       h('span', {}, `صفحة ${q.page}`),
       q.review && h('span', { class: 'warn' }, 'راجعيها')),
+    q.passage && h('details', { class: 'passage', open: true }, h('summary', {}, 'القطعة'), h('p', { dir: 'ltr', lang: 'en' }, q.passage)),
     h('p', { class: 'q', dir: 'auto', lang: 'en' }, q.q),
     h('button', { class: 'link', type: 'button', 'aria-expanded': String(!!st.showAr), onclick: () => { st.showAr = !st.showAr; change(true); } },
       st.showAr ? 'اخفي الترجمة' : 'ترجمة السؤال'),
@@ -69,9 +70,21 @@ export function questionView(q, st, { reveal, change }) {
     reveal && q.review && h('p', { class: 'soft' }, 'السؤال ده صياغته محيرة، أو فيه اختلاف، أو مش في المحاضرة. راجعيه مع الدكتور أو زمايلك.'));
 }
 
-const verdict = (score, ...kids) => h('div', { class: `result ${score === 1 ? 'good-box' : 'bad-box'}`, role: 'status' },
+/** Drop the shuffled orders so a repeat looks new. */
+export function reshuffle(questions) {
+  for (const q of questions) { orders.delete(q.id); pools.delete(q.id); }
+}
+
+/** One cheer per answer, kept in `st` so redraws don't change it. */
+function cheerFor(st, score) {
+  const kind = score === 1 ? 'right' : score > 0 ? 'partial' : 'wrong';
+  if (st.cheer?.kind !== kind) st.cheer = { kind, text: pickCheer(kind) };
+  return st.cheer.text;
+}
+
+const verdict = (st, score, ...kids) => h('div', { class: `result ${score === 1 ? 'good-box' : 'bad-box'}`, role: 'status' },
   h('div', { class: 'cheer-line' }, mascot(score === 1 ? 'cheer' : 'oops'),
-    h('strong', {}, score === 1 ? 'إجابة صح' : score > 0 ? 'إجابة ناقصة' : 'إجابة غلط')), ...kids);
+    h('div', {}, h('strong', {}, score === 1 ? 'إجابة صح' : score > 0 ? 'إجابة ناقصة' : 'إجابة غلط'), h('p', { class: 'say' }, cheerFor(st, score)))), ...kids);
 const why = (q) => q.explain && h('p', {}, q.explain);
 
 function choices(q, st, reveal, change, items, cls) {
@@ -89,11 +102,11 @@ function choices(q, st, reveal, change, items, cls) {
 
 const mcq = (q, st, reveal, change) => [
   choices(q, st, reveal, change, optionOrder(q).map((i) => [i, q.options[i]]), ''),
-  reveal && verdict(scoreOf(q, st), why(q))];
+  reveal && verdict(st, scoreOf(q, st), why(q))];
 
 const tf = (q, st, reveal, change) => [
   choices(q, st, reveal, change, [[true, 'صح'], [false, 'غلط']], 'two'),
-  reveal && verdict(scoreOf(q, st), !why(q) && scoreOf(q, st) < 1 && h('p', {}, `العبارة ${q.answer ? 'صح' : 'غلط'}.`), why(q))];
+  reveal && verdict(st, scoreOf(q, st), !why(q) && scoreOf(q, st) < 1 && h('p', {}, `العبارة ${q.answer ? 'صح' : 'غلط'}.`), why(q))];
 
 function complete(q, st, reveal, change) {
   st.r ??= [];
@@ -116,7 +129,7 @@ function complete(q, st, reveal, change) {
           onclick: () => { st.ok ??= []; st.ok[i] = !st.ok[i]; change(true); },
         }, ok ? 'رجّعيها غلط' : 'احسبها صح'));
     }),
-    reveal && verdict(scoreOf(q, st),
+    reveal && verdict(st, scoreOf(q, st),
       h('p', {}, q.answers.length > q.need ? 'الإجابات المقبولة:' : 'الإجابة:'),
       h('ul', { dir: 'ltr' }, model.map((m, i) => h('li', {}, q.ordered ? `${i + 1}. ${m}` : m))), why(q)),
   ];
@@ -145,7 +158,7 @@ function match(q, st, reveal, change) {
       type: 'button', dir: 'auto',
       onclick: () => { st.r[st.active] = v; st.active = undefined; change(true); },
     }, v))),
-    reveal && verdict(scoreOf(q, st), why(q)),
+    reveal && verdict(st, scoreOf(q, st), why(q)),
   ];
 }
 

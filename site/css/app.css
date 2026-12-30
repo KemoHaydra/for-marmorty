@@ -60,10 +60,10 @@ button:disabled { opacity: .55; cursor: default; }
 .cover h1 { margin-top: .15rem; font-size: 1.85rem; }
 .hello .mascot { width: 104px; height: 104px; animation: beat 1.6s ease-in-out 2; }
 /* The countdown is a blister strip: one capsule per day until the exam */
-.days { display: flex; gap: 3px; background: #ffffff1f; border-radius: 18px; padding: 8px 6px; }
-.days span { flex: 1; min-width: 0; height: 46px; display: grid; place-items: center; border-radius: 99px; background: linear-gradient(#fff 50%, #cdd8ff 50%); color: #1c2748; font-weight: 700; font-size: .85rem; font-variant-numeric: tabular-nums; }
+.days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 7px 5px; background: #ffffff1f; border-radius: 18px; padding: 9px; }
+.days span { width: 100%; max-width: 38px; aspect-ratio: 1; justify-self: center; display: grid; place-items: center; border-radius: 50%; background: color-mix(in srgb, var(--accent) 28%, #fff); color: #1c2748; font-weight: 700; font-size: .85rem; font-variant-numeric: tabular-nums; }
+.days span.on { background: var(--accent); box-shadow: 0 0 0 2px #fff; color: #fff; }
 .days span:first-child { outline: 3px solid var(--sun); outline-offset: 1px; }
-.days span:last-child { background: var(--sun); color: var(--on-sun); }
 .ends { display: flex; justify-content: space-between; margin-top: .55rem; font-size: .88rem; color: #fff; }
 .ends span:last-child { color: var(--sun); font-weight: 700; }
 
@@ -75,6 +75,7 @@ button:disabled { opacity: .55; cursor: default; }
 .subject .picture { align-self: flex-end; }
 .subject h2 { margin-top: auto; font-size: 1.45rem; }
 .subject p { font-size: .9rem; line-height: 1.4; }
+.banner .when { margin-top: .45rem; font-weight: 700; }
 .subject .bar { background: #ffffff47; }
 .subject .bar i { background: #fff; }
 .subject .bar i.bad { background: var(--sun); }
@@ -110,8 +111,15 @@ button:disabled { opacity: .55; cursor: default; }
 .chips { display: flex; flex-wrap: wrap; gap: .55rem; margin: .7rem 0 1.1rem; }
 .chips button { padding: .25rem 1rem; min-height: 44px; border-radius: 99px; }
 .chips [aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 4px 0 color-mix(in srgb, var(--accent) 60%, #000); }
-.summary { margin: 1rem 0 1.5rem; padding: .3rem 1.1rem .9rem; background: var(--sheet); border: 2px solid var(--line); border-radius: 24px; }
-.summary h3 { font-size: 1.15rem; margin: 1rem 0 .3rem; color: var(--accent-ink); }
+.summary { display: grid; gap: .7rem; margin: .8rem 0 1.5rem; }
+.summary details { padding: .2rem 1.1rem; background: var(--sheet); border: 2px solid var(--line); border-radius: 20px; }
+.summary details[open] { padding-bottom: .8rem; }
+.summary details.hot { border-color: var(--sun); background: color-mix(in srgb, var(--sun) 12%, var(--sheet)); }
+.summary summary { display: flex; align-items: center; justify-content: space-between; gap: .6rem; min-height: 52px; cursor: pointer; list-style: none; }
+.summary summary::-webkit-details-marker { display: none; }
+.summary summary::after { content: "+"; font-size: 1.4rem; font-weight: 700; color: var(--accent-ink); }
+.summary details[open] summary::after { content: "−"; }
+.summary h3 { font-size: 1.15rem; color: var(--accent-ink); }
 .summary li { list-style: none; position: relative; padding: .25rem 1.1rem .25rem 0; }
 .summary li::before { content: ""; position: absolute; right: 0; top: .95rem; width: 7px; height: 7px; border-radius: 50%; background: var(--accent-ink); }
 .summary .en { text-align: right; }
@@ -122,6 +130,9 @@ button:disabled { opacity: .55; cursor: default; }
 .tags { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .8rem; font-size: .88rem; color: var(--soft); margin-bottom: .7rem; }
 .tags span:first-child { background: var(--accent); color: #fff; border-radius: 99px; padding: 0 .8rem; font-weight: 500; }
 .tags .warn { color: var(--bad); font-weight: 700; }
+.passage { margin-bottom: .9rem; padding: .3rem .9rem; border-radius: 14px; background: var(--sheet); border: 2px solid var(--line); }
+.passage summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; color: var(--accent-ink); }
+.passage p { line-height: 1.6; padding-bottom: .5rem; }
 .q { font-size: 1.3rem; line-height: 1.55; font-weight: 700; }
 .trans { padding: .6rem .9rem; border-radius: 14px; background: var(--accent-soft); margin-top: .3rem; }
 .answer { margin-top: .9rem; }
@@ -165,6 +176,11 @@ textarea { min-height: 9rem; resize: vertical; }
 .clock.low { color: var(--bad); }
 .review { border-top: 2px solid var(--line); padding: 1.4rem 0; }
 .field { margin: 1.2rem 0 .2rem; font-weight: 700; }
+.say { font-weight: 500; line-height: 1.5; }
+.say.big { font-size: 1.15rem; margin-top: .5rem; color: var(--accent-ink); }
+.say.pill { margin: -.4rem 0 1rem; padding: .45rem .9rem; border-radius: 14px; background: var(--accent-soft); }
+.redo { margin: 1rem 0; text-align: center; }
+.redo button { width: 100%; }
 
 @media (min-width: 40rem) { .subjects { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 22rem) { .days span:not(:first-child, :last-child) { font-size: .7rem; } .subject h2 { font-size: 1.2rem; } }

@@ -115,3 +115,48 @@ export function pickExam(questions, n, rand = Math.random) {
 }
 
 export const remainingMs = (exam, now) => Math.max(0, exam.endsAt - now);
+
+/** "As if for the first time": drop the saved marks of these questions. */
+export function resetScores(score, questions) {
+  for (const q of questions) delete score[q.id];
+}
+
+/* ---------- Exam timetable ---------- */
+export const EXAMS = [
+  { id: 'pediatric', date: new Date(2027, 0, 9), time: '10 لـ 1' },
+  { id: 'biostat', date: new Date(2027, 0, 11), time: '10 لـ 12' },
+  { id: 'health-ed', date: new Date(2027, 0, 13), time: '10 لـ 12' },
+  { id: 'maternity', date: new Date(2027, 0, 16), time: '10 لـ 1' },
+  { id: 'research', date: new Date(2027, 0, 18), time: '10 لـ 12' },
+  { id: 'english', date: new Date(2027, 0, 20), time: '10 لـ 12' },
+];
+/** The first exam that is today or later, or undefined when all are done. `today` is at midnight. */
+export const nextExam = (today) => EXAMS.find((e) => e.date >= today);
+
+/* ---------- Encouragement ---------- */
+export const CHEERS = {
+  right: ['برافو يا مرمورة! 👏', 'شطورة، كملي كده 💙', 'الله عليكي! دي إجابة دكتورة', 'أيوه بقى! الامتياز بيقرّب ✨', 'عاش يا قمر، ولا غلطة', 'إنتي جامدة والله 🔥', 'تمام التمام يا مس تمريض 👩‍⚕️', 'دماغك نار النهارده', 'كل إجابة صح = خطوة ناحية الامتياز', 'إنتي فخر والله 🌷'],
+  wrong: ['ولا يهمك، الغلط هنا أحسن من الغلط في الامتحان 💙', 'معلش يا مرمورة، دلوقتي عمرك ما هتنسيها', 'غلطة النهارده = درجة بكرة', 'خدي نفس وكملي، إنتي قدها 🌷', 'عادي جدًا، ده معنى المذاكرة', 'بصي على الصح وافتكريه، المرة الجاية بتاعتك ✨', 'ولا تزعلي، هتلاقيها في غلطاتي ونرجعلها سوا'],
+  partial: ['قربتي أوي! ناقص حاجة صغيرة 🤏', 'حلو جدًا، كمّلي الباقي المرة الجاية', 'نص الطريق خلاص، برافو 💙', 'إجابة كويسة، زوّدي نقطة كمان وتبقى كاملة'],
+};
+export const pickCheer = (kind, rand = Math.random) => CHEERS[kind][Math.floor(rand() * CHEERS[kind].length)];
+
+const STREAKS = { 3: '3 صح ورا بعض! 🔥', 5: '5 صح ورا بعض، إيه الحلاوة دي! 🌟', 10: '10 ورا بعض!! إنتي بتكتسحي 🏆' };
+export const streakLine = (n) => STREAKS[n] ?? (n > 10 && n % 5 === 0 ? `${n} صح ورا بعض! مفيش حد يوقفك 🚀` : null);
+
+/** A line to show on question number `at` (from 0) out of `n`, or null. */
+export function pathLine(at, n) {
+  if (at === 0) return 'بسم الله، ركزي واقري السؤال على مهلك. إنتي قدها 💙';
+  if (at === n - 1) return 'آخر سؤال يا مرمورة! خلّصيها على خير 🏁';
+  if (at === Math.floor(n / 2)) return 'نص الطريق خلاص! اشربي شوية مية وكملي 💧';
+  if (at % 5 === 0) return ['ماشية زي الفل، كملي 🌷', 'برافو على صبرك، قربتي ✨', 'متستعجليش، إنتي ماشية صح 💪'][(at / 5) % 3];
+  return null;
+}
+
+export function resultLine(pct) {
+  if (pct >= 95) return 'إيه العظمة دي! إنتي جاهزة تمتحني الدكتور نفسه 👑';
+  if (pct >= 85) return 'ده مستوى امتياز يا مرمورتي! إنتي فخر 🌟';
+  if (pct >= 70) return 'جيد جدًا! شوية مراجعة على الغلط والامتياز بتاعك 💪';
+  if (pct >= 50) return 'بداية حلوة. راجعي غلطاتك وجربي تاني، هتفرقي كتير 🌷';
+  return 'ولا يهمك خالص، ده امتحان تدريب. اقري الشرح وجربي تاني وكلنا ثقة فيكي 💙';
+}

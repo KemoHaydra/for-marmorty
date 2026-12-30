@@ -1,10 +1,25 @@
 @ research | طرق بحث | Methods of Research | Introduction to methods of research by DR. hanan.pdf
 
 # 1 | Meaning, Purposes & Criteria | معنى البحث وأهدافه وشروطه
-~ Research: عمل منظم لزيادة المعرفة أو تحسينها، أو لإيجاد حل لمشكلة.
-~ الهدف الأساسي لبحوث التمريض: رعاية أفضل للمريض والأسرة. الهدف العام: إجابة أسئلة المهنة.
-~ الأهداف الخاصة: Identification، Description، Exploration، Explanation، Prediction، Control.
-~ شروط البحث الجيد: سؤال جديد، هدف واضح، تصميم مخطط، خطوات مفصلة يمكن تكرارها، تحليل مناسب، أخلاقيات، استنتاج من البيانات، ذكر Limitations، باحث نزيه.
+~ ## يعني إيه بحث
+~ Research: عمل منظم بطريقة منهجية (Systematically) عشان نزود المعرفة أو ننقّح معرفة موجودة.
+~ وكمان: عملية علمية لجمع وتحليل وتفسير البيانات عشان نلاقي إجابة أو حل لمشكلة.
+~ القاعدة العلمية: البحث هو تبرير المعتقدات الصحيحة (Hypothesis) عشان تبقى جزء من المعرفة.
+~ ## أهداف بحث التمريض
+~ Main goal: تحقيق معايير وتطبيقات رعاية أحسن للمرضى والأسر.
+~ General purpose: الإجابة على أسئلة أو حل مشاكل تخص مهنة التمريض.
+~ Specific purposes: Identification، Description، Exploration، Explanation، Prediction، Control، وتصحيح وتنقيح الفرضيات.
+~ خلي بالك: Main و General و Specific التلاتة بيتبدلوا في الأسئلة.
+~ ## معايير البحث الجيد (10)
+~ يبدأ بسؤال أو مشكلة جديدة، وهدفه واضح.
+~ تصميم متخطط كويس يطلع نتايج مرتبطة بالهدف، وإجراءات موصوفة بالتفصيل عشان غيرك يعيدها.
+~ جمع البيانات وتفسيرها، وتحليل كافي بطرق مناسبة.
+~ معايير أخلاقية عالية، واستنتاج من التحليل مش تخمين، ووصف حدود الدراسة (Limitations).
+~ باحث خبير وسمعته كويسة ونزيه.
+~ ## ⭐ الأكثر تكرارًا في البنوك
+~ تعريف Research (منهجي مش عشوائي).
+~ الفرق بين Main goal و General purpose و Specific purposes.
+~ معايير البحث الجيد في صح وغلط.
 D 3 | Define: Research | عرّفي البحث | Formal systematic work to increase or refine knowledge | systematic collection, analysis and interpretation of data | to find an answer or solution of a problem
 C 4 n4 | Specific purposes of nursing research: | الأهداف الخاصة لبحوث التمريض | Identification | Description | Exploration | Explanation | Prediction | Control
 C 4 n4 | Criteria of a good research: | شروط البحث الجيد | Novel question or problem / Novel question | Clearly defined purpose / Clear purpose | Carefully planned design | Sufficiently detailed procedure | Adequate data analysis / Data analysis | High ethical standards / Ethics | Conclusion based on data | Describes limitations / Limitations | Experienced researcher
@@ -35,9 +50,26 @@ T 4 b | The main purpose of the research should be clearly defined. | الهدف
 E 4 b | Specific purposes of nursing research | الأهداف الخاصة | Identification | Description | Exploration | Explanation | Prediction | Control of the problem | Correcting and refining hypotheses
 
 # 2 | Qualitative & Quantitative Research | البحث الكيفي والكمي
-~ Qualitative: فهم عميق وأفكار، مرن، عينة صغيرة، نتايج ذاتية. طرقه: Focus group، Individual interview، Observation.
-~ Quantitative: أرقام واختبار فرضية، عينة كبيرة، نتايج موضوعية وإحصاء. طرقه: Survey، Experimental، Comparative، Correlation.
-~ مثال: "كام واحد بيستخدم الموقع؟" كمي. "إيه دوافعهم؟" كيفي.
+~ ## النوعين
+~ Qualitative و Quantitative، وممكن ندمجهم.
+~ ## البحث النوعي (Qualitative)
+~ أصله من العلوم الاجتماعية والسلوكية (Sociology, Anthropology, Psychology).
+~ هدفه فهم عميق لمنظمة أو حدث، مش وصف سطحي لعينة كبيرة. ومرن ويتعدل أثناء البحث.
+~ طرقه: Focus groups، Individual interviews، Observation. الأسلوب: Observe and interpret.
+~ مشاكله: بيانات كتير صعبة التحليل، نتايج تقريبية، صعب في الترميز، ومينفعش لأماكن متفرقة.
+~ ## البحث الكمي (Quantitative)
+~ دراسة منهجية بتجمع بيانات رقمية وتحللها بأدوات رياضية وإحصائية.
+~ طرقه: Survey، Correlation، Comparative، Experimental. الأسلوب: Measure and test.
+~ مزاياه: أرقام، بيقلل التحيز الشخصي، دقيق، ووقت أقل.
+~ عيوبه: أخطاء القياس والعينة، محتاج تحليل إحصائي معقد، واستبيان بأسئلة مقفولة (Close-ended).
+~ ## مقارنة سريعة
+~ النوعي: يكتشف أفكار، عينة صغيرة غير ممثلة، الباحث منخرط، النتايج ذاتية (Subjective)، تحليل غير إحصائي.
+~ الكمي: يختبر فرضية، عينة كبيرة ممثلة، الباحث محايد، نتايج موضوعية (Objective)، جداول ورسومات.
+~ مثال: "كام واحد بيستخدم PubMed؟" كمي. "إيه اللي بيحفزهم يزوروه؟" نوعي.
+~ ## ⭐ الأكثر تكرارًا في البنوك
+~ طرق كل نوع (Observation نوعي، Correlation و Experimental كمي).
+~ عيوب كل نوع (بتيجي "ما عدا").
+~ الاستبيان المنظم أسئلته مقفولة مش مفتوحة.
 D 6 | Define: Qualitative research | عرّفي البحث الكيفي | Aimed at gaining a deep understanding of a specific organization or event | originated in the social and behavioral sciences | flexible and adjusts to the setting
 D 8 | Define: Quantitative research | عرّفي البحث الكمي | Systematic investigational study | collects data based on numerical figures | analyzed by mathematical and statistical tools
 C 7 n3 | Methods of qualitative research: | طرق البحث الكيفي | Focus groups / Focus group | Individual interviews / Interviews | Observations / Observation
@@ -72,8 +104,25 @@ T 10 b | Quantitative research requires extensive statistical analysis that beco
 T 10 b | A structured questionnaire has open-ended questions. | الاستبيان المنظم أسئلته مفتوحة | F >> مغلقة.
 
 # 3 | Steps of the Research | خطوات البحث
-~ الترتيب: 1 فكرة، 2 مراجعة الأبحاث، 3 الفرضية، 4 التخطيط (Protocol)، 5 Pilot، 6 موافقة أخلاقية، 7 التنفيذ، 8 جمع البيانات، 9 إدخالها، 10 تحليلها، 11 كتابة البحث، 12 النشر.
-~ قواعد بيانات: PubMed، Cochrane، Google Scholar، EBSCO، SCOPUS. إدخال: Excel وGoogle Sheets. تحليل: SPSS، R، STATA، SAS.
+~ ## الخطوات بالترتيب (احفظيها)
+~ 1) Developing a research idea: تفكير نقدي، خلفية إكلينيكية، ملاحظة، قراءة.
+~ 2) Reviewing the literature: تحديد Keywords.
+~ 3) Formulating the hypothesis: استراتيجية بحث، قواعد البيانات (PubMed, Cochrane, Google Scholar...).
+~ 4) Planning: مناقشة الفريق وكتابة البروتوكول على نموذج المؤسسة.
+~ 5) Piloting: تجربة صغيرة لجمع وإدخال وتحليل البيانات عشان نكتشف مشاكل.
+~ 6) Ethical approval: موافقة لجنة الأخلاقيات.
+~ 7) Implementation: الالتزام بالإرشادات، Screening، ضم المشاركين، التدخل.
+~ 8) Data collection: Google form، البريد، التليفون.
+~ 9) Data entry: Excel و Google Sheets.
+~ 10) Data analysis: تفسير النتايج الإحصائية.
+~ 11) Writing و 12) Publication: برامج (SPSS, R, STATA, SAS)، Checklists، إنجليزي، اختيار المجلة، الرد على المراجعين.
+~ ## تريكة للحفظ
+~ فكرة ← قراءة ← فرضية ← خطة ← تجربة ← موافقة ← تنفيذ ← جمع ← إدخال ← تحليل ← كتابة ← نشر.
+~ ## ⭐ الأكثر تكرارًا في البنوك
+~ متطلبات كل خطوة (مين محتاج إيه).
+~ Piloting بنعمله ليه.
+~ الموافقة الأخلاقية ضرورية (بتيجي غلط: مش مطلوبة).
+~ Excel للإدخال، و Google form للجمع، متتلخبطيش.
 D 14 | Define: Pilot study | عرّفي الدراسة الاستطلاعية | Piloting data collection, entry and analysis | to find potential problems not considered in the protocol
 C 13 n4 | Medical electronic databases used in literature review: | قواعد البيانات الطبية | PubMed | Cochrane | Google Scholar | EBSCO | EMBASE | SCOPUS | Web of Knowledge
 C 15 n3 | Statistical analysis software: | برامج التحليل الإحصائي | SPSS | R | STATA | SAS
@@ -110,10 +159,34 @@ T 14 b | Writing the study protocol follows the template of the institution. | �
 E 14 b | Requirements of piloting the study and why it is done | متطلبات الدراسة الاستطلاعية وليه بنعملها | Piloting data collection | Piloting data entry | Piloting data analysis | To find potential problems not considered in the protocol
 
 # 4 | Ethical Principles | أخلاقيات البحث
-~ 3 مبادئ: Respect for persons (اختياري ومن غير ضغط)، Beneficence (أكبر فايدة وأقل ضرر)، Justice (اختيار عادل).
-~ 7 شروط: سؤال مهم، طريقة صحيحة، اختيار عادل، فايدة أكبر من الضرر، مراجعة مستقلة، Informed consent، احترام المشاركين.
-~ اللي يوافق: بالغ واعي أو ممثله القانوني. الطفل يعمل Assent بس، وموافقة الوالدين مطلوبة.
-~ الفئات الضعيفة: غيبوبة، حالات حرجة، أطفال، مساجين، خرف، فقراء.
+~ ## الأخلاقيات
+~ Ethics: طرق فهم وفحص الحياة الأخلاقية والسلوك الصح والغلط.
+~ Bioethics: الجوانب الأخلاقية للبحث والممارسة الطبية.
+~ Patient-oriented research: بحث على البشر أو مواد بشرية والباحث بيتعامل معاهم مباشرة. ومش منه دراسات المعمل على أنسجة مش مربوطة بشخص.
+~ بيشمل: آليات المرض، التدخلات العلاجية، التجارب الإكلينيكية، تكنولوجيا جديدة.
+~ ## المبادئ التلاتة
+~ Respect for persons: المشارك فاهم طبيعة البحث كاملة، ومشاركته اختيارية من غير ضغط.
+~ Beneficence: أقصى فايدة وأقل خطر.
+~ Justice: اختيار عادل وتوزيع عادل للمخاطر والفوايد.
+~ ## المتطلبات السبعة (لازم كلهم)
+~ 1) سؤال علمي قيّم. 2) منهجية سليمة. 3) اختيار عادل للمشاركين. 4) توازن المخاطر والفوايد.
+~ 5) مراجعة مستقلة (IRB). 6) الموافقة المستنيرة. 7) احترام المشاركين.
+~ التعويض مش بيتحسب فايدة، ده تعويض عن التعب.
+~ ## الموافقة المستنيرة (Informed consent)
+~ فرصة للشخص يقرر يشارك أو لا، أو يكمل أو لا.
+~ عناصرها: الغرض، المخاطر، الفوايد، البدائل، السرية، التعويض، التواصل، وحق الانسحاب.
+~ مين يوافق: بالغ مؤهل، أو ممثله القانوني.
+~ ## الفئات الضعيفة والأطفال
+~ Vulnerable: اللي مش قادر يوافق أو يفهم. زي غيبوبة، مرض حرج، إعاقة ذهنية، خرف، أطفال، محرومين، مساجين، مرضى في مرحلة متأخرة.
+~ الأطفال يدوا Assent (موافقة مبدئية) بس مش Consent قانوني. وغالبًا محتاجين موافقة الأبوين.
+~ احترام المشاركين: سرية، حق الانسحاب، وإبلاغهم بالنتايج.
+~ ## ⭐ الأكثر تكرارًا في البنوك
+~ أكبر فصل في طرق البحث.
+~ المبادئ التلاتة وتعريف كل واحد.
+~ المتطلبات السبعة، ولازم كلهم مش بعضهم.
+~ Assent مقابل Consent.
+~ الفئات الضعيفة (مثال: Comatose).
+~ عناصر الموافقة (Education مش منها).
 D 16 | Define: Ethics | عرّفي الأخلاقيات | Ways of understanding and examining the moral life | right and wrong human conduct
 D 16 | Define: Bioethics | عرّفي أخلاقيات الطب الحيوي | Understanding and examining the moral aspects | of biomedical research and practice
 D 17 | Define: Beneficence | عرّفي الإحسان | Maximize the potential benefits to subjects | and minimize the potential risks

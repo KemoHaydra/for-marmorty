@@ -1,12 +1,32 @@
 @ biostat | إحصاء | Biostatistics | Biostatistics.pdf
 
 # 1 | Introduction & Variables | مقدمة وأنواع المتغيرات
-~ Statistics: جمع وتنظيم وتحليل وتفسير البيانات.
-~ Descriptive: وصف العينة. Inferential: استنتاج عن المجتمع من نتيجة العينة.
-~ ## المتغيرات (Variables)
-~ Qualitative (نوعي): Nominal من غير ترتيب (الجنس)، Ordinal بترتيب (شدة المرض، التقدير).
-~ Quantitative (كمي): Discrete أرقام منفصلة (عدد الأطفال)، Continuous أي قيمة (العمر، الضغط، السكر).
-~ الفرق: Variable هو الصفة (العمر)، Data هي القيمة (32 سنة)، Information هي المعنى.
+~ ## يعني إيه إحصاء
+~ Statistics: دراسة إزاي تجمعي البيانات وتنظميها وتحلليها وتفسريها (Collect, Organize, Analyze, Interpret).
+~ أهميتها: بتجاوب على أسئلة البحث، وبتساعد تختاري الأداة المناسبة، وبتساعد في اتخاذ القرار.
+~ ## نوعين الإحصاء
+~ Descriptive: بتنظم وتلخص وتوصف قياسات العينة اللي معاكي.
+~ Inferential: بتعمل استنتاج عن المجتمع كله من نتايج العينة.
+~ Population: كل الوحدات محل الدراسة. Sample: جزء منها.
+~ Parameter: قيمة وصفية للمجتمع. Statistic: قيمة وصفية للعينة.
+~ ## متغير وبيانات ومعلومة
+~ Variable: أي حاجة قيمتها ممكن تتغير (السن، النوع، الفصيلة).
+~ Data: القيم اللي بتطلع لما تقيسي المتغير (32 سنة، أنثى).
+~ Information: تحويل البيانات لمعنى مفيد (ضغطك 190/95 = إنتي عندك ضغط).
+~ ## أنواع المتغيرات (أهم جزء)
+~ Qualitative (Categorical): بالوصف.
+~ • Nominal: من غير ترتيب، زي النوع (ذكر/أنثى).
+~ • Ordinal: بترتيب، زي شدة المرض (بسيط، متوسط، شديد) والتقدير الدراسي.
+~ Quantitative (Metric): بالأرقام.
+~ • Discrete: قيم منفصلة بتتعد، زي عدد الأطفال أو السجاير.
+~ • Continuous: أي رقم في المدى، زي السن والضغط والسكر والوزن.
+~ خلي بالك: المحاضرة بتعتبر Pulse متغير Discrete.
+~ ## ⭐ الأكثر تكرارًا في البنوك
+~ صنفي المتغير: السن Quantitative continuous، النوع Qualitative nominal، الألم Ordinal.
+~ تعريف Statistics و Data و Information و Variable.
+~ الفرق بين Descriptive و Inferential (بيتبدلوا في صح وغلط).
+~ Population و Sample و Parameter و Statistic.
+~ من امتحانات الدكاترة 2022–2025: تعريف Variable (2022 و2024) و Data (2024)، ونوع متغير السن والنوع وفصيلة الدم والسكر.
 D 2 | Define: Statistics | عرّفي الإحصاء | The study of how to collect, organize, analyze and interpret data
 D 3 | Define: Descriptive statistics | عرّفي الإحصاء الوصفي | Techniques that help the investigator | organize, summarize and describe measures of a sample
 D 3 | Define: Inferential statistics | عرّفي الإحصاء الاستدلالي | Make statements about a population | by examining sample results
@@ -72,11 +92,37 @@ T 6 b | Blood pressure is an ordinal variable. | ضغط الدم متغير تر
 T 6 b | Continuous variables' values are separated. | قيم المتغير المتصل منفصلة | F >> ده Discrete.
 T 6 b | Discrete variables take any numerical value within the range. | المنفصل ياخد أي قيمة | F >> ده Continuous.
 X 6 b | Match the description with the variable type | وصّلي الوصف بنوع المتغير | Qualitative nominal = Sex | Metric continuous = Age | Qualitative ordinal = Severity of disease | Metric discrete = Pulse
+C 5 n2 b | Blood group is a … … variable. (exam 2022) | فصيلة الدم متغير | Qualitative / Categorical | Nominal
+C 3 n1 b | Methods of organizing, summarizing and presenting data in an informative way are called … statistics. | طرق تنظيم وتلخيص وعرض البيانات | Descriptive
+M 6 b | What is the quality of the pulse variable? | نوع متغير النبض | Qualitative nominal | Quantitative continuous | Qualitative ordinal | *Quantitative discrete >> حسب المحاضرة.
+M 6 b | Number of cigarettes smoked daily is: | عدد السجاير في اليوم | Ordinal variable | Continuous variable | *Discrete variable | Nominal variable
+T 4 b | A variable is something whose value can vary. | المتغير حاجة قيمتها بتتغير | T
+T 4 b | Information is translation of the data to a meaningful knowledge. | المعلومة ترجمة البيانات لمعرفة مفيدة | T
+T 6 b | Ordinal variables: the groups in these variables do not have an order or ranking. | المتغيرات الترتيبية ملهاش ترتيب | F >> ده Nominal.
+T 6 b | Categorical variables can either be ordinal or nominal. (exam 2023) | المتغيرات النوعية ترتيبية أو اسمية | T
+T 6 b | Sex is a qualitative nominal variable. (exam 2022) | النوع متغير وصفي اسمي | T
 
 # 2 | Presentation of Data | عرض البيانات
-~ Tables للتفاصيل، Graphs للانطباع السريع، Parameters ملخص رقمي دقيق للمقارنة.
-~ Pie وBar: للبيانات النوعية. Histogram: للمستمر، الأعمدة لازقة في بعض ومساحته 100%. Line: التغير مع الوقت (الوقت على المحور الأفقي). Scatter: علاقة متغيرين كميين.
-~ الجدول الجيد: رقم، عنوان، من 4 إلى 12 صف، عناوين للأعمدة والصفوف، مجاميع، نسب.
+~ ## أهداف عرض البيانات
+~ نطلع النتيجة الشائعة، ونعرف الفروق بين المجموعات.
+~ Tables: لما نحتاج التفاصيل. Graphs: لما نحتاج انطباع بس. Parameters: ملخص رياضي دقيق للمقارنة.
+~ ## الجداول
+~ Simple table: متغير واحد. Contingency (Cross tabulation): متغيرين مع بعض.
+~ شروط الجدول: رقم، عنوان، صفوف مناسبة (4-12)، عنوان لكل عمود وصف، مجاميع، نسب مئوية.
+~ ## الرسومات (اعرفي كل رسمة لإيه)
+~ Pie chart: دايرة، بتوضح نصيب كل فئة من الكل. للمتغيرات الوصفية.
+~ Bar chart: أعمدة منفصلة بينها مسافات. للوصفية.
+~ Histogram: أعمدة لازقة، للمتغيرات Continuous، ومساحته الكلية 100%.
+~ Line chart: تغير متغير مع الزمن، والزمن على المحور الأفقي.
+~ Scatter diagram: علاقة بين متغيرين كميين (طول ووزن).
+~ Map: توزيع حسب الأماكن (محافظات أو دول).
+~ ## ⭐ الأكثر تكرارًا في البنوك
+~ فرق Bar chart و Histogram (المسافات ونوع المتغير).
+~ الوزن مع العمر = Scatter diagram.
+~ Line chart = الزمن.
+~ Pie و Bar للبيانات الوصفية.
+~ امتى نستخدم Tables و Graphs و Parameters.
+~ رسم العلاقة بين متغيرين = Scatter diagram (2023 و2025)، وأوزان المواليد = Histogram (2022 و2024).
 C 7 n3 | Data can be presented by: | طرق عرض البيانات | Tables | Graphs | Parameters
 C 9 n4 | Types of graphs used in data presentation: | أنواع الرسوم | Pie chart | Bar chart | Map | Line chart | Histogram | Scatter diagram
 C 8 n4 | Characteristics of a good table: | صفات الجدول الجيد | Number of the table / Table number | Title | Suitable number of rows | Title for each column and row | Totals | Meaningful percent / Percent
@@ -122,15 +168,46 @@ T 11 b | Map charts show values of one variable versus time. | الخريطة م
 T 11 b | In line charts time is traditionally shown on the horizontal axis. | الوقت على المحور الأفقي | T
 T 12 b | A scatter diagram measures one variable on the vertical axis and the other on the horizontal axis. | Scatter متغيرين على محورين | T
 E 9 b | Types of graphical presentation of data and the use of each | أنواع الرسوم واستخدامها | Pie chart: shares of a whole | Bar chart: qualitative categories | Map: applied at different levels | Line chart: one variable versus time | Histogram: continuous variables | Scatter diagram: relation between two variables
+M 12 b | A type of graphical presentation used to explain correlation between two quantitative variables is: (exams 2023, 2025) | رسم العلاقة بين متغيرين كميين | Histogram | Frequency polygon | *Scatter diagram | Pie chart
+T 10 b | A disadvantage of a bar chart is that it can only represent one variable. | عيب الأعمدة إنها متغير واحد بس | F >> ينفع أكتر من متغير.
+T 12 b | Histogram is appropriate for continuous variables. (exam 2022) | المدرج التكراري مناسب للمتغيرات المستمرة | T
+T 7 b | Tables are used when only impressions are needed. | الجداول لما نحتاج انطباع بس | F >> لما نحتاج التفاصيل.
+T 10 b | Bar chart presentation of data can be applied at different levels, like geographical zones. | الأعمدة بتتطبق على مستويات جغرافية | F >> ده Map presentation.
 
 # 3 | Measures of Central Tendency & Dispersion | المتوسطات والتشتت
-~ Mean: المجموع على العدد. Median: القيمة اللي في النص بعد الترتيب (لو العدد زوجي: متوسط الاتنين اللي في النص). Mode: الأكتر تكرارًا.
-~ Median مبيتأثرش بالقيم المتطرفة. Mode ممكن يبقى أكتر من واحد أو مفيش.
-~ Range: الأكبر ناقص الأصغر. IQR: Q3 - Q1. الوسيط هو Q2 وهو 50th percentile.
-~ ## الانحراف المعياري
-~ Mean ± 1 SD = 68.2%، ± 2 SD = 95.4%، ± 3 SD = 99.7%.
-~ ## Normal distribution
-~ شكل الجرس، متماثل، Mean = Median = Mode. الطبيعي: Mean وSD. المنحرف (Skewed): Median وIQR.
+~ ## مقاييس النزعة المركزية
+~ Mean (المتوسط): مجموع القيم ÷ عددها. بيتأثر بالقيم الشاذة.
+~ Median (الوسيط): القيمة اللي في النص بعد الترتيب. لو العدد زوجي ناخد متوسط القيمتين اللي في النص. مبيتأثرش بالقيم الشاذة.
+~ Mode (المنوال): أكتر قيمة متكررة. ينفع للأرقام والوصف، وممكن مفيش أو يبقى فيه أكتر من واحد.
+~ ## مثال محلول
+~ القيم: 5, 8, 3, 4, 2, 1, 7. رتبيها: 1,2,3,4,5,7,8. الوسيط = 4.
+~ القيم: 17, 14, 19, 5, 11, 6. المجموع 72 ÷ 6 = المتوسط 12.
+~ القيم: 11, 15, 13, 10, 11. المنوال = 11.
+~ لو 21 قيمة مترتبة، الوسيط هو القيمة رقم 11.
+~ ## مقاييس التشتت
+~ Range: أكبر قيمة - أصغر قيمة، وأبسط مقياس.
+~ Standard deviation: للبيانات الموزعة طبيعي، بيقول القيم متفرقة قد إيه حوالين المتوسط.
+~ Variance: مربع الانحراف المعياري.
+~ Percentiles: بتقسم البيانات 100 جزء (الوسيط = 50th).
+~ Quartiles: 4 أجزاء متساوية (Q1 و Q2 و Q3). IQR = Q3 - Q1 وفيه 50% من القيم.
+~ ## منحنى التوزيع الطبيعي
+~ شكل الجرس، متماثل حوالين المتوسط، والـ Mean = Median = Mode.
+~ ± 1 SD = 68.2%. ± 2 SD = 95.4%. ± 3 SD = 99.7%.
+~ مثال: المتوسط 80 والـ SD = 5: 68% بين 75 و85، و95% بين 70 و90.
+~ كل ما الـ SD يكبر، التشتت يكبر.
+~ ## امتى أستخدم إيه
+~ بيانات متماثلة (Normal): Mean + SD.
+~ بيانات منحرفة (Skewed): Median + Interquartile range.
+~ بيانات وصفية: Proportion و Ratio.
+~ ## ⭐ الأكثر تكرارًا في البنوك
+~ أكبر فصل في الإحصاء، وفيه مسائل لازم تتمرني عليها.
+~ احسبي Mean و Median و Mode من أرقام.
+~ نسب الـ SD (68 و95 و99.7).
+~ Skewed = Median و IQR، و Symmetrical = Mean و SD.
+~ تعريف Range و Median و Mode و Quartiles.
+~ مسألة الحساب جت في كل امتحان من 2022 لـ2025 (20 درجة): Mode و Median و Mean و Range و SD. لازم تتدربي عليها.
+~ SD = جذر (مجموع مربعات الفروق عن المتوسط ÷ (العدد - 1)).
+~ نطاق 95% = المتوسط ± 2 SD، و99% = ± 3 SD (جت 2022 و2024 و2025).
 D 14 | Define: Mean | عرّفي المتوسط | Sum of all the values divided by the number of values
 D 16 | Define: Median | عرّفي الوسيط | The middle number that divides the ordered data in two halves
 D 15 | Define: Mode | عرّفي المنوال | The value that occurs most often
@@ -223,12 +300,41 @@ T 14 b | For qualitative variables, measures of central tendency and dispersion 
 T 13 b! | Proportion = part a / part b. | Proportion = جزء على جزء تاني | F >> ده Ratio.
 X 24 b | Match the term with its description | وصّلي المصطلح بوصفه | Range = Difference between largest and smallest values | Median = Not sensitive to extreme values | Standard deviation = Used when data are normally distributed | Interquartile range = Difference between upper and lower quartiles
 X 9 b | Match (from the bank) | وصّلي | For qualitative variables = Rates and proportions are used | Educational level = Qualitative ordinal variable | Categorical variables = Either nominal or ordinal | Graphs = Used when only impressions are needed | Screening tests = Early detection of diseases
+C 36 n3 o b | Weights of 8 children: 7, 6, 4, 3, 8, 12, 3, 5. Mode = …, median = …, SD = … (exam 2025) | احسبي المنوال والوسيط والانحراف | 3 | 5.5 | 3.02 >> الترتيب 3,3,4,5,6,7,8,12 والمتوسط 6، و SD = جذر(64÷7).
+C 36 n3 o b | For 0, 6, 4, 8, 0, 6: median = …, range = …, SD = … (exam 2024) | احسبي الوسيط والمدى والانحراف | 5 | 8 | 3.35 >> الترتيب 0,0,4,6,6,8 والمتوسط 4، وفيه منوالين 0 و6.
+C 36 n3 o b | For 1, 7, 8, 3, 6: median = …, range = …, SD = … (exam 2023) | احسبي الوسيط والمدى والانحراف | 6 | 7 | 2.92 >> المتوسط 5، ومفيش منوال.
+C 36 n3 o b | For 10, 2, 3, 7, 6, 4, 7, 1: mode = …, median = …, mean = … (exam 2022) | احسبي المنوال والوسيط والمتوسط | 7 | 5 | 5 >> الترتيب 1,2,3,4,6,7,7,10.
+C 18 n2 o b | SD = 10 and mean = 60, so 95.4% of data lies between … and … (exam 2025) | نطاق 95.4% | 40 | 80
+M 18 b | SD = 5 and mean = 50, 95% of data lies within: (exam 2024) | نطاق 95% | 45 – 55 | 35 – 65 | *40 – 60 | None of the above
+M 18 b | SD = 3 and mean = 25, 99% of data lies within: (exam 2022) | نطاق 99% | 22 – 28 | 19 – 31 | *16 – 34 | None of the above
+M 16 b | A series of 10 ordered values. The median is: (exam 2023) | وسيط 10 قيم | *The mean between the 5th and 6th values | The 5th value | The 6th value | None of the above
+M 14 b | Six women are aged 40, 42, 43, 44, 45 and 46 years. The mean is: | متوسط أعمار 6 ستات | 32 | 34 | 36 | *43.3 >> 260 ÷ 6 = 43.3، واختيارات البنك نفسها غلط.
+M 14 b | When educated females are expressed as a percentage of total females in a village, it is: (exam 2023) | نسبة المتعلمات من كل الستات | Rate | Ratio | *Proportion | Absolute frequency
+T 17 b | Mid-range is the difference between the largest and smallest observation. (exam 2023) | منتصف المدى هو الفرق بين أكبر وأصغر قيمة | F >> ده Range.
+T 24 b | Symmetrical data are reported by median and standard deviation. (exam 2023) | البيانات المتماثلة بالوسيط والانحراف | F >> Mean و SD.
+T 13 b | Proportion is the relation between a part and another part. (exam 2023) | النسبة المئوية علاقة جزء بجزء | F >> ده Ratio.
+T 23 b | The normal distribution is symmetrical around the mean. (exam 2023) | التوزيع الطبيعي متماثل حوالين المتوسط | T
+T 19 b | The data set with the larger SD has a wider spread than that with the smaller SD. | الانحراف الأكبر يعني تشتت أكبر | T
+T 14 b | The mean is the sum of all values divided by the number of values. (exam 2024) | المتوسط مجموع القيم على عددها | T
+X 24 b | Match the term with its statement (bank match 1) | وصّلي المصطلح بوصفه | Range = Difference between largest and smallest values | Median = Not sensitive to extreme values | Standard deviation = Used only when data are normally distributed | Interquartile range = Difference between upper and lower quartiles | Qualitative variables = Rates and proportions are used
 
 # 4 | Hypothesis Testing & Analysis | اختبار الفرضيات والتحليل
-~ H0 (Null): مفيش فرق. H1 (Alternative): فيه فرق. لو رفضنا H0 يبقى النتيجة Statistically significant.
-~ P value: احتمال إن الفرق حصل بالصدفة. 0.05 يعني 1 من 20. كل ما قل كل ما النتيجة أقوى.
-~ ## اختيار الاختبار
-~ نوعي بين مجموعتين: Chi square. كمي طبيعي: Independent t-test. كمي غير طبيعي: Mann-Whitney. علاقة كمي بكمي: Pearson correlation.
+~ ## اختبار الفرضيات
+~ Null hypothesis (H0): مفيش فرق. Alternative (H1): فيه فرق، وده اللي الباحث بيحاول يثبته.
+~ لو الفرق مش بالصدفة: نرفض H0 ونقبل H1، والنتيجة "Statistically significant".
+~ ## قيمة P
+~ احتمال إن الفرق حصل بالصدفة.
+~ P = 0.05 يعني 1 من 20، وده الحد المشهور للدلالة.
+~ كل ما P تقل، النتيجة أقوى.
+~ ## اختيار الاختبار (احفظي الجدول ده)
+~ مقارنة مجموعتين في متغير وصفي: Chi square.
+~ مقارنة مجموعتين في متغير كمي موزع طبيعي: Independent sample t-test.
+~ كمي ومش طبيعي: Mann-Whitney (مقارنة الوسيط).
+~ علاقة (Correlation) بين متغيرين كميين طبيعيين: Pearson.
+~ ## ⭐ الأكثر تكرارًا في البنوك
+~ اربطي كل موقف بالاختبار: Chi square للوصفي، t-test للكمي الطبيعي، Mann-Whitney لغير الطبيعي، Pearson للعلاقة.
+~ الأسئلة بتبدل بين "qualitative" و "quantitative"، فاقري السؤال على مهلك.
+~ اختيار الاختبار جه أكمل وتوصيل في 2024 و2025، احفظي الأربعة.
 D 25 | Define: Null hypothesis | عرّفي الفرضية الصفرية | The hypothesis being tested | usually a hypothesis of no difference
 D 25 | Define: Alternative hypothesis | عرّفي الفرضية البديلة | The hypothesis you set out to investigate | contradicts the null hypothesis
 D 25 | Define: P value | عرّفي قيمة P | Probability of any observed difference having happened by chance
@@ -251,12 +357,29 @@ T 27 b | The independent sample t-test compares two groups regarding a qualitati
 T 27 b! | The Mann-Whitney test is used to test equality of medians if data are not normally distributed. | Mann-Whitney للوسيطين في غير الطبيعي | T >> ملف البنك معلّمها F، لكن المحاضرة بتستخدمه للبيانات غير الطبيعية (صفحة 27).
 T 27 b | Pearson correlation is used if the data are not normally distributed. | Pearson لغير الطبيعي | F >> للبيانات الطبيعية.
 T 27 b! | Spearman rank correlation is used when the two quantitative variables are normally distributed. | Spearman للبيانات الطبيعية | F >> الطبيعية Pearson. Spearman مش في المحاضرة.
+T 27 b | Mann-Whitney test is used for comparison between two groups regarding a qualitative variable. (exam 2023) | مان ويتني للمتغير الوصفي | F >> للكمي غير الطبيعي، والوصفي Chi square.
+T 27 b | Pearson correlation is used for two quantitative variables if the data were normally distributed. (exam 2023) | بيرسون لمتغيرين كميين طبيعيين | T
 
 # 5 | Screening Tests | اختبارات المسح
-~ Screening: فحص ناس شكلهم سليم لاكتشاف المرض بدري.
-~ Sensitivity = A / (A + C): إيجابي في المرضى. Specificity = D / (D + B): سلبي في الأصحاء.
-~ مرض خطير ومينفعش يفوتنا (سرطان): Sensitivity عالية. مرض فيه وصمة أو قلق (HIV): Specificity عالية.
+~ ## يعني إيه Screening
+~ اختبارات بتتعمل لناس شكلهم سليم عشان نكتشف المرض بدري قبل الأعراض.
+~ بالفحص (قياس الضغط) أو بالتحاليل (كوليسترول، غدة المولود، مسحة عنق الرحم).
+~ فوايده: اكتشاف بدري، تشخيص وعلاج بدري، نتيجة أحسن.
+~ ## Gold standard
+~ الاختبار المرجعي اللي بيدي تشخيص أكيد، وبنقارن بيه اختبار المسح.
+~ ## شروط الاختبار الكويس
+~ بسيط وسريع، يعمله الـ Paramedics، آمن، رخيص، مقبول للناس، موثوق (Reliable)، وصحيح ودقيق (Valid).
+~ ## Sensitivity و Specificity
+~ Sensitivity: لو المريض عنده المرض، الاختبار يطلع إيجابي قد إيه. = A / (A+C).
+~ Specificity: لو سليم، الاختبار يطلع سلبي قد إيه. = D / (D+B).
+~ لو المرض خطير ومينفعش يفوتنا (سرطان): نختار Sensitivity عالية.
+~ لو التشخيص الإيجابي هيعمل وصمة أو قلق (HIV): نختار Specificity عالية.
 ~ مفيش اختبار 100% في الاتنين.
+~ ## ⭐ الأكثر تكرارًا في البنوك
+~ الاختبار بيتقيم بمقارنته بالـ Gold standard.
+~ الـ Screening لازم يكون بسيط وسريع.
+~ فخ: "Gold standard بيساعد في الاكتشاف المبكر" غلط، ده دور الـ Screening.
+~ "... tests help in early detection of diseases" اتكررت أكتر من سنة.
 D 28 | Define: Screening test | عرّفي اختبار المسح | Tests done among apparently well people | to detect early (asymptomatic) disease or its precursors
 D 30 | Define: Sensitivity | عرّفي الحساسية | How often the test is positive in people who have the disease
 D 30 | Define: Specificity | عرّفي النوعية | How often the test is negative in healthy people
@@ -273,20 +396,43 @@ C 29 n1 b | The usefulness of a new screening test is based on comparing it with
 T 29 b | A screening test must be simple and quick. | اختبار المسح بسيط وسريع | T
 T 29 b | Gold standard tests help in early detection of the disease. | Gold standard للاكتشاف المبكر | F >> ده Screening test.
 T 29 b | The gold standard provides a definitive diagnosis of the disease. | Gold standard تشخيص مؤكد | T
-
+C 28 n1 b | … tests help in early detection of diseases. (exams 2022–2025) | اختبارات بتساعد في الاكتشاف المبكر | Screening
+T 29 b | A screening test can't be done by paramedics. (exam 2023) | اختبار المسح مينفعش يعمله المساعدين الطبيين | F >> من شروطه إنه ينفع.
+E 29 b | Benefits of screening tests | فوايد اختبارات المسح | Early detection of disease and medical referral | Early diagnosis by clinicians | Early treatment leading to better outcome
 
 # 6 | Vital & Hospital Statistics | الإحصاءات الحيوية وإحصاءات المستشفيات
-~ ## مهم
-~ الفصل ده من بنك برسيس بس، ومش موجود في محاضرة الإحصاء اللي عندنا. اسألي الدكتور لو داخل الامتحان.
+~ ## مهم جدًا
+~ الباب ده مش في محاضرة الإحصاء اللي عندنا، بس جه في امتحانات 2022 لـ2025 كلها. ذاكريه أكيد.
 ~ رقم الصفحة هنا هو صفحة البنك.
-~ ## المعدلات
-~ Rate: علاقة الجزء بالكل × ثابت (100 أو 1000 أو 100,000) في وقت معين. Ratio: علاقة جزء بجزء، زي ذكور ÷ إناث.
+~ ## Rate و Ratio و Proportion
+~ Rate: علاقة الجزء بالكل × ثابت (100 أو 1000 أو 100,000) في وقت معين.
+~ Ratio: علاقة جزء بجزء، زي ذكور ÷ إناث.
+~ Proportionate death rate: وفيات مرض معين كنسبة % من كل الوفيات.
 ~ Mid-year population: عدد السكان يوم 1 يوليو.
-~ مؤشرات المرض: incidence و prevalence.
-~ مؤشرات الوفيات: crude death rate و case fatality وغيرهم.
-~ مؤشرات الخصوبة: crude birth rate و GFR.
-~ ## المستشفى
-~ Average length of stay: متوسط أيام إقامة المريض. Bed turnover rate: متوسط عدد المرضى على السرير الواحد في فترة.
+~ ## مؤشرات المرض
+~ Incidence: الحالات الجديدة لكل 1000 من المعرضين للخطر.
+~ Prevalence: الحالات الجديدة + القديمة لكل 100 من السكان.
+~ ## مؤشرات الوفيات
+~ Crude death rate: كل الوفيات لكل 1000 من سكان منتصف السنة.
+~ Age specific: وفيات فئة عمرية لكل 1000 من نفس الفئة.
+~ Case fatality: وفيات مرض لكل 100 حالة من نفس المرض.
+~ Cause specific و Proportionate.
+~ ## مؤشرات الخصوبة
+~ Crude birth rate: المواليد الأحياء لكل 1000 من السكان.
+~ General fertility rate: المواليد الأحياء لكل 1000 ست من 15 لـ49، وهو أحسن مقياس للخصوبة.
+~ ومعاهم: Fecundity rate و Age specific و Total fertility rate.
+~ ## إحصاءات المستشفى
+~ بتستخدم في تقييم جودة الرعاية والتخطيط وتوزيع الموارد.
+~ Average length of stay: متوسط أيام إقامة المريض (من غير المواليد).
+~ Bed turnover rate: متوسط عدد المرضى اللي عدوا على السرير في فترة.
+~ Bed occupancy فوق 100% معناه محتاجين سراير زيادة.
+~ العدوى المكتسبة: Hospital infection rate و Postoperative infection rate.
+~ ## ⭐ الأكثر تكرارًا في البنوك
+~ الفرق بين Incidence و Prevalence (أكتر حاجة بتتقلب).
+~ مقام كل معدل: 100 ولا 1000، ومين في المقام.
+~ Rate مقابل Ratio.
+~ تعريفات Crude death و Crude birth و GFR و Case fatality.
+~ من امتحانات 2022–2025: Crude birth rate و Case fatality و GFR و Prevalence و Bed turnover.
 D 25 b! | Define: Vital statistics | عرّفي الإحصاءات الحيوية | Branch of medical statistics | concerned with measurement of the health status of the community | through registration and presentation of vital events as indicators
 D 3 b! | Define: Incidence rate | عرّفي معدل الحدوث | Number of new cases of a disease | per 1000 population at risk | in a specified time and locality
 D 3 b! | Define: Prevalence rate | عرّفي معدل الانتشار | Total number of new and old cases of a disease | per 100 of total population | in a certain year and locality
@@ -321,3 +467,15 @@ T 25 b! | Rate is the relation of part to all multiplied by a constant at a cert
 T 25 b! | Ratio is the relation between a part and another part, such as male/female ratio. | Ratio جزء لجزء | T
 T 25 b! | Ratio is the relation of part to all multiplied by a constant. | Ratio جزء من الكل | F >> ده Rate.
 E 24 b! | Morbidity, mortality and fertility indicators | مؤشرات المرض والوفاة والخصوبة | Morbidity: incidence and prevalence rates | Mortality: crude, age specific, cause specific, proportionate and case fatality rates | Fertility: crude birth, general fertility, fecundity, age specific and total fertility rates
+C 25 n1 b | … is the number of discharges during a period divided by the available beds. (exams 2023, 2024) | الخروج ÷ السراير المتاحة | Bed turnover rate / Bed turnover
+C 25 n1 b | … means the relation of part to all multiplied by a factor at a certain time. (exam 2022) | علاقة الجزء بالكل في ثابت | Rate
+T 22 b | Incidence rate is the total number of new and old cases per 100 of total population. | معدل الحدوث الحالات الجديدة والقديمة | F >> ده Prevalence.
+T 22 b | Morbidity indicators include incidence rate and prevalence rate. | مؤشرات المرض: الحدوث والانتشار | T
+T 22 b | Mortality indicators include incidence and prevalence rates. (exam 2025) | مؤشرات الوفيات هي الحدوث والانتشار | F >> دي مؤشرات المرض.
+T 22 b | Fertility indicators are incidence rate and prevalence rate. | مؤشرات الخصوبة هي الحدوث والانتشار | F >> دي مؤشرات المرض.
+T 22 b | Crude birth rate is the number of live births per 1000 population in a certain year and locality. (exam 2024) | معدل المواليد الخام لكل 1000 من السكان | T
+T 22 b | Bed turnover rate is the average number of days that inpatients remained in the hospital. (exam 2025) | دوران السرير متوسط أيام الإقامة | F >> ده Average length of stay.
+M 21 b ! | The average turnover interval: | متوسط دوران السرير | Is the mean number of patients that occupied a bed during a period | Is important for scheduling non-emergency admissions | Is a measure of how quickly patients are dealt with | *All of the above
+M 28 b ! | Mortality indicators: (exam 2024) | من مؤشرات الوفيات | Prevalence rate | Incidence rate | *Death rate | Birth rate
+E 24 b | Healthcare statistics: what do they measure? | إحصاءات الرعاية الصحية بتقيس إيه | Hospital utilization: length of stay, bed turnover and occupancy | Admission and discharge statistics | Death rates: hospital and surgical | Hospital acquired infections: hospital and postoperative rates
+X 28 b | Match the definition with its rate (exam 2024) | وصّلي التعريف بالمعدل | New cases per 1000 population at risk = Incidence rate | Live births per 1000 females aged 15–49 = General fertility rate | Total deaths per 1000 mid-year population = Crude death rate | Discharges divided by available beds = Bed turnover rate

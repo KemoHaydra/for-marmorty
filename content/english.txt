@@ -1,11 +1,27 @@
 @ english | إنجليزي | English Language | English Language.pdf
 
 # 1 | Writing & Punctuation | الكتابة والترقيم
-~ خطوات البراجراف: اختاري الموضوع، Topic sentence (موضوع + Controlling idea)، دعمي بأمثلة، Concluding sentence، ومراجعة.
+~ ## خطوات كتابة البراجراف
+~ 1) اختاري الموضوع. 2) اكتبي Topic sentence. 3) ادعميها بأمثلة وتفاصيل. 4) Concluding sentence. 5) Proofreading (المراجعة آخر خطوة).
+~ Topic sentence = Topic + Controlling idea (الفكرة اللي هتتكلمي عنها).
+~ مثال: Exercise (موضوع) has many health benefits (فكرة مسيطرة).
+~ الـ Concluding sentence بتلخص أو بتعيد الفكرة بكلمات تانية، ومبتضيفش فكرة جديدة.
 ~ ## علامات الترقيم
-~ Apostrophe (') للاختصار والملكية. Colon (:) قبل قايمة أو للوقت. Semicolon (;) بين جملتين مستقلتين. Comma (,) بين عناصر.
-~ ## أخطاء الجمل
-~ Fragment: جملة ناقصة. Comma splice: جملتين كاملتين بينهم فاصلة بس. Fused sentence: جملتين من غير أي علامة.
+~ Apostrophe ('): اختصار (don't) أو ملكية (Jane's room).
+~ Colon (:): قبل قايمة، أو بين الساعات والدقايق (5:30).
+~ Semicolon (;): بين جملتين مستقلتين مرتبطين.
+~ Comma (,): بين عناصر قايمة.
+~ Quotation marks (" "): الكلام زي ما اتقال بالظبط.
+~ ## أخطاء الجمل التلاتة
+~ Fragment: جملة ناقصة. While Americans keep recycling the same cliches.
+~ Comma splice: جملتين كاملتين بفاصلة بس. He was tired, he went home.
+~ Fused sentence: جملتين من غير أي علامة. He became a leader he served his country well.
+~ التصليح: نقطة، أو Semicolon، أو فاصلة + and/but/so.
+~ ## ⭐ ركزي هنا
+~ تعرفي نوع الخطأ من المثال.
+~ وظيفة كل علامة ترقيم.
+~ خطوات البراجراف وتعريف Topic sentence.
+~ من امتحانات 2022–2025: ترقيم 5 جمل بييجي كل سنة، ونوع الجملة (Fragment / Comma splice / Fused) أكتر سؤال متكرر.
 D 15 | Define: Topic sentence | عرّفي الجملة الرئيسية | Sentence that states the main idea of the paragraph | contains a topic and a controlling idea
 C 15 n2 | A good topic sentence contains a … and a … | الجملة الرئيسية فيها | Topic | Controlling idea
 C 22 n3 | Three common sentence problems are: | أخطاء الجمل الثلاثة | Fragments / Fragment | Comma splices / Comma splice | Fused sentences / Fused sentence
@@ -22,12 +38,57 @@ T 17 | Proofreading is the last step in writing a paragraph. | المراجعة 
 T 20 | Quotation marks show words exactly as they were said. | علامات التنصيص للكلام بنصه | T
 X 20 | Match the mark with its use | وصّلي العلامة باستخدامها | Period = End of a statement | Question mark = End of a question | Exclamation point = Excitement or emphasis | Comma = Separate items in a list | Colon = Before a list or quote
 E 15 | Steps of writing a good paragraph | خطوات كتابة براجراف | Decide the topic | Develop a topic sentence | Demonstrate your point with facts and examples | Conclude with a concluding sentence | Look over and proofread
+M 6 b | She runs two miles every day, she is very healthy. This sentence is: | نوع الجملة | Fragment | *Comma splice | Correct | Fused
+M 6 b | We wanted to have a party everyone agreed to come. This sentence is: | نوع الجملة | Fragment | Comma splice | Correct | *Fused
+M 6 b | Should be able to visit. This sentence is: | نوع الجملة | *Fragment | Comma splice | Correct | Fused
+M 6 b | Every morning after breakfast, I go to college. This sentence is: | نوع الجملة | Comma splice | Fragment | *Correct
+M 6 b | He is rich he is sad. This sentence is: | نوع الجملة | Fragment | Comma splice | *Fused
+M 6 b | India is a fantastic country It has lovely people and great food. This structure is: | نوع الجملة | Comma splice | *Fused | Fragment
+M 6 b | She gave me a withering stare, I was really scared. This structure is: | نوع الجملة | *Comma splice | Fused | Fragment
+M 6 b | Open the door. This sentence is: | نوع الجملة | Fragment | Comma splice | *Correct | Fused
+M 6 b | She is poor. She is happy. This sentence is: | نوع الجملة | Fragment | Comma splice | *Correct | Fused >> البنك معلّم Fused، بس الجملتين بينهم نقطة فالترقيم صح.
+M 6 b | Although I have a headache. This sentence is: | نوع الجملة | *Fragment | Comma splice | Correct | Fused
+M 6 b | Because I'm young. This sentence is: | نوع الجملة | *Fragment | Comma splice | Correct | Fused
+M 6 b | Every evening after dinner. This sentence is: | نوع الجملة | *Fragment | Comma splice | Correct | Fused
+M 6 b | Such as books and movies. This structure is: | نوع الجملة | *Fragment | Comma splice | Correct | Fused
+M 6 b | We went camping on Friday, we took our tents, sleeping bags, and some food. This sentence is: | نوع الجملة | Fragment | *Comma splice | Correct | Fused
+E 3 b | Punctuate: may you lend me your pen ahmed | رقّمي الجملة | May you lend me your pen, Ahmed?
+E 3 b | Punctuate: in africa people believe in the supernatural very much | رقّمي الجملة | In Africa, people believe in the supernatural very much.
+E 3 b | Punctuate: his mothers english and his fathers german | رقّمي الجملة | His mother's English, and his father's German.
+E 3 b | Punctuate: while he was eating lunch robert suddenly felt ill | رقّمي الجملة | While he was eating lunch, Robert suddenly felt ill.
+E 3 b | Punctuate: luis cardaza who lives in san fernando spoke at the meeting | رقّمي الجملة | Luis Cardaza, who lives in San Fernando, spoke at the meeting.
+E 3 b | Punctuate: someone broke into the house nothing seemed to be missing | رقّمي الجملة | Someone broke into the house; nothing seemed to be missing.
+E 34 b | Punctuate (exam 2023): have they been to the doctor recently | رقّمي الجملة | Have they been to the doctor recently?
+E 34 b | Punctuate (exam 2023): he went to get a drink didnt he | رقّمي الجملة | He went to get a drink, didn't he?
+E 34 b | Punctuate (exam 2023): the students lockers is on the right | رقّمي الجملة | The students' lockers is on the right.
+E 34 b | Punctuate (exam 2023): she is my mother in law | رقّمي الجملة | She is my mother-in-law.
+E 36 b | Punctuate (exam 2022): after the student finished studying she took a break | رقّمي الجملة | After the student finished studying, she took a break.
+E 36 b | Punctuate (exam 2022): moataz please answer the call | رقّمي الجملة | Moataz, please answer the call.
+E 36 b | Punctuate (exam 2022): did you work on sunday marwa | رقّمي الجملة | Did you work on Sunday, Marwa?
+E 38 b | Punctuate (exam 2022): mohamed hala and nour are happy | رقّمي الجملة | Mohamed, Hala and Nour are happy.
+E 38 b | Punctuate (exam 2022): my mother need some tomatoes green pepper and carrots | رقّمي الجملة | My mother need some tomatoes, green pepper, and carrots.
+E 4 b | Punctuate: i need some butter garlic onions and milk | رقّمي الجملة | I need some butter, garlic, onions, and milk.
+E 4 b | Punctuate: father had to go into hospital he had heart problems | رقّمي الجملة | Father had to go into hospital; he had heart problems.
 
 # 2 | Past Continuous | الماضي المستمر
-~ التكوين: was / were + verb-ing. (الكتاب كاتب التكوين غلط في صفحة 28، والأمثلة نفسها صح.)
-~ الاستخدام: حدث كان شغال في وقت معين، أو حدث طويل قطعه حدث قصير (Past simple).
-~ When + ماضي بسيط، While + ماضي مستمر.
-~ أفعال مبتاخدش ing: know، like، love، want، need، believe، understand.
+~ ## التكوين
+~ was (I, he, she, it) + verb-ing.
+~ were (you, we, they) + verb-ing.
+~ النفي: wasn't / weren't + ing. السؤال: Was she sleeping?
+~ (الكتاب كاتب التكوين غلط في صفحة 28، والأمثلة نفسها صح.)
+~ ## الاستخدام
+~ حدث كان شغال في وقت معين: At 8 yesterday I was studying.
+~ حدث طويل قطعه حدث قصير: She was eating when the phone rang.
+~ حدثين شغالين مع بعض: Susan was playing while Mary was reading.
+~ ## When و While
+~ When + ماضي بسيط (الحدث القصير).
+~ While + ماضي مستمر (الحدث الطويل).
+~ ## أفعال مبتاخدش ing
+~ know، like، love، want، need، believe، understand.
+~ ## ⭐ ركزي هنا
+~ اختاري بين rang و was ringing: القصير Past simple، والطويل Past continuous.
+~ السؤال من "It was raining" هو "Was it raining?" مش "Did it raining?".
+~ "I burnt my shirt while I was ironing it" و "I was eating when my mother came" متكررين.
 M 31 | It … when I left home this morning. | اختاري الزمن الصح | snowed | *was snowing | is snowing | has snowed
 M 31 | My brother was talking on the phone when I … | اختاري الزمن الصح | was arriving | *arrived | arrive | had arriving
 M 32 | We were climbing the wall when the gardener … us. | اختاري الزمن الصح | was seeing | sees | *saw | seen
@@ -41,12 +102,37 @@ C 32 | When I arrived at the cinema, my friends (wait) … for me. | صرّفي 
 C 32 | While he was carrying a suitcase, he (drop) … it on his foot. | صرّفي الفعل | dropped
 T 30 | In "She was eating when the phone rang", the longer action is "was eating". | الحدث الأطول was eating | T
 T 29 | The question of "It was raining" is "Did it raining?". | السؤال Did it raining | F >> Was it raining?
+M 18 b | I couldn't watch the match because I … my homework at that time. | لأني كنت بعمل الواجب | was do | did | was did | *was doing
+M 18 b | I burnt my shirt while I … it. | حرقت القميص وأنا بكويه | am ironing | *was ironing | ironed | irons
+M 18 b | While my dad was reading a newspaper, my brother … | وبابا بيقرا أخويا جه | *came | was coming | had come
+M 18 b | I met Nour while I … | قابلت نور وأنا ماشي | walk | will walk | *was walking
+M 18 b | I was eating when my mother … | كنت باكل لما ماما جت | come | comes | *came | will come
+M 18 b | Moushan and Ali … when their parents arrived. | كانوا بيلعبوا لما أهلهم وصلوا | were play | played | *were playing | were played
+M 18 b | The students … when the teacher entered the class. | الطلبة كانوا بيتكلموا | were talk | talked | *were talking | were talked
+M 18 b | I broke that window while I … the room. | كسرت الشباك وأنا بدهن | *was painting | was paint | painted | has painted
+M 18 b | I … in a café when you called. | كنت قاعد لما كلمتني | sit | sat down | were sitting | *was sitting
+M 18 b | While my dad was watching TV, the telephone … | التليفون رن | ringing | *rang | had rung
 
 # 3 | Present Perfect | المضارع التام
-~ التكوين: have / has + V3.
-~ الاستخدام: بدأ في الماضي ولسه مستمر، فترة لسه مخلصتش، تكرار، حدث لسه حاصل (just)، أو وقت مش مهم.
-~ كلمات: since (بداية)، for (مدة)، just، already، yet، ever، never.
-~ لو فيه وقت محدد في الماضي (yesterday، ago، last، in 1972) نستخدم Past simple.
+~ ## التكوين
+~ have (I, you, we, they) / has (he, she, it) + التصريف التالت V3.
+~ النفي: haven't / hasn't + V3. السؤال: Have you done it?
+~ ## الاستخدام
+~ حدث بدأ في الماضي ولسه مستمر: I have lived here since 2010.
+~ فترة لسه مخلصتش (today، this week).
+~ حدث لسه حاصل: I have just finished.
+~ تجربة أو تكرار: This is the nicest restaurant I have ever seen.
+~ ## الكلمات الدالة
+~ since + بداية (since 1984، since June).
+~ for + مدة (for five years).
+~ just، already، yet (نفي وسؤال)، ever، never.
+~ ## مضارع تام ولا ماضي بسيط
+~ لو فيه وقت محدد خلص (yesterday، ago، last week، in 1972) نستخدم Past simple.
+~ ## ⭐ ركزي هنا
+~ since مقابل for.
+~ متحطيش yesterday مع Present perfect.
+~ احفظي V3 للأفعال الشاذة: seen، eaten، written، left، been، met.
+~ "I have seen that movie many times" و "has never ridden" و "for 4 hours" متكررين جدًا.
 M 42 | They … their exams yesterday. | اختاري الزمن الصح | have written | *wrote | write | had been writing
 M 42 | I … anything since breakfast. | اختاري الزمن الصح | didn't eat | *haven't eaten | don't eat | wasn't eating
 M 42 | Mark Spitz … seven Olympic gold medals in 1972. | اختاري الزمن الصح | has won | wins | *won | have won
@@ -64,11 +150,38 @@ C 43 | Yesterday I (lose) … my wallet. | صرّفي الفعل | lost
 C 39 | This is the nicest restaurant I (see) … | صرّفي الفعل | have seen / have ever seen / 've seen
 T 38 | "I have just finished my work" describes a very recent action. | just لحدث لسه حاصل | T
 T 42 | We use the present perfect with "yesterday". | نستخدم المضارع التام مع yesterday | F >> Past simple.
+M 12 b | It's a great movie. I have … that movie many times. | شفت الفيلم كتير | saw | *seen | see
+M 12 b | Have you … really strange or interesting food? | أكلت أكل غريب قبل كده | *ever eaten | never eaten | ate
+M 12 b | My sister … ridden a bicycle. She is afraid that she will fall off. | أختي عمرها ما ركبت عجلة | never | has ever | *has never
+M 12 b | He … late for 30 minutes. | متأخر بقاله نص ساعة | was | is | *has been
+M 12 b | He … his house. | لسه سايب البيت | *has just left | just leaves | was just leaving
+M 12 b | I … the dishes. | غسلت الأطباق خلاص | have been washed | washes | *have already washed
+M 12 b | This is the best film I … seen. | أحسن فيلم شفته | *have ever | was | have never | will
+M 12 b | I have waited for you … 4 hours. | مستنيك 4 ساعات | *for | ago | since | by
+M 12 b | I … finished my work yet. | لسه مخلصتش | *have not | was | have | were
+M 12 b | They … in Paris for 20 years. | بقالهم 20 سنة | *have been | be | will be | has been
+M 12 b | My sister … graduated from university yet. | لسه متخرجتش | have not | has | *has not | is
+M 13 b | I … this much fun since I was a kid. | ماتبسطتش كده من صغري | hadn't had | *haven't had | haven't | didn't have
+M 13 b | Recently, many tourists … several places in Egypt. | مؤخرًا سياح كتير زاروا | *have visited | had visited | was visited
+M 13 b | We … our grandmother for a long time. | مشفناش تيتا من زمان | *haven't seen | didn't see | saw
+M 13 b | He … in London for two years. | بقاله سنتين في لندن | *has lived | lived | lives | have lived
+M 13 b | This is the best novel I have … read. | أحسن رواية قريتها | *ever | never | yet | ago
+M 13 b | He … late since 6 o'clock. | متأخر من الساعة 6 | was | is | *has been | had been
 
 # 4 | Present Perfect Continuous | المضارع التام المستمر
-~ التكوين: have / has + been + verb-ing.
-~ الاستخدام: مدة من الماضي لحد دلوقتي، أو lately وrecently.
-~ مع أفعال زي have (يملك) وknow نستخدم المضارع التام العادي.
+~ ## التكوين
+~ have / has + been + verb-ing.
+~ ## الاستخدام
+~ حدث مستمر من الماضي لحد دلوقتي ومركزين على المدة: I have been waiting for an hour.
+~ حاجات بتحصل مؤخرًا: She has been watching too much TV lately.
+~ كلمات: for، since، lately، recently، all day.
+~ ## الفرق عن المضارع التام
+~ التام العادي بيركز على النتيجة: I have written three letters.
+~ التام المستمر بيركز على الاستمرار: I have been writing letters all morning.
+~ مع أفعال زي have (يملك) و know نستخدم التام العادي.
+~ ## ⭐ ركزي هنا
+~ التكوين بـ been + ing.
+~ for over an hour و lately علامات عليه.
 M 48 | They … for the last hour. | اختاري الزمن الصح | talk | are talking | *have been talking | talked
 M 49 | Choose the correct sentence: | اختاري الجملة الصح | Sam has been having his car for two years. | *Sam has had his car for two years. | Sam is having his car for two years. | Sam have had his car for two years.
 M 48 | James … at the university since June. | اختاري الزمن الصح | teaches | is teaching | *has been teaching | was teaching
@@ -80,9 +193,19 @@ C 49 | She (watch) … too much television lately. | صرّفي الفعل | has
 T 47 | The present perfect continuous is formed by have/has + been + verb-ing. | التكوين have/has + been + ing | T
 
 # 5 | Past Perfect | الماضي التام
-~ التكوين: had + V3. النفي: hadn't + V3.
-~ الاستخدام: حدث خلص قبل حدث تاني في الماضي. الأول had + V3، والتاني Past simple.
-~ كلمات: by the time، before، after، already، because.
+~ ## التكوين
+~ had + V3 مع كل الضماير. النفي: hadn't + V3. السؤال: Had you seen it?
+~ ## الاستخدام
+~ حدث خلص قبل حدث تاني في الماضي.
+~ الأقدم: had + V3. الأحدث: Past simple.
+~ The thieves had spent the money when the police found them.
+~ ## الكلمات الدالة
+~ by the time، before، after، already، never ... before، because.
+~ After + ماضي تام، Before + ماضي بسيط.
+~ ## ⭐ ركزي هنا
+~ رتبي الحدثين الأول: مين حصل قبل؟
+~ أسئلة "by the time" و "because" كتير.
+~ "She hadn't been on a plane before" و "I had finished my work before I went to bed" متكررين.
 M 61 | The thieves had already spent the money when the police … them. | اختاري الزمن الصح | had caught | *caught | catch | have caught
 M 62 | The car stopped because we … out of petrol. | اختاري الزمن الصح | ran been | have run | *had run | run
 M 62 | By the time I met John, he … college. | اختاري الزمن الصح | leaves | has left | *had left | was leave
@@ -97,10 +220,27 @@ C 62 | It was half past three and we still (not / eat) … lunch. | صرّفي �
 C 51 | By the time he finally arrived yesterday, I (wait) … for over an hour. | صرّفي الفعل | had been waiting
 T 56 | The past perfect is formed by had + past participle. | التكوين had + V3 | T
 X 56 | Match the tense with its form | وصّلي الزمن بتكوينه | Past continuous = was / were + verb-ing | Present perfect = have / has + past participle | Present perfect continuous = have / has + been + verb-ing | Past perfect = had + past participle
+M 20 b | My aunt flew to Paris last year. She … on a plane before that. | مكانتش ركبت طيارة قبلها | *hadn't been | didn't take | not taken
+M 20 b | I … my work before I went to bed. | خلصت شغلي قبل ما أنام | *had finished | will finish | finished
+M 20 b | The train had left before we … the station. | القطر مشي قبل ما نوصل | *reached | had reached | has reached
+M 20 b | The thieves had already spent the money when the police … them. | البوليس مسكهم | catch | had caught | *caught | catching
+M 20 b | My students … some money after they had seen a documentary about Africa. | جمعوا فلوس بعد ما شافوا الفيلم | *raised | had raised | raise | are raising
+M 20 b | The car stopped because we … out of petrol. | البنزين كان خلص | run | *had run | ran | running
+M 20 b | I … my hand before I ate my food. | غسلت إيدي قبل ما آكل | wash | *had washed | was washing | washed
 
 # 6 | Mixed Tenses | مراجعة الأزمنة
-~ every Monday وusually: مضارع بسيط. now وShhh وLook: مضارع مستمر.
-~ yesterday وago: ماضي بسيط. since وfor وnever: مضارع تام. by the time + ماضي: ماضي تام.
+~ ## إزاي تعرفي الزمن من الكلمة
+~ every Monday، usually، always: مضارع بسيط.
+~ now، Look!، Shhh، Be quiet: مضارع مستمر.
+~ yesterday، ago، last: ماضي بسيط.
+~ when + حدث قاطع: ماضي مستمر.
+~ since، for، never، ever: مضارع تام.
+~ by the time + ماضي: ماضي تام.
+~ ## طريقة الحل
+~ 1) دوري على الكلمة الدالة. 2) حددي الوقت (ماضي ولا دلوقتي). 3) شوفي الحدث خلص ولا مستمر. 4) ظبطي الفعل مع الفاعل.
+~ ## ⭐ ركزي هنا
+~ ده أقرب شكل لسؤال الامتحان في الجرامر، حليه أكتر من مرة.
+~ أسئلة yesterday و ago و last (ماضي بسيط) موجودة في كل امتحان.
 M 65 | Be quiet! John … | اختاري الزمن الصح | sleeps | *is sleeping | slept | has slept
 M 65 | Every Monday, Sally … her kids to football practice. | اختاري الزمن الصح | is driving | drove | *drives | has driven
 M 66 | I … a mystery movie when the electricity went out. | اختاري الزمن الصح | watched | *was watching | have watched | watch
@@ -114,14 +254,57 @@ C 73 | Since I began acting, I (perform) … in two plays. | صرّفي الفع
 C 72 | When I arrived home last night, I discovered that Jane (prepare) … a beautiful dinner. | صرّفي الفعل | had prepared
 C 65 | Usually, I (work) … as a secretary at ABT. | صرّفي الفعل | work
 C 65 | Don't forget your umbrella. It (rain) … | صرّفي الفعل | is raining
+M 16 b | She … to school yesterday. | راحت المدرسة امبارح | *went | goes | go
+M 16 b | We … a tree house last week. | بنينا بيت شجرة | will build | were building | *built
+M 16 b | Two years ago, Fiona … her leg. | كسرت رجلها من سنتين | will break | had broken | *broke
+M 16 b | He … the museum yesterday. | زار المتحف | *visited | visits | visit | will visit
+M 16 b | I … my work 3 hours ago. | خلصت من 3 ساعات | finish | will finish | *finished
+M 16 b | Ahmed … his arm on a hot iron. | حرق دراعه بالمكواة | *burned | broke | sprained
+M 16 b | He … ill for 10 days. | كان تعبان 10 أيام | *was | is | has been
+M 16 b | He asked what I … | سألني بحب إيه | like | *liked | has liked
+M 16 b | All … out an hour ago. | كلهم خرجوا من ساعة | has gone | *went | go | goes
+M 16 b | Sam … in San Diego a week ago. | وصل من أسبوع | arrive | arriving | have arrived | *arrived
+M 16 b | Steven … seven Olympic gold medals in 1972. | كسب 7 دهب | have won | is winning | *won
+M 16 b | Shakespeare … a lot of plays. | شكسبير كتب مسرحيات | *wrote | writes | have written | is writing
+M 16 b | I … him last June. | قابلته في يونيو | *met | meets | meet | will meet
 
 # 7 | Reading: Term One Passages | قطع الترم الأول
-~ 8 قطع: Ancient Egypt (ص 33)، China's One Child (40)، Conversation (44)، Technology (52)، Life Balance (59)، Sleeping Tricks (63)، Stress (68)، Mistakes (74).
-~ Vizier: كبير الوزراء، بيمثل الفرعون في الإدارة والخزانة والقضاء.
-~ One-child policy: بدأت 1979، ومخالفتها غرامات، والطفل ميتحسبش في التعليم والعلاج.
-~ Active listening: انتباه، لغة جسد، استيضاح، تقدير المشاعر.
+~ ## Ancient Egypt
+~ إنجازات في الفن والعمارة والهندسة والطب وإدارة الدولة، وأول حكومة لمملكة موحدة.
+~ Pharaoh: الحاكم وقائد الجيش. Vizier: كبير الوزراء (الإدارة والخزانة والقضاء).
+~ الآلهة: Ra الشمس، Isis الطبيعة والسحر، Horus الحرب، Osiris الموتى.
+~ الفلاحين أغلبية السكان وبيدفعوا ضريبة عمل، والأرض ملك الفرعون أو المعابد أو النبلاء.
+~ الستات كانوا يملكوا ويبيعوا ويتجوزوا ويتطلقوا ويورثوا ويتقاضوا.
+~ ## China's One Child Policy
+~ السكان حوالي 1.2 مليار (خمس سكان العالم). السياسة الأقوى بدأت 1979.
+~ طفل واحد لكل زوجين في المدن، ما عدا الأقليات العرقية، ولازم Birth coupon.
+~ المخالفة: غرامة، والطفل ميتحسبش ومياخدش علاج ولا تعليم ولا شغل.
+~ النجاح: منعت 250 مليون ولادة. العيوب: قتل البنات، الرجالة أكتر بـ60 مليون، إجهاض، والخوف من رعاية الولادة.
+~ ## Conversation و Technology
+~ المحادثة زي Ping pong: أخذ وعطاء. الأسئلة الجيدة واضحة ومفتوحة (مش yes/no).
+~ Active listening: انتباه كامل، لغة جسد وتواصل بالعين.
 ~ The four C's: Communication، Creativity، Collaboration، Critical thinking.
-~ Sleep hygiene: عادات نوم صحية. الضلمة بتزود Melatonin، والرياضة بتزود Serotonin وتقلل Cortisol.
+~ Wiki: موقع المستخدمين بيعدلوا محتواه مع بعض.
+~ ## Work-Life Balance
+~ التوازن بين الشغل والحياة الشخصية. أسباب الخلل: العولمة، Outsourcing، عدم أمان الوظيفة.
+~ النتايج: إنتاجية أقل، اكتئاب، ضغط، Burnout.
+~ صاحب العمل: Flex time، إجازة وضع، شغل من البيت، أماكن رياضة.
+~ ## Sleeping Tricks
+~ Sleep hygiene: عادات النوم الصحية.
+~ برّدي الأوضة، مواعيد ثابتة، نور بالنهار وضلمة بالليل (Melatonin).
+~ أكل دسم أعمق للنوم من الكربوهيدرات حسب القطعة، موسيقى، رياضة (تزود Serotonin وتقلل Cortisol)، سرير مريح، اقفلي الأجهزة، Aromatherapy، ومفيش كافيين قبل النوم بـ6 ساعات.
+~ ## Stress
+~ الكاتب راح للدكتور بوجع معدة وطلع من الضغط.
+~ الأسباب الأربعة: الفلوس، الشغل، العلاقات، الأسرة.
+~ الحلول: تحكم في بيئتك (صحي 10 دقايق بدري وركب أتوبيس)، حياة صحية، تقبلي اللي مش هتغيريه، واتكلمي مع صاحبتك.
+~ ## Mistakes
+~ الغلط لا مفر منه (Inevitable)، وهو جزء من النمو والتطور.
+~ التعامل: توقعيه، عقلية تجربة، وتفكير تطوري مش ثابت.
+~ فوايده: بيعلمك حاجة جديدة، ويعمق معرفتك، ويخليكي متواضعة، ويقترح اختيارات أحسن.
+~ ## ⭐ ركزي هنا
+~ مفردات الـ Synonyms في قطع التكنولوجيا والأخطاء.
+~ أسئلة صح وغلط على الأرقام والتفاصيل.
+~ ترجمة فقرات الفلاحين والتوازن والنوم.
 M 33 | The powerful chief minister who served the Pharaoh was the: | كبير وزراء الفرعون | Scribe | *Vizier | Priest | Overseer
 M 33 | The majority of the ancient Egyptian population were: | أغلب المصريين القدماء كانوا | Scribes | Nobles | *Farmers | Priests
 M 33 | The sun god in ancient Egypt was: | إله الشمس | Isis | Horus | *Ra | Osiris
@@ -157,8 +340,18 @@ E 40 | What are the disadvantages of the one-child policy? | عيوب سياسة
 E 75 | What are some benefits of making mistakes? | فوايد الغلط | Point us to something we did not know | Deepen our knowledge | Teach us more about others | Teach us forgiveness | Invite us to better choices | Make us more humble
 
 # 8 | Writing & Translation | براجراف وترجمة
-~ في الترجمة: ترجمي المعنى جملة جملة، وابدأي بالفعل في العربي.
-~ في البراجراف: Topic sentence، ثم 3 أفكار بـ First, Second, Finally، ثم خاتمة بـ In conclusion.
+~ ## البراجراف
+~ Topic sentence، وبعدين 3 أفكار بـ First و Second و Finally، وخاتمة بـ In conclusion.
+~ من 6 لـ8 جمل كفاية، وبنفس الزمن، وراجعي الإملا والترقيم.
+~ ## قالب جاهز
+~ The importance of [الموضوع] cannot be denied. First, it ... Second, it ... Finally, it ... In conclusion, ... is very important in our life.
+~ ## الترجمة
+~ اقري الجملة كلها الأول، ترجمي المعنى مش كلمة كلمة، وابدأي بالفعل في العربي.
+~ ## موضوعات متكررة في الكتاب
+~ أهمية النوم، التوازن بين الشغل والحياة، أسباب الضغط وإزاي تتغلبي عليه، استراتيجيات المحادثة.
+~ ## ⭐ ركزي هنا
+~ احفظي القالب واكتبي براجراف واحد على الأقل بإيدك قبل الامتحان.
+~ اتدربي على ترجمة فقرات صفحة 35 و60 و64.
 E 35 | Translate into Arabic the passage about farmers (book page 35) | ترجمي فقرة الفلاحين صفحة 35 | كان الفلاحون يمثلون أغلبية السكان كما في كل المجتمعات القديمة | كانت الأرض ملكًا للفرعون أو المعابد الغنية أو عائلة نبيلة | كان الفلاحون يدفعون ضريبة عمل | كان عليهم أحيانًا العمل في مشروعات عامة كالري والبناء
 E 60 | Translate into Arabic the passage about work-life balance (book page 60) | ترجمي فقرة التوازن صفحة 60 | التوازن بين العمل والحياة يعني التوازن بين عمل الشخص وحياته الشخصية | الجوانب الأخرى قد تكون اهتمامات شخصية أو الأسرة أو أنشطة اجتماعية وترفيهية | يعمل كثيرون ساعات أطول ويأخذون إجازات أقل بسبب العولمة وفقدان الأمان الوظيفي | نتيجة لذلك يقل الوقت المخصص للأسرة وتطوير الذات | عدم التوازن يؤدي إلى قلة الإنتاجية والاكتئاب والضغط والإرهاق
 E 64 | Translate into Arabic the passage about sleep (book page 64) | ترجمي فقرة النوم صفحة 64 | صعوبة النوم ليست محبطة فقط بل قد تؤثر على صحتك العقلية والجسدية | قلة النوم لها آثار سلبية على المخ والجسم مثل التعلم والذاكرة والمزاج | عادات النوم الصحية تصنع فرقًا كبيرًا في جودة حياتك | تُعرف عادات النوم الصحية بنظافة النوم الجيدة | تساعدك على الشعور الجيد وتجعل جسمك ومخك يعملان بشكل سليم
@@ -168,10 +361,24 @@ E 70 | Write a paragraph: What makes you stressed and how can you overcome it? |
 E 46 | Write a paragraph: Strategies I use while speaking with others | براجراف عن استراتيجيات المحادثة | Topic sentence: Good conversation needs give and take | Ask open-ended follow-up questions | Listen actively with eye contact and nodding | Check understanding | Conclusion: these strategies help me communicate well
 
 # 9 | Term Two Grammar | جرامر الترم التاني (إضافي)
+~ ## تنبيه
 ~ الكتاب كاتب إن الجزء ده للترم التاني (من صفحة 77). ذاكريه بس لو عليكي.
-~ If الأولى: If + مضارع بسيط، will + مصدر. التانية: If + ماضي، would + مصدر. التالتة: If + had + V3، would have + V3. الصفرية: مضارع مع مضارع.
-~ Passive: مفعول + be بنفس الزمن + V3.
-~ Compound: جملتين مستقلتين بـ and, but, or, so. Complex: مستقلة + تابعة بـ because, when, if, who.
+~ ## If
+~ الصفرية: مضارع + مضارع (حقايق): If water boils, it turns into steam.
+~ الأولى: If + مضارع بسيط، will + مصدر.
+~ التانية: If + ماضي، would + مصدر (If I were you).
+~ التالتة: If + had + V3، would have + V3.
+~ ## Passive
+~ المفعول + be بنفس الزمن + V3.
+~ A storm destroyed the cottage ← The cottage was destroyed by a storm.
+~ ## أنواع الجمل والمقارنة
+~ Compound: جملتين مستقلتين بـ and, but, or, so.
+~ Complex: مستقلة + تابعة بـ because, when, if, who.
+~ المقارنة: -er than أو more than. التفضيل: the -est أو the most. good ← better ← the best.
+~ الظرف: loud ← loudly، good ← well.
+~ ## ⭐ ركزي هنا
+~ شكل كل حالة من If.
+~ تحويل الجملة للمبني للمجهول بنفس الزمن.
 M 79 | If the class is full, we … another one. | اختاري الصح | found | *will find | would find | had found
 M 81 | If I … you, I wouldn't worry. | اختاري الصح | am | *were | will be | had been
 M 87 | If you had studied, you … the test. | اختاري الصح | will pass | would pass | *would have passed | passed
@@ -186,10 +393,22 @@ C 109 | The boy is loud. He shouts … | حولي لظرف | loudly
 C 109 | She is a good dancer. She dances really … | حولي لظرف | well
 
 # 10 | Term Two Readings | قطع الترم التاني (إضافي)
-~ القطع دي مكانها في الكتاب بعد فاصل الترم التاني (صفحة 77). بس الفهرس (صفحة 5) حاطط Time Management وThe Sun في الترم الأول، فاسألي الدكتور عليهم.
-~ Time management: Urgent محتاج انتباه فوري، Important ليه عواقب.
-~ Maslow: Physiological، Safety، Love، Esteem، Self-actualization.
-~ Blue moon: تاني بدر في نفس الشهر، والتعبير معناه نادر جدًا.
+~ ## تنبيه
+~ القطع دي بعد فاصل الترم التاني (صفحة 77). بس الفهرس (صفحة 5) حاطط Time Management و The Sun في الترم الأول، فاسألي الدكتور عليهم.
+~ ## Time management
+~ Urgent: محتاج انتباه فوري. Important: ليه عواقب ونتايج.
+~ ## Maslow
+~ بالترتيب من تحت: Physiological، Safety، Love/Belonging، Esteem، Self-actualization.
+~ الأساسية: الأكل والمية والنوم.
+~ ## The Sun / Blue moon
+~ Blue moon: تاني بدر في نفس الشهر، والتعبير معناه حاجة نادرة جدًا.
+~ ## Selfies و النجاح
+~ القطعة بتقول ضحايا السيلفي أكتر من ضحايا القرش.
+~ صفات الناجحين: Aspiration، Drive، Willingness to learn، Patience، Discipline.
+~ ## ⭐ ركزي هنا
+~ ترتيب هرم ماسلو.
+~ صفات الناجحين الخمسة.
+~ المرادفات في قطعة السيلفي.
 M 83 | Picking your children up from school is: | تجيبي أولادك من المدرسة | Urgent only | Important only | *Both urgent and important | Neither
 M 89 | According to Maslow, the most basic needs are: | أهم احتياجات عند ماسلو | Safety | *Physiological | Esteem | Self-actualization
 M 118 | A blue moon happens when: | Blue moon يحصل لما | The moon is blue | *There are two full moons in one month | We cannot see the moon | We see a small part of the moon
@@ -201,3 +420,90 @@ T 130 | An American man fell off a cliff in South Africa. | راجل أمريك�
 X 130 | Synonyms: Selfies passage | مرادفات قطعة السيلفي | Hazard = Danger | Ubiquitous = Very common | Lethal = Deadly | Resulted in = Lead to | Circumstances = Situations | Latest = Most recent | Reporters = Journalists | Alone = Exclusively
 X 89 | Match Maslow's need with its example | وصّلي احتياج ماسلو بمثاله | Physiological = Food and sleep | Safety = Security and order | Love and belongingness = Friendship | Esteem = Achievement and respect | Self-actualization = Realizing personal potential
 E 123 | Five traits of successful people | 5 صفات للناجحين | Aspiration: clear goals | Drive: motivation to reach goals | Willingness to learn | Patience | Discipline
+
+# 11 | Exam Grammar & Prepositions | جرامر الامتحانات وحروف الجر
+~ ## المضارع البسيط
+~ حقايق وعادات وروتين: Subject + V1، ومع he / she / it نزود s أو es.
+~ الكلمات: always، usually، often، sometimes، never، every day.
+~ النفي don't / doesn't + مصدر. السؤال Do / Does + الفاعل + مصدر.
+~ ## المضارع المستمر
+~ am / is / are + verb-ing: حاجة بتحصل دلوقتي.
+~ الكلمات: now، right now، at the moment، Look!، Listen!، these days.
+~ ## حروف الجر المتكررة
+~ interested in، kind of you، suffer from، afraid of، worried about، guilty of.
+~ ## ⭐ الأكثر تكرارًا في البنوك
+~ The water boils at 100 degrees (مضارع بسيط للحقايق).
+~ interested in، kind of، suffers from: بتيجي في كل امتحان تقريبًا.
+~ رقم الصفحة في الأسئلة دي هو صفحة بنك الإنجليزي.
+M 8 b | Every morning my mother … at 6 o'clock. | ماما بتصحى 6 | get up | get ups | *gets up
+M 8 b | Do you … milk in your coffee? | بتحب اللبن في القهوة | *like | likes | liks
+M 8 b | The water … at 100 degrees. | المية بتغلي عند 100 | *boils | boiled | boil | will boil
+M 8 b | Ahmed usually … to school every day. | أحمد بيروح المدرسة | go | *goes | went | gone
+M 8 b | The sun … from the east. | الشمس بتطلع من الشرق | *rises | rise | rose | will rise
+M 8 b | Do they … how to play chess? | بيعرفوا يلعبوا شطرنج | *know | knows | knos
+M 8 b | All that … is not gold. | مش كل ما يلمع دهب | *glitters | glittering | glitter
+M 8 b | Criminals are people who are guilty of … the law. | مذنبين بكسر القانون | *breaking | cheating | committing
+M 8 b | Feeling OK? … not looking very well. | شكلك مش كويس | Do you | *You are | Are you >> البنك كاتب الإجابة Are you بس الجملة محتاجة You are.
+M 8 b | I promise I'll call you as soon as I … | هكلمك أول ما أوصل | will arrive | *arrive | 'll arrive
+M 8 b | Ice … at zero degrees Celsius. | التلج بيسيح عند صفر | *melts | melting | melted
+M 10 b | I am watching TV and my sister … a book. | أختي بتقرا | reading | *is reading | reads
+M 10 b | Lina and Gehan … outside in the yard now. | بيلعبوا برّه دلوقتي | *are playing | is playing | plays
+M 10 b | I can't talk to you right now because I … | مش هعرف أكلمك لأني بذاكر | *am studying | am study | are studying
+M 10 b | At this moment, I … English. | بذاكر إنجليزي دلوقتي | *am studying | study | have studied
+M 10 b | Get your coat and umbrella with you; it … raining now. | الدنيا بتمطر | had been | will being | *is
+M 10 b | He is … now. | بيلعب دلوقتي | play | *playing | played | will play
+M 13 b | The child … because she wants to sleep now. | الطفلة بتعيط دلوقتي | cried | cry | *is crying
+M 13 b | She likes tasty food but these days she … from fast food restaurants. | اليومين دول بتاكل وجبات سريعة | eats | eat | *is eating
+M 13 b | He is rich but these days he … his bike. | اليومين دول بيستخدم العجلة | uses | use | *is using
+M 20 b | He is interested … history. | مهتم بالتاريخ | about | of | *in | on
+M 20 b | It was kind … you to help. | لطيف منك تساعد | *of | in | about | on
+M 20 b | Nagham suffers … diabetes. | عندها سكر | about | in | *from | on
+M 20 b | Rania is afraid … spiders. | بتخاف من العناكب | from | in | about | *of
+M 20 b | I am worried … the exam. | قلقانة من الامتحان | in | *about | on | of
+M 8 b | Work-life … makes the employees enjoy both work and social life. | التوازن بين الشغل والحياة | *balance | imbalance | conflict | fighting
+M 8 b | Healthy sleep … make you feel fine and make the body and brain function properly. | عادات النوم الصحية | hobbies | *habits | works | jobs
+M 12 b | Social networking … have made the world really a small village. | مواقع التواصل | location | places | *sites
+M 12 b | Jamal has just sent me the … plans for this weekend. | بعتلي إيميل بالخطط | mail | *e-mail | website
+
+# 12 | Past Exam Passages & Translation | قطع وترجمة الامتحانات
+~ ## شكل الامتحان (من 2022 لـ2025)
+~ قطعة خارجية وأسئلة عليها، واختيارات جرامر، وترقيم 5 جمل، وترجمة.
+~ قطع القراءة في الامتحان من برّه الكتاب، فاتدربي على القطع دي.
+~ ## إزاي تحلي قطعة
+~ اقري الأسئلة الأول، وبعدين دوري على الكلمة في القطعة، وجاوبي بجملة قصيرة من القطعة.
+~ ## ⭐ الأكثر تكرارًا في البنوك
+~ الترجمة: فقرة الفلاحين في مصر القديمة جت 2024 و2023 و2025.
+~ رقم الصفحة هنا هو صفحة بنك الإنجليزي.
+P ext | Many people like to take part in extreme sports. These sports are thrilling but can be dangerous. They require skill and technique and a sense of adventure. Hang gliding, skydiving and hot-air ballooning are just three of the many extreme sports. Hot-air ballooning is recognised as a sport in 1960. The huge balloons are made from nylon and are lifted into the sky by controlling the air inside. To make the balloon go higher, the pilot blasts hot air inside it. Bottled propane gas is used to heat the air. This fuel can be turned off and on by the balloonist. To make the balloon descend, the air has to be left to cool. A basket, which holds the balloonist and passengers, is attached to the balloon by wires.
+P food | It is necessary for everyone to cut down on food expenses. Since the early 1970s, the cost of food has gone up faster than the cost of all commodities and services. The increase has mounted to more than 300%. For all Egyptian families, food is the biggest item in their monthly household budget. In fact, it swallows more than half the budget of millions of low-income families. Is it the fate of those families to face starvation? Write a list of your needs. Don't buy items which are not on the list. Choose the cheapest and healthiest food: fresh vegetables instead of frozen ones, chickens instead of red meat, cheese, beans and eggs instead of meat. Don't go shopping on an empty stomach.
+P bp | Doctors do not always know what causes high blood pressure, called hypertension. Men's hypertension rates are much greater than women's. The disease usually begins in middle or old age and sometimes runs in families. Many people have it without knowing because there are usually no obvious symptoms. If you are heavy, losing weight can help. Some people's blood pressure goes down when they give up salt. Others improve by learning to relax and by the right kind of exercise. It is possible to control high blood pressure with proper medicine. High blood pressure can lead to serious problems such as heart diseases, so it is very important to control it.
+P taj | The Taj Mahal, outside the city of Agra in India, was built by the Emperor Shah Jahan. It is a tomb for his favourite wife, Mumtaz Mahal. Her body is buried under the building. The Taj Mahal was started in 1633 and took 22 years to build. Today it is one of the most popular buildings in the world for tourists. It is built of white stone covered with beautiful designs. The highest part of the roof is shaped like an onion. In front of the building is a lake. At night, in the light of the moon, you can see the Taj Mahal in this lake.
+P tmist | When we accept change as the natural structure of the world, we are able to work with the ebb and flow of life. When we recognize the inevitability of mistakes as part of the ongoing experiment which life is, then we can relax more.
+P tconv | Conversations should be like a game of ping pong. You wait for the ball to come over the net, then you hit it back to the person on the other side. In a good conversation, there is both give and take.
+P ttech | Technology also lends itself very well to personalized and independent learning where students can work at their own pace, complete interactive exercises in class or at home and receive immediate feedback.
+P tstr | We all have problems that can make us feel stressed, but the difference is in how we manage that stress. Some people are able to remain calm and in control, despite the demands and pressures of everyday life.
+P tegy | The civilization of Ancient Egypt is known for its obvious achievements in many fields, including art, architecture, engineering, medicine and statecraft. Its great buildings on the banks of the River still amaze whoever see them.
+P tchina | Critics of the policy say it has led in some cases to the killing of female infants because of the traditional preference for boys. The number of men is thought to outnumber women in China by more than 60 million.
+E 31 b pext | What do extreme sports require? (exam 2024) | الرياضات الخطيرة محتاجة إيه | Skill and technique and a sense of adventure
+E 31 b pext | What does a balloonist do to lift or descend a balloon? (exam 2024) | إزاي يطلع وينزل المنطاد | Blasts hot air inside the balloon to go higher | Leaves the air to cool to descend
+M 31 b pext | The air gets hot or cool by the … (exam 2024) | مين بيسخن الهوا ويبرده | skill | wires | *balloonist | basket
+M 31 b pext | According to the passage, the basket carries … (exam 2024) | السلة بتشيل مين | only the pilot | passengers only | *the pilot and passengers | the multicolour balloon
+E 33 b pfood | How have prices increased since the 1970s? (exam 2025) | الأسعار زادت إزاي | Food cost has gone up faster than all commodities and services | The increase is more than 300%
+E 33 b pfood | How can you avoid buying unnecessary food? (exam 2025) | إزاي متشتريش حاجة ملهاش لازمة | Write a list of your needs and buy only what is on it | Don't go shopping on an empty stomach
+E 33 b pfood | Find words which mean: reduce / suffering or death from lack of food (exam 2025) | هاتي كلمة بنفس المعنى | Reduce = cut down | Lack of food = starvation
+M 33 b pfood | The word "it" in "it swallows more than half the budget" refers to: (exam 2025) | كلمة it بترجع على | the budget | *food | commodities | services
+M 33 b pfood | As food is the biggest item in the family budget, people should: (exam 2025) | الناس المفروض | buy all the food they like | not buy any frozen food | *buy only healthy and cheap food | eat only when hungry
+E 35 b pbp | What should a person do to keep blood pressure normal? (exam 2023) | يعمل إيه علشان ضغطه | Lose weight | Give up salt | Learn to relax | Do the right exercise | Take proper medicine
+E 35 b pbp | Which sex has higher hypertension rates? (exam 2023) | مين أكتر | Men
+M 35 b pbp | Hypertension requires … salt in food. (exam 2023) | ملح قد إيه | more | *less | most | much
+M 35 b pbp | The pronoun "it" in "it is very important to control it" means: (exam 2023) | كلمة it يعني | a disease | blood | pressure | *hypertension
+E 37 b ptaj | Who was Mumtaz Mahal? (exam 2022) | مين ممتاز محل | The favourite wife of the Emperor Shah Jahan
+E 37 b ptaj | In what year did they finish building the Taj Mahal? (exam 2022) | خلص سنة كام | 1655, because it started in 1633 and took 22 years
+M 37 b ptaj | Why was the Taj Mahal built? (exam 2022) | اتبنى ليه | in memory of Shah Jahan | to attract tourists | *in memory of Shah Jahan's wife | as a castle
+M 37 b ptaj | Why can visitors see the Taj Mahal in the lake? (exam 2022) | ليه بيبان في البحيرة | *The water is like a mirror | The building is in the middle of a lake | It is on an island | The city is often flooded
+E 30 b ptmist | Translate into Arabic (mistakes) | ترجمي | عندما نقبل التغيير كجزء طبيعي من العالم نقدر نتعامل مع مد وجزر الحياة | وعندما ندرك إن الأخطاء لا مفر منها كجزء من التجربة المستمرة للحياة نقدر نسترخي أكتر
+E 28 b ptconv | Translate into Arabic (conversation) | ترجمي | المحادثات المفروض تكون زي لعبة تنس الطاولة | بتستني الكرة تعدي الشبكة وبعدين تردها للشخص التاني | المحادثة الجيدة فيها أخذ وعطاء
+E 29 b pttech | Translate into Arabic (technology) | ترجمي | التكنولوجيا مناسبة جدًا للتعلم الشخصي والمستقل | الطلاب يشتغلوا بسرعتهم ويحلوا تدريبات تفاعلية في الفصل أو البيت | ويحصلوا على تغذية راجعة فورية
+E 36 b ptstr | Translate into Arabic (stress, exam 2022) | ترجمي | كلنا عندنا مشاكل ممكن تحسسنا بالضغط | لكن الفرق في إزاي بندير الضغط ده | بعض الناس بيقدروا يفضلوا هاديين ومتحكمين رغم متطلبات وضغوط الحياة اليومية
+E 38 b ptegy | Translate into Arabic (Ancient Egypt, exam 2022) | ترجمي | حضارة مصر القديمة معروفة بإنجازاتها الواضحة في مجالات كتير | منها الفن والعمارة والهندسة والطب وإدارة الدولة | مبانيها العظيمة على ضفاف النيل لسه بتبهر كل اللي يشوفها
+E 28 b ptchina | Translate into Arabic (China) | ترجمي | المنتقدين للسياسة بيقولوا إنها أدت في بعض الحالات لقتل الإناث بسبب تفضيل الذكور | ويعتقد إن عدد الرجال في الصين أكتر من الستات بأكتر من 60 مليون

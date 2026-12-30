@@ -1,8 +1,7 @@
-import { loadProgress, saveProgress, pickExam, remainingMs, dueWrong, PASS } from './logic.js';
-import { h, questionView, scoreOf, isAnswered, TYPES } from './views.js';
+import { loadProgress, saveProgress, pickExam, remainingMs, dueWrong, resetScores, streakLine, pathLine, resultLine, EXAMS, nextExam, PASS } from './logic.js';
+import { h, questionView, reshuffle, scoreOf, isAnswered, TYPES } from './views.js';
 import { mascot, picture } from './art.js';
 
-const FIRST_EXAM = new Date(2027, 0, 9); // 9 January
 const app = document.getElementById('app');
 const P = loadProgress(safeStorage());
 let index = [];
@@ -67,14 +66,22 @@ function themeButton() {
 /* ---------- Home ---------- */
 function countdown() {
   const today = new Date(); today.setHours(0, 0, 0, 0);
-  const left = Math.round((FIRST_EXAM - today) / 864e5);
-  if (left < 0) return h('h1', {}, 'كمّلي، كل مادة بتقرّبك');
-  const title = left === 0 ? 'أول امتحان النهارده' : left === 1 ? 'أول امتحان بكرة' : `باقي ${count(left, '', 'يومين', 'أيام', 'يوم')} على أول امتحان`;
-  const days = Array.from({ length: Math.min(left, 13) + 1 }, (_, i) => new Date(today.getFullYear(), today.getMonth(), today.getDate() + i).getDate());
+  const exam = nextExam(today);
+  if (!exam) return h('h1', {}, 'كمّلي، كل مادة بتقرّبك');
+  const left = Math.round((exam.date - today) / 864e5);
+  const what = `امتحان ${index.find((s) => s.id === exam.id)?.nameAr ?? ''}`;
+  const title = left === 0 ? `${what} النهارده` : left === 1 ? `${what} بكرة` : `باقي ${count(left, 'يوم', 'يومين', 'أيام', 'يوم')} على ${what}`;
+  // One capsule per day until the last exam, coloured by the subject being studied for.
+  const last = EXAMS.at(-1).date;
+  const days = Array.from({ length: Math.round((last - today) / 864e5) + 1 }, (_, i) => {
+    const d = new Date(today.getFullYear(), today.getMonth(), today.getDate() + i);
+    const e = nextExam(d);
+    return h('span', { 'data-subject': e.id, class: +e.date === +d ? 'on' : null }, String(d.getDate()));
+  });
   const date = (d) => d.toLocaleDateString('ar-EG-u-nu-latn', { day: 'numeric', month: 'long' });
-  return [h('h1', {}, title), left <= 13 && h('div', {},
-    h('div', { class: 'days', 'aria-hidden': 'true' }, days.map((d) => h('span', {}, String(d)))),
-    h('p', { class: 'ends' }, h('span', {}, `النهارده ${date(today)}`), h('span', {}, `الامتحان ${date(FIRST_EXAM)}`)))];
+  return [h('h1', {}, title), h('div', {},
+    h('div', { class: 'days', 'aria-hidden': 'true' }, days),
+    h('p', { class: 'ends' }, h('span', {}, `النهارده ${date(today)}`), h('span', {}, `آخر امتحان ${date(last)}`)))];
 }
 
 function cover() {
@@ -87,10 +94,13 @@ function cover() {
 
 async function home() {
   const all = await Promise.all(index.map((s) => subject(s.id)));
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  // Nearest exam first; finished ones go to the end.
+  const order = [...EXAMS].sort((a, b) => (a.date < today) - (b.date < today) || a.date - b.date);
   paint(
     cover(),
     P.exam && h('a', { class: 'btn resume', href: '#/exam' }, P.exam.done ? 'شوفي نتيجة آخر امتحان' : 'كمّلي الامتحان المفتوح'),
-    h('ul', { class: 'subjects' }, all.map((s) => {
+    h('ul', { class: 'subjects' }, order.map((e) => all.find((s) => s.id === e.id)).filter(Boolean).map((s) => {
       const t = tally(s.questions);
       return h('li', { class: 'subject', 'data-subject': s.id }, h('a', { href: `#/s/${s.id}` },
         picture(s.id), h('h2', {}, s.nameAr), h('p', {}, t.text), bar(s.questions, t)));
@@ -104,12 +114,20 @@ const bar = (qs, t) => {
 };
 
 /* ---------- Subject ---------- */
+function examLine(id) {
+  const e = EXAMS.find((x) => x.id === id);
+  if (!e) return null;
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const day = e.date.toLocaleDateString('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' });
+  return h('p', { class: 'when' }, e.date < today ? 'خلصتي امتحانها 🎉' : `الامتحان ${day} · من ${e.time}`);
+}
+
 function subjectPage(s) {
   const wrong = dueWrong(s.questions, P.score).length;
   const flagged = s.questions.filter((q) => P.flag[q.id]).length;
   paint(
     back('#/', 'كل المواد'),
-    h('header', { class: 'banner' }, h('div', {}, h('h1', {}, s.nameAr), h('p', { dir: 'ltr', style: 'text-align:right' }, s.nameEn)), picture(s.id)),
+    h('header', { class: 'banner' }, h('div', {}, h('h1', {}, s.nameAr), h('p', { dir: 'ltr', style: 'text-align:right' }, s.nameEn), examLine(s.id)), picture(s.id)),
     h('div', { class: 'actions' },
       h('a', { class: 'btn main', href: `#/s/${s.id}/exam` }, 'امتحان بوقت'),
       h('a', { class: 'btn', href: `#/s/${s.id}/wrong` }, `غلطاتي (${wrong})`),
@@ -122,6 +140,16 @@ function subjectPage(s) {
     h('p', { class: 'key' }, h('span', {}, h('span', { class: 'cells' }, h('i', { class: 'good' })), 'صح'), h('span', {}, h('span', { class: 'cells' }, h('i', { class: 'bad' })), 'محتاجة مراجعة'), h('span', {}, h('span', { class: 'cells' }, h('i')), 'لسه')));
 }
 
+/** Summary lines into blocks, one per "## " heading. */
+function sections(lines) {
+  const out = [];
+  for (const line of lines) {
+    if (line.startsWith('## ')) out.push({ title: line.slice(3), lines: [] });
+    else (out.at(-1) ?? out[out.push({ title: 'الأساسيات', lines: [] }) - 1]).lines.push(line);
+  }
+  return out;
+}
+
 const filters = new Map();
 function chapterPage(s, c) {
   const all = s.questions.filter((q) => q.chapter === c.id);
@@ -130,17 +158,26 @@ function chapterPage(s, c) {
   filters.set(key, f);
   const chosen = all.filter((q) => (f.type === 'all' || q.type === f.type) && (!f.bank || q.bank));
   const chip = (label, on, set) => h('button', { type: 'button', 'aria-pressed': String(on), onclick: () => { set(); const y = scrollY; chapterPage(s, c); scrollTo(0, y); } }, label);
-  const summary = c.summary.map((line) => (line.startsWith('## ') ? h('h3', {}, line.slice(3)) : h('li', /[\u0621-\u064a]/.test(line) ? {} : { dir: 'ltr', class: 'en' }, line)));
+  const summary = sections(c.summary).map(({ title, lines }, i) => h('details', { class: title.startsWith('⭐') ? 'hot' : null, open: i === 0 || null },
+    h('summary', {}, h('h3', {}, title)),
+    h('ul', {}, lines.map((line) => h('li', /[\u0621-\u064a]/.test(line) ? {} : { dir: 'ltr', class: 'en' }, line)))));
   paint(
     back(`#/s/${s.id}`, s.nameAr),
     h('h1', {}, c.titleAr), h('p', { class: 'soft', dir: 'ltr', style: 'text-align:right' }, c.title),
-    h('section', { class: 'summary', 'aria-label': 'ملخص' }, h('ul', {}, summary)),
+    h('h2', {}, 'الشرح'), h('p', { class: 'soft' }, 'دوسي على أي عنوان علشان يفتح. اللي عليه ⭐ ركزي فيه زيادة.'),
+    h('section', { class: 'summary', 'aria-label': 'الشرح' }, summary),
     h('h2', {}, 'الأسئلة'),
     h('div', { class: 'chips' },
       chip('الكل', f.type === 'all', () => { f.type = 'all'; }),
       Object.entries(TYPES).filter(([t]) => all.some((q) => q.type === t)).map(([t, label]) => chip(label, f.type === t, () => { f.type = t; })),
       all.some((q) => q.bank) && all.some((q) => !q.bank) && chip('البنك بس', f.bank, () => { f.bank = !f.bank; })),
     chosen.length ? cells(chosen) : h('p', { class: 'empty' }, 'مفيش أسئلة بالاختيار ده. اختاري نوع تاني أو شيلي "البنك بس".'),
+    chosen.some((q) => q.id in P.score) && h('div', { class: 'redo' },
+      h('button', { type: 'button', onclick: () => {
+        if (!confirm(`هتتمسح علامات الصح والغلط لـ ${nQuestions(chosen.length)} وتحليهم كأنها أول مرة. تمام؟`)) return;
+        startOver(`${key}/q`, chosen); go(`#/s/${s.id}/c/${c.id}/q`);
+      } }, '↻ حلّيهم من الأول'),
+      h('p', { class: 'soft' }, 'بيمسح النتيجة القديمة، من غير ما يشيل العلامات ☆.')),
     chosen.length > 0 && dock(h('button', {
       class: 'main', type: 'button',
       onclick: () => { startSession(`${key}/q`, chosen); go(`#/s/${s.id}/c/${c.id}/q`); },
@@ -151,7 +188,11 @@ const dock = (...kids) => h('div', { class: 'dock' }, h('div', {}, kids));
 /* ---------- Practice ---------- */
 function startSession(key, qs) {
   const at = qs.findIndex((q) => !(q.id in P.score));
-  sessions.set(key, { qs, at: Math.max(0, at), st: {} });
+  sessions.set(key, { qs, at: Math.max(0, at), st: {}, streak: 0 });
+}
+function startOver(key, qs) {
+  resetScores(P.score, qs); reshuffle(qs); save();
+  sessions.set(key, { qs, at: 0, st: {}, streak: 0 });
 }
 
 function practice(key, exit, exitLabel) {
@@ -160,9 +201,11 @@ function practice(key, exit, exitLabel) {
     const wrong = ses.qs.filter((q) => ses.st[q.id]?.done && scoreOf(q, ses.st[q.id]) < PASS);
     const done = ses.qs.filter((q) => ses.st[q.id]?.done).length;
     paint(back(exit, exitLabel), h('div', { class: 'empty-state' }, mascot(wrong.length ? 'happy' : 'cheer')), h('h1', {}, 'خلصتي المجموعة'),
+      done > 0 && h('p', { class: 'say big' }, resultLine(Math.round((ses.qs.reduce((a, q) => a + scoreOf(q, ses.st[q.id]), 0) / done) * 100))),
       h('p', { style: 'margin:.6rem 0 1.2rem' }, done === 0 ? 'محلتيش أسئلة في المرة دي.' : wrong.length ? `حليتي ${nQuestions(done)}، ومحتاجة تراجعي ${nQuestions(wrong.length)}.` : `حليتي ${nQuestions(done)} وكلهم صح.`),
       h('div', { class: 'row' },
-        wrong.length > 0 && h('button', { class: 'main', type: 'button', onclick: () => { sessions.set(key, { qs: wrong, at: 0, st: {} }); route(); } }, 'عيدي الغلط'),
+        wrong.length > 0 && h('button', { class: 'main', type: 'button', onclick: () => { reshuffle(wrong); sessions.set(key, { qs: wrong, at: 0, st: {}, streak: 0 }); practice(key, exit, exitLabel); scrollTo(0, 0); } }, 'عيدي الغلط'),
+        done > 0 && h('button', { type: 'button', onclick: () => { startOver(key, ses.qs); practice(key, exit, exitLabel); scrollTo(0, 0); } }, '↻ حلّيهم من الأول'),
         h('a', { class: 'btn', href: exit }, `ارجعي لـ ${exitLabel}`)));
     return;
   }
@@ -170,12 +213,19 @@ function practice(key, exit, exitLabel) {
   const st = (ses.st[q.id] ??= {});
   const redraw = () => { const y = scrollY; practice(key, exit, exitLabel); scrollTo(0, y); };
   const record = () => { P.score[q.id] = scoreOf(q, st); save(); };
-  const check = () => { st.done = true; record(); redraw(); };
+  const check = () => {
+    st.done = true; record();
+    ses.streak = scoreOf(q, st) === 1 ? ses.streak + 1 : 0;
+    st.streak = streakLine(ses.streak);
+    redraw();
+  };
+  const line = st.streak ?? (st.done ? null : pathLine(ses.at, ses.qs.length));
   const move = (d) => { ses.at += d; practice(key, exit, exitLabel); scrollTo(0, 0); };
   paint(
     h('div', { class: 'top' }, h('a', { class: 'btn link', href: exit }, 'رجوع'), h('span', { class: 'grow soft', style: 'text-align:center' }, `${ses.at + 1} من ${ses.qs.length}`),
       h('button', { type: 'button', class: 'link', 'aria-pressed': String(!!P.flag[q.id]), onclick: () => { if (P.flag[q.id]) delete P.flag[q.id]; else P.flag[q.id] = 1; save(); redraw(); } }, P.flag[q.id] ? '★ معلّمة' : '☆ علّميها')),
     h('div', { class: 'track', 'aria-hidden': 'true' }, h('i', { style: `width:${((ses.at + 1) / ses.qs.length) * 100}%` })),
+    line && h('p', { class: 'say pill', role: 'status' }, line),
     questionView(q, st, {
       reveal: !!st.done,
       change: (draw, picked) => {
@@ -252,6 +302,7 @@ function examPage(s) {
   paint(
     h('div', { class: 'top' }, clock, h('span', { class: 'grow soft', style: 'text-align:center' }, `${e.at + 1} من ${qs.length}`), h('button', { type: 'button', class: 'link', onclick: submit }, 'سلّمي')),
     h('div', { class: 'track', 'aria-hidden': 'true' }, h('i', { style: `width:${((qs.length - empty) / qs.length) * 100}%` })),
+    pathLine(e.at, qs.length) && h('p', { class: 'say pill' }, pathLine(e.at, qs.length)),
     questionView(q, st, { reveal: false, change: (draw) => { save(); if (draw) redraw(); } }),
     dock(e.at > 0 && h('button', { type: 'button', onclick: () => move(-1) }, 'السابق'),
       e.at + 1 < qs.length ? h('button', { class: 'main', type: 'button', onclick: () => move(1) }, 'التالي') : h('button', { class: 'main', type: 'button', onclick: submit }, 'سلّمي الامتحان')));
@@ -265,9 +316,15 @@ function examResult(s, qs) {
   const waiting = qs.filter((q) => q.type === 'essay' && isAnswered(q, e.resp[q.id]) && !e.resp[q.id].ticks?.length).length;
   const redraw = () => { const y = scrollY; examResult(s, qs); scrollTo(0, y); };
   paint(back(`#/s/${s.id}`, s.nameAr), h('div', { class: 'empty-state' }, mascot(pct >= 85 ? 'cheer' : pct >= 50 ? 'happy' : 'oops')), h('h1', {}, `نتيجتك ${pct}%`),
-    h('p', {}, `${Math.round(total * 10) / 10} من ${qs.length}. ${pct >= 85 ? 'ده مستوى امتياز.' : 'اللي غلطتي فيه نزل في غلطاتي.'}`),
+    h('p', { class: 'say big' }, resultLine(pct)),
+    h('p', {}, `${Math.round(total * 10) / 10} من ${qs.length}.${pct < 100 ? ' اللي غلطتي فيه نزل في غلطاتي.' : ''}`),
     waiting > 0 && h('p', { class: 'soft' }, `باقي تصححي المقالي بنفسك (${nQuestions(waiting)})، والنتيجة هتزيد.`),
-    h('div', { class: 'row', style: 'margin:1rem 0' }, h('a', { class: 'btn main', href: `#/s/${s.id}/exam` }, 'امتحان جديد'), h('a', { class: 'btn', href: `#/s/${s.id}/wrong` }, 'راجعي غلطاتي')),
+    h('div', { class: 'row', style: 'margin:1rem 0' }, h('a', { class: 'btn main', href: `#/s/${s.id}/exam` }, 'امتحان جديد'), h('a', { class: 'btn', href: `#/s/${s.id}/wrong` }, 'راجعي غلطاتي'),
+      h('button', { type: 'button', onclick: () => {
+        reshuffle(qs);
+        P.exam = { ...e, at: 0, endsAt: Date.now() + e.minutes * 60000, resp: {}, done: false };
+        save(); route(); scrollTo(0, 0);
+      } }, '↻ نفس الامتحان من الأول')),
     qs.map((q) => {
       const st = (e.resp[q.id] ??= {});
       return h('div', { class: 'review' }, questionView(q, st, { reveal: true, change: (draw) => { P.score[q.id] = scoreOf(q, st); save(); if (draw) redraw(); } }));
